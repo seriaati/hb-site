@@ -19,13 +19,6 @@ hero:
   cta: Add to Discord
   cta_note: Works in every server and DM.
   overview: Show all games
-  games:
-    genshin: Never cap resin, render clean showcase build cards, review Spiral Abyss & Imaginarium Theater runs, and track your wish history.
-    hsr: Trailblaze Power cap alerts, character build cards, Memory of Chaos & Pure Fiction clear breakdowns, and full warp history tracking.
-    zzz: Battery charge alerts, scratch card & video store reminders, Shiyu Defense & Deadly Assault summaries, and signal search logs.
-    honkai: Stamina cap reminders, daily check-in automation, Superstring & Memorial Arena score tracking, and your full Valkyrie roster.
-    tot: Automated daily check-ins so you never miss S-Chips, with instant reward claims across all your linked accounts.
-    planet: Early access for sponsors. Daily check-ins that claim your Lucasprouts, automatic gift code redemption, and stats for your Luca Arbor, Codex and house rating.
 
 worlds:
   genshin:

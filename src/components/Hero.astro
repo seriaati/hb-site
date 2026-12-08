@@ -105,19 +105,8 @@ const placeStyle = (w: (typeof WORLDS)[number]) => {
         </span>
       </h1>
 
-      <p
-        class="stack lede max-w-[48ch] justify-items-center text-balance"
-        data-variants
-      >
-        <span data-v="" class="on">
-          {t("hero.summary")}
-        </span>
-        {WORLDS.map((w) => (
-          <span data-v={w.game} aria-hidden="true">
-            <b class="font-medium text-fg">{t(`worlds.${w.game}.name`)}.</b>{" "}
-            {t(`hero.games.${w.game}`)}
-          </span>
-        ))}
+      <p class="lede max-w-[48ch] text-balance">
+        {t("hero.summary")}
       </p>
 
       <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-3">
