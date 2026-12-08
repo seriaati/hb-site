@@ -77,8 +77,8 @@ auto:
   description: "Bật những tác vụ bạn muốn: điểm danh mỗi ngày, tự đổi mã quà tặng mới ra mắt và làm nhiệm vụ Traveling Mimo. Hoyo Buddy sẽ tự xử lý chúng trong nền."
 
 open:
-  eyebrow: Miễn phí & Mã nguồn mở
-  title: "Miễn phí sử dụng, mã nguồn mở."
+  eyebrow: Cộng đồng
+  title: "Do người chơi tạo ra, dành cho người chơi."
   free:
     value: Miễn phí
     label: Không quảng cáo. Nhà tài trợ được dùng thêm một vài tính năng.

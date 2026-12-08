@@ -75,8 +75,8 @@ auto:
   description: Enable the tasks you want, including daily check-ins, new gift code redemptions, and Traveling Mimo missions. Hoyo Buddy handles them in the background.
 
 open:
-  eyebrow: Free and open source
-  title: Free to use, and the code is open source.
+  eyebrow: Community
+  title: Made by players, for players.
   free:
     value: Free
     label: No ads. Sponsors get a few extra features.

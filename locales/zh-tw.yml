@@ -77,8 +77,8 @@ auto:
   description: 自由開啟所需任務：每日簽到、自動兌換新釋出的禮物碼，以及自動完成旅行 Mimo 任務。Hoyo Buddy 會在背景處理一切。
 
 open:
-  eyebrow: 免費且開源
-  title: 免費使用，程式碼開源。
+  eyebrow: 社群
+  title: "由玩家打造，為玩家而生。"
   free:
     value: 免費
     label: 無廣告，贊助者另享部分額外功能。

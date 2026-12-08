@@ -77,8 +77,8 @@ auto:
   description: "매일 출석체크, 새로 공개된 리딤코드 자동 입력, Traveling Mimo 미션 수행까지 원하는 기능을 켜두기만 하세요. 나머지는 Hoyo Buddy가 백그라운드에서 처리합니다."
 
 open:
-  eyebrow: 무료 & 오픈소스
-  title: "무료로 사용할 수 있고, 코드는 오픈소스입니다."
+  eyebrow: 커뮤니티
+  title: "플레이어가, 플레이어를 위해 만들었습니다."
   free:
     value: 무료
     label: 광고 없음. 후원자에게는 몇 가지 추가 기능이 제공됩니다.

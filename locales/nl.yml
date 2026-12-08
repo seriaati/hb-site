@@ -77,8 +77,8 @@ auto:
   description: "Schakel de taken in die je wilt uitbesteden, zoals dagelijkse check-ins, automatisch inwisselen van nieuwe cadeaucodes en Traveling Mimo-missies. Hoyo Buddy regelt ze op de achtergrond."
 
 open:
-  eyebrow: Gratis & open source
-  title: "Gratis te gebruiken, en de code is open source."
+  eyebrow: Community
+  title: "Gemaakt door spelers, voor spelers."
   free:
     value: Gratis
     label: Geen advertenties. Sponsors krijgen een paar extra functies.

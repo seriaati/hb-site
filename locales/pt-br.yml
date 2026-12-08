@@ -77,8 +77,8 @@ auto:
   description: "Ative as tarefas que quiser: check-in diário, resgate automático de novos códigos de presente e missões do Traveling Mimo. O Hoyo Buddy cuida delas em segundo plano."
 
 open:
-  eyebrow: Gratuito e de código aberto
-  title: "Grátis para usar, e o código é aberto."
+  eyebrow: Comunidade
+  title: "Feito por jogadores, para jogadores."
   free:
     value: Grátis
     label: Sem anúncios. Apoiadores ganham alguns recursos extras.

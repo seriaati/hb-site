@@ -77,8 +77,8 @@ auto:
   description: 毎日のチェックイン、新着コードの自動交換、Traveling Mimoのポイント回収など、任せたいタスクをオンにするだけ。あとはHoyo Buddyがバックグラウンドで処理します。
 
 open:
-  eyebrow: 無料＆オープンソース
-  title: 無料で使えて、コードはオープンソース。
+  eyebrow: コミュニティ
+  title: "プレイヤーが、プレイヤーのために作りました。"
   free:
     value: 無料
     label: 広告なし。スポンサー向けの追加機能もいくつかあります。
