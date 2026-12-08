@@ -31,7 +31,7 @@ const madeBy = t("footer.made_by", {
     <p class="font-display text-[clamp(26px,3vw,38px)] font-semibold tracking-[-0.03em]">
       {t("footer.description")}
     </p>
-    <a class="btn" href={LINKS.install} target="_blank" rel="noopener">
+    <a class="btn" href={pathFor(locale.code, "install/")}>
       {t("hero.cta")}
     </a>
   </div>

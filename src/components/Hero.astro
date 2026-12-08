@@ -3,8 +3,7 @@ import Header from "./Header.astro";
 import Mark from "./Mark.astro";
 import GameIcon from "./GameIcon.astro";
 import { WORLDS } from "../data/worlds";
-import { LINKS } from "../data/links";
-import type { Locale, T } from "../i18n";
+import { pathFor, type Locale, type T } from "../i18n";
 
 interface Props {
   locale: Locale;
@@ -110,7 +109,7 @@ const placeStyle = (w: (typeof WORLDS)[number]) => {
       </p>
 
       <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-3">
-        <a class="btn" href={LINKS.install} target="_blank" rel="noopener">
+        <a class="btn" href={pathFor(locale.code, "install/")}>
           {t("hero.cta")}
         </a>
         <span class="text-sm text-mute">{t("hero.cta_note")}</span>

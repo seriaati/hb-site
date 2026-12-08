@@ -1,5 +1,4 @@
 export const LINKS = {
-  install: "https://one.hb.seria.moe/install",
   docs: "https://docs.hb.seria.moe",
   github: "https://github.com/seriaati/hoyo-buddy",
   discord: "https://dsc.gg/hoyo-buddy",
