@@ -19,12 +19,6 @@ hero:
   cta: Añadir a Discord
   cta_note: Funciona en cualquier servidor y mensaje directo (DM).
   overview: Ver todos los juegos
-  games:
-    genshin: "No vuelvas a acumular resina al máximo, genera tarjetas de personajes de tu expositor, revisa resultados del Abismo y Teatro Fantasía, y consulta tu historial de gachapón."
-    hsr: "Alertas de poder trazacaminos, tarjetas de personajes, estadísticas de Evocación del Caos y Pura Ficción, y registro completo de saltos."
-    zzz: "Avisos de carga de batería, recordatorios de rasca y gana y videoclub, resultados de Defensa Shiyu y Asalto Letal, y registro de sintonías."
-    honkai: "Recordatorios de resistencia, registro diario automático, seguimiento de puntuaciones en Dimensión Superstring y Arena Memorial, y lista completa de valquirias."
-    tot: Registro diario automatizado para no perder ni un solo S-Chip ni recompensa de inicio de sesión en ninguna de tus cuentas vinculadas.
 
 worlds:
   genshin:
@@ -47,6 +41,10 @@ worlds:
     name: Tears of Themis
     short: Themis
     place: Stellis
+  planet:
+    name: Petit Planet
+    short: Petit Planet
+    place: ""
 
 commands:
   eyebrow: Comandos
@@ -207,7 +205,6 @@ members:
   meta_title: Miembros | Hoyo Buddy
   eyebrow: Miembros
   title: Quienes están detrás de Hoyo Buddy
-  lede: "El equipo principal, junto con los diseñadores, patrocinadores, colaboradores, traductores y redactores de guías de nuestro servidor de Discord."
   home: Volver al inicio
   roles:
     team: Equipo principal

@@ -19,12 +19,6 @@ hero:
   cta: 添加至 Discord
   cta_note: 支持所有服务器与私信 (DM)。
   overview: 查看所有游戏
-  games:
-    genshin: 告别树脂溢出，生成精美角色展示卡，回顾深境螺旋与幻想真境剧诗战绩，并完整记录祈愿历史。
-    hsr: 开拓力上限提醒、专属角色展示卡、混沌回忆与虚构叙事通关统计，以及完整的跃迁记录追踪。
-    zzz: 电量溢出提醒、每日刮刮卡与录像店收益通知、式舆防卫战与危局强袭结算，以及调频历史统计。
-    honkai: 体力上限提醒、自动每日签到、超弦空间与记忆战场结算追踪，以及全女武神阵容一览。
-    tot: 自动每日签到，每天定时为你领取未名晶片与补给奖励，绑定多账号也能一次搞定。
 
 worlds:
   genshin:
@@ -47,6 +41,10 @@ worlds:
     name: 未定事件簿
     short: 未定事件簿
     place: 未名市
+  planet:
+    name: 星布谷地
+    short: 星布谷地
+    place: ""
 
 commands:
   eyebrow: 命令
@@ -207,7 +205,6 @@ members:
   meta_title: 成员 | Hoyo Buddy
   eyebrow: 成员
   title: 打造 Hoyo Buddy 的人
-  lede: 核心团队，以及 Discord 服务器里的设计师、赞助者、贡献者、译者和攻略作者。
   home: 返回首页
   roles:
     team: 核心团队

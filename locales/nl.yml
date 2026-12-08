@@ -19,12 +19,6 @@ hero:
   cta: Toevoegen aan Discord
   cta_note: Werkt in elke server en in privégroepen of DM's.
   overview: Bekijk alle games
-  games:
-    genshin: "Laat je resin nooit meer overstromen, maak strakke build-kaarten van je showcase, bekijk Spiral Abyss- & Imaginarium Theater-resultaten en bewaar je complete wish-geschiedenis."
-    hsr: "Meldingen wanneer je Trailblaze Power vol is, karakter-buildkaarten, overzichten van Memory of Chaos & Pure Fiction en je volledige warp-historie."
-    zzz: "Meldingen voor Battery Charge, herinneringen voor je kraskaart en videowinkel, resultaten van Shiyu Defense & Deadly Assault en inzicht in je signaalzoekgeschiedenis."
-    honkai: "Meldingen voor volle stamina, automatische dagelijkse check-in, score-overzichten voor Superstring Dimension & Memorial Arena en je complete Valkyrie-rooster."
-    tot: "Automatische dagelijkse check-ins zodat je nooit meer S-Chips of inlogbeloningen mist, direct geregeld voor al je gekoppelde accounts."
 
 worlds:
   genshin:
@@ -47,6 +41,10 @@ worlds:
     name: Tears of Themis
     short: Themis
     place: Stellis
+  planet:
+    name: Petit Planet
+    short: Petit Planet
+    place: ""
 
 commands:
   eyebrow: Commando's
@@ -207,7 +205,6 @@ members:
   meta_title: Leden | Hoyo Buddy
   eyebrow: Leden
   title: De mensen achter Hoyo Buddy
-  lede: "Het kernteam, samen met de ontwerpers, sponsors, bijdragers, vertalers en gidsschrijvers van onze Discord-server."
   home: Terug naar de startpagina
   roles:
     team: Kernteam

@@ -19,12 +19,6 @@ hero:
   cta: Thêm vào Discord
   cta_note: Hoạt động trong mọi máy chủ và tin nhắn riêng (DM).
   overview: Xem tất cả game
-  games:
-    genshin: "Không bao giờ lo tràn Nhựa, tạo thẻ build nhân vật từ tủ trưng bày, thống kê kết quả La Hoàn Thâm Cảnh & Nhà Hát Giả Tưởng, lưu trữ toàn bộ lịch sử Cầu Nguyện."
-    hsr: "Nhắc nhở khi Sức Mạnh Khai Phá chạm mốc tối đa, tạo thẻ nhân vật, phân tích kết quả Hồi Ức Hỗn Độn & Kể Chuyện Hư Cấu, theo dõi lịch sử Bước Nhảy."
-    zzz: "Cảnh báo hồi phục Điện Lượng, nhắc cào thẻ và nhận doanh thu Tiệm Băng Hình, kết quả Phòng Thủ Shiyu & Công Kích Nguy Hiểm, theo dõi lịch sử Dò Tín Hiệu."
-    honkai: "Thông báo hồi đầy Thể Lực, tự động điểm danh hàng ngày, cập nhật điểm Không Gian Siêu Huyền & Chiến Trường Ký Ức, quản lý toàn bộ Valkyrie của bạn."
-    tot: "Tự động điểm danh hàng ngày giúp bạn không bao giờ bỏ lỡ Chip S và phần thưởng, nhận quà cùng lúc cho tất cả tài khoản đã liên kết."
 
 worlds:
   genshin:
@@ -47,6 +41,10 @@ worlds:
     name: Tears of Themis
     short: Themis
     place: Stellis
+  planet:
+    name: Petit Planet
+    short: Petit Planet
+    place: ""
 
 commands:
   eyebrow: Các Lệnh
@@ -207,7 +205,6 @@ members:
   meta_title: Thành viên | Hoyo Buddy
   eyebrow: Thành viên
   title: Những người đứng sau Hoyo Buddy
-  lede: "Đội ngũ phát triển, cùng các nhà thiết kế, nhà tài trợ, người đóng góp, người dịch và người viết hướng dẫn từ máy chủ Discord của chúng tôi."
   home: Về trang chủ
   roles:
     team: Đội ngũ phát triển
