@@ -70,9 +70,8 @@ const groups = await Promise.all(
                   height={40}
                   class="size-10 shrink-0 rounded-full object-cover"
                 />
-                <span class="grid min-w-0 text-sm leading-tight">
-                  <span class="truncate text-fg">{m.display_name}</span>
-                  <span class="truncate text-xs text-mute">@{m.username}</span>
+                <span class="truncate text-sm leading-tight text-fg">
+                  {m.display_name}
                 </span>
               </li>
             ))}

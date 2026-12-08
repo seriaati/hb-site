@@ -14,7 +14,6 @@ export type Role = keyof typeof ROLES;
 
 export interface Member {
   id: string;
-  username: string;
   display_name: string;
   avatar_url: string;
 }

@@ -62,10 +62,7 @@ const team = await getMembers("team");
               height={32}
               class="size-8 rounded-full object-cover"
             />
-            <span class="grid text-xs leading-tight">
-              <span class="text-fg">{m.display_name}</span>
-              <span class="text-mute">@{m.username}</span>
-            </span>
+            <span class="text-xs leading-tight text-fg">{m.display_name}</span>
           </li>
         ))}
       </ul>
