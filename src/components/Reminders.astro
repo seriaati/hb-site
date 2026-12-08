@@ -426,7 +426,7 @@ const icons = [
     [20, ...night],
     [24, ...night],
   ];
-  const SKY: Record<Exclude<GameKey, "tot">, Sky> = {
+  const SKY: Record<Exclude<GameKey, "tot" | "planet">, Sky> = {
     // Teyvat: teal night, golden morning, clear sky over parchment.
     genshin: day(
       ["#0A141B", "#0E1A1F"],
@@ -776,10 +776,10 @@ const icons = [
     }
   }).observe($("[data-pins]"));
 
-  // Reminders don't exist for Tears of Themis; keep showing the current game.
+  // Reminders don't exist for Tears of Themis or Petit Planet; keep showing the current game.
   onGame((game) => {
     const k = game ?? "genshin";
-    if (k !== "tot") use(k);
+    if (k !== "tot" && k !== "planet") use(k);
   });
   use("genshin");
 </script>

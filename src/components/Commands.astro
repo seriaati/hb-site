@@ -19,9 +19,13 @@ const COMMANDS = [
   {
     key: "check_in",
     slash: "check-in",
-    games: ["genshin", "hsr", "zzz", "honkai", "tot"],
+    games: ["genshin", "hsr", "zzz", "honkai", "tot", "planet"],
   },
-  { key: "redeem", slash: "redeem", games: ["genshin", "hsr", "zzz"] },
+  {
+    key: "redeem",
+    slash: "redeem",
+    games: ["genshin", "hsr", "zzz", "planet"],
+  },
   { key: "profile", slash: "profile", games: ["genshin", "hsr", "zzz"] },
 ] as const;
 const replies = COMMANDS.flatMap((c) =>

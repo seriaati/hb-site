@@ -1,7 +1,7 @@
 // One entry per supported game. Each game has a "world": the palette, typeface and
 // ambient motif the page takes on when that game is selected.
 
-export type GameKey = "genshin" | "hsr" | "zzz" | "honkai" | "tot";
+export type GameKey = "genshin" | "hsr" | "zzz" | "honkai" | "tot" | "planet";
 
 export interface World {
   game: GameKey;
@@ -144,6 +144,30 @@ export const WORLDS: World[] = [
     mute: "rgba(247,228,236,.62)",
     accent: "#EE8FB3",
     ring: "#E0D85A",
+  },
+  {
+    game: "planet",
+    name: "Petit Planet",
+    short: "Petit Planet",
+    place: "the Starsea",
+    font: '"Fredoka", ui-rounded, system-ui, sans-serif',
+    scale: 0.9,
+    textCase: "none",
+    tracking: "-.01em",
+    weight: 600,
+    italic: false,
+    cjk: {
+      zh: '"ZCOOL KuaiLe", sans-serif',
+      ja: '"Kosugi Maru", sans-serif',
+      ko: '"Jua", sans-serif',
+      weight: 400,
+      tracking: ".06em",
+    },
+    bg: "#17152F",
+    fg: "#FFF4E2",
+    mute: "rgba(255,244,226,.64)",
+    accent: "#FFB46B",
+    ring: "#4FA3B5",
   },
 ];
 

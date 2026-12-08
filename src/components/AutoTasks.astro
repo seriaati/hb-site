@@ -19,8 +19,11 @@ const { t } = Astro.props;
 
 // Auto tasks and the games they run for (auto_tasks/*, HoYoLAB-only for redeem and Mimo).
 const TASKS = [
-  { key: "check_in", games: ["genshin", "hsr", "zzz", "honkai", "tot"] },
-  { key: "redeem", games: ["genshin", "hsr", "zzz"] },
+  {
+    key: "check_in",
+    games: ["genshin", "hsr", "zzz", "honkai", "tot", "planet"],
+  },
+  { key: "redeem", games: ["genshin", "hsr", "zzz", "planet"] },
   { key: "mimo", games: ["genshin", "hsr", "zzz"] },
 ] as const;
 const supports = (task: (typeof TASKS)[number], g: GameKey) =>
@@ -32,6 +35,7 @@ const reward: Record<GameKey, string> = {
   zzz: "Polychrome x20",
   honkai: "Crystal x20",
   tot: "S-Chip x30",
+  planet: "Lucasprout x10",
 };
 const author: Record<GameKey, string> = {
   genshin: "Traveler (812345678)",
@@ -39,13 +43,14 @@ const author: Record<GameKey, string> = {
   zzz: "Proxy (152345690)",
   honkai: "Captain (102345645)",
   tot: "Attorney (502345627)",
+  planet: "Planet Tender (902345658)",
 };
 const mimoTasks = [
   [t("bot.mimo.tasks.log_in"), 20],
   [t("bot.mimo.tasks.check_in"), 20],
   [t("bot.mimo.tasks.community"), 20],
 ] as const;
-// The check-in reward's own icon, as the bot shows it. No icon source for HI3 and ToT.
+// The check-in reward's own icon, as the bot shows it. No icon source for HI3, ToT and Petit Planet.
 const rewardIcon: Partial<Record<GameKey, ImageMetadata>> = {
   genshin: primogem,
   hsr: jade,

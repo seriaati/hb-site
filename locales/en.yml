@@ -25,6 +25,7 @@ hero:
     zzz: Battery charge alerts, scratch card & video store reminders, Shiyu Defense & Deadly Assault summaries, and signal search logs.
     honkai: Stamina cap reminders, daily check-in automation, Superstring & Memorial Arena score tracking, and your full Valkyrie roster.
     tot: Automated daily check-ins so you never miss S-Chips, with instant reward claims across all your linked accounts.
+    planet: Early access for sponsors. Daily check-ins that claim your Lucasprouts, automatic gift code redemption, and stats for your Luca Arbor, Codex and house rating.
 
 worlds:
   genshin:
@@ -47,6 +48,10 @@ worlds:
     name: Tears of Themis
     short: Themis
     place: Stellis
+  planet:
+    name: Petit Planet
+    short: Petit Planet
+    place: the Starsea
 
 commands:
   eyebrow: Commands
@@ -176,6 +181,7 @@ faq:
     answer: |
       Hoyo Buddy supports Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd, and Tears of Themis
       across both global (HoYoLAB) and Chinese (Miyoushe) servers. You can link as many accounts as you want.
+      Petit Planet is supported too, open to sponsors for now.
       Feature availability varies slightly by game based on API support; see the
       <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">Docs</a> for the full list.
   where:

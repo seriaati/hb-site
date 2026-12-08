@@ -57,6 +57,7 @@ interface SceneState {
   rift?: Rift | null;
   nextRift?: number;
   shards?: Particle[];
+  props?: Particle[]; // Petit Planet's trees and houses, by angle along its horizon
 }
 
 const many = (n: number, f: () => Particle) => Array.from({ length: n }, f);
@@ -197,6 +198,31 @@ function seed(game: GameKey, extras: boolean): SceneState {
       vy: R(8, 20),
       ph: R(0, TAU),
     }));
+  }
+  if (game === "planet") {
+    st.stars = many(70, () => ({
+      u: R(0, 1),
+      v: R(0, 0.85),
+      r: R(1.2, 3.4),
+      vx: R(-6, -2),
+      ph: R(0, TAU),
+    }));
+    st.p = many(26, () => ({
+      u: R(0, 1),
+      v: R(0.2, 1),
+      r: R(1, 2.2),
+      vy: R(8, 18),
+      ph: R(0, TAU),
+    }));
+    // kind: 0 tree, 1 house, 2 the Luca Arbor (one per planet)
+    st.props = [
+      { a: 0, kind: 2, s: 34 },
+      ...many(40, () => ({
+        a: R(0.08, TAU - 0.08),
+        kind: +(R(0, 1) < 0.3),
+        s: R(10, 18),
+      })),
+    ];
   }
   return st;
 }
@@ -502,6 +528,117 @@ function draw(
       ctx.ellipse(0, 0, p.s, p.s * 0.5, 0, 0, TAU);
       ctx.fill();
       ctx.restore();
+    }
+  } else if (st.game === "planet") {
+    for (const p of st.stars!) {
+      p.u += (p.vx * dt) / r.w;
+      if (p.u < -0.02) p.u += 1.04;
+      if (p.u > 1.02) p.u -= 1.04;
+      if (p.v < -0.02) p.v += 1.04;
+      if (p.v > 1.02) p.v -= 1.04;
+      const X = r.x + p.u * r.w,
+        Y = r.y + p.v * r.h,
+        s = p.r * (0.8 + 0.2 * Math.sin(t * 1.6 + p.ph));
+      shove(p, X, Y, m, r, dt, 110, p.r);
+      ctx.fillStyle = `rgba(255,244,226,${0.2 + 0.45 * Math.abs(Math.sin(t * 0.7 + p.ph))})`;
+      // A four-point sparkle with pinched sides, like the stars on the game's icon.
+      ctx.beginPath();
+      ctx.moveTo(X, Y - s);
+      ctx.quadraticCurveTo(X, Y, X + s, Y);
+      ctx.quadraticCurveTo(X, Y, X, Y + s);
+      ctx.quadraticCurveTo(X, Y, X - s, Y);
+      ctx.quadraticCurveTo(X, Y, X, Y - s);
+      ctx.fill();
+    }
+    // A small planet's horizon curving up from the bottom edge, turning slowly.
+    const H = Math.min(r.h * 0.1, 70),
+      PR = Math.max(r.w * 0.9, 600),
+      cx = r.x + r.w / 2,
+      cy = r.y + r.h - H + PR,
+      top = cy - PR;
+    const glow = ctx.createRadialGradient(cx, cy, PR * 0.98, cx, cy, PR + 140);
+    glow.addColorStop(0, "rgba(255,180,107,.16)");
+    glow.addColorStop(1, "rgba(255,180,107,0)");
+    ctx.fillStyle = glow;
+    ctx.beginPath();
+    ctx.arc(cx, cy, PR + 140, 0, TAU);
+    ctx.fill();
+    const land = "#2D3D70";
+    const body = ctx.createLinearGradient(0, top, 0, r.y + r.h);
+    body.addColorStop(0, land);
+    body.addColorStop(1, "#17152F");
+    ctx.fillStyle = body;
+    ctx.beginPath();
+    ctx.arc(cx, cy, PR, 0, TAU);
+    ctx.fill();
+    ctx.strokeStyle = "rgba(255,214,160,.3)";
+    ctx.lineWidth = 1.5;
+    ctx.stroke();
+    const spin = t * 0.03,
+      seen = Math.asin(Math.min(1, (r.w / 2 + 60) / PR));
+    for (const p of st.props!) {
+      const off = ((((p.a + spin) % TAU) + TAU + Math.PI) % TAU) - Math.PI;
+      if (Math.abs(off) > seen) continue;
+      const a = off - Math.PI / 2,
+        s = p.s;
+      ctx.save();
+      ctx.translate(cx + Math.cos(a) * PR, cy + Math.sin(a) * PR);
+      ctx.rotate(off);
+      if (p.kind === 2) {
+        const g = ctx.createRadialGradient(0, -s, 0, 0, -s, s * 1.8);
+        g.addColorStop(
+          0,
+          `rgba(255,180,107,${0.22 + 0.08 * Math.sin(t * 1.3)})`,
+        );
+        g.addColorStop(1, "rgba(255,180,107,0)");
+        ctx.fillStyle = g;
+        ctx.beginPath();
+        ctx.arc(0, -s, s * 1.8, 0, TAU);
+        ctx.fill();
+      }
+      ctx.fillStyle = land;
+      ctx.beginPath();
+      if (p.kind === 1) {
+        ctx.rect(-s * 0.45, -s * 0.6, s * 0.9, s * 0.62);
+        ctx.moveTo(-s * 0.6, -s * 0.58);
+        ctx.lineTo(0, -s * 1.1);
+        ctx.lineTo(s * 0.6, -s * 0.58);
+      } else {
+        ctx.rect(-s * 0.06, -s * 0.7, s * 0.12, s * 0.72);
+        ctx.moveTo(s * 0.45, -s * 0.9);
+        ctx.arc(0, -s * 0.9, s * 0.45, 0, TAU);
+        if (p.kind === 2) {
+          ctx.moveTo(-s * 0.05, -s * 0.75);
+          ctx.arc(-s * 0.4, -s * 0.75, s * 0.35, 0, TAU);
+          ctx.moveTo(s * 0.75, -s * 0.75);
+          ctx.arc(s * 0.4, -s * 0.75, s * 0.35, 0, TAU);
+        }
+      }
+      ctx.fill();
+      ctx.restore();
+    }
+    // Luca motes drift up off the planet and fade out as they rise.
+    for (const p of st.p!) {
+      p.v -= (p.vy * dt) / r.h;
+      if (p.v < 0.15) {
+        p.v = 1 - (H / r.h) * R(0.2, 0.9);
+        p.u = R(0.05, 0.95);
+      }
+      if (p.u < -0.02) p.u += 1.04;
+      if (p.u > 1.02) p.u -= 1.04;
+      const X = r.x + p.u * r.w + Math.sin(t * 0.9 + p.ph) * 10,
+        Y = r.y + p.v * r.h;
+      shove(p, X, Y, m, r, dt, 120, p.r);
+      const fade = Math.min(1, (p.v - 0.15) / 0.45),
+        a = fade * (0.6 + 0.4 * Math.sin(t * 2 + p.ph));
+      ctx.fillStyle = `rgba(255,180,107,${0.1 * a})`;
+      ctx.beginPath();
+      ctx.arc(X, Y, p.r * 5, 0, TAU);
+      ctx.fill();
+      ctx.fillStyle = `rgba(255,226,190,${0.85 * a})`;
+      ctx.beginPath();
+      ctx.arc(X, Y, p.r, 0, TAU);
+      ctx.fill();
     }
   }
 }
