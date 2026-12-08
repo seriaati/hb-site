@@ -44,7 +44,7 @@ worlds:
   planet:
     name: Petit Planet
     short: Petit Planet
-    place: ""
+    place: "el Mar Estelar"
 
 commands:
   eyebrow: Comandos
@@ -213,6 +213,7 @@ members:
   title: Quienes están detrás de Hoyo Buddy
   home: Volver al inicio
   roles:
+    author: "Desarrollo"
     sponsors: Patrocinadores
     contributors: Colaboradores
     translators: Traductores
@@ -220,7 +221,7 @@ members:
 
 footer:
   description: "Todos tus juegos de HoYoverse, reunidos en Discord."
-  made_by: ""
+  made_by: "Creado por {author}"
   quick_links:
     title: Enlaces rápidos
     github: Proyecto en GitHub

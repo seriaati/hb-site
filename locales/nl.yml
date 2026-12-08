@@ -44,7 +44,7 @@ worlds:
   planet:
     name: Petit Planet
     short: Petit Planet
-    place: ""
+    place: "the Starsea"
 
 commands:
   eyebrow: Commando's
@@ -213,6 +213,7 @@ members:
   title: De mensen achter Hoyo Buddy
   home: Terug naar de startpagina
   roles:
+    author: "Maker"
     sponsors: Sponsors
     contributors: Bijdragers
     translators: Vertalers
@@ -220,7 +221,7 @@ members:
 
 footer:
   description: "Al je HoYoverse-games, overzichtelijk verenigd in Discord."
-  made_by: ""
+  made_by: "Gemaakt door {author}"
   quick_links:
     title: Snelle links
     github: Project op GitHub

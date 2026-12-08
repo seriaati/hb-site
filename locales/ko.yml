@@ -44,7 +44,7 @@ worlds:
   planet:
     name: 쁘띠플래닛
     short: 쁘띠플래닛
-    place: ""
+    place: "별바다"
 
 commands:
   eyebrow: 명령어
@@ -213,6 +213,7 @@ members:
   title: Hoyo Buddy를 만드는 사람들
   home: 홈으로 돌아가기
   roles:
+    author: "제작자"
     sponsors: 후원자
     contributors: 기여자
     translators: 번역가
@@ -220,7 +221,7 @@ members:
 
 footer:
   description: 호요버스의 모든 게임을 디스코드에서 완벽하게.
-  made_by: ""
+  made_by: "{author} 제작"
   quick_links:
     title: 바로가기
     github: GitHub에서 프로젝트 보기

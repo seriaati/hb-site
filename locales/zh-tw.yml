@@ -44,7 +44,7 @@ worlds:
   planet:
     name: 星布谷地
     short: 星布谷地
-    place: ""
+    place: "星海"
 
 commands:
   eyebrow: 指令
@@ -213,6 +213,7 @@ members:
   title: 打造 Hoyo Buddy 的人
   home: 回到首頁
   roles:
+    author: "作者"
     sponsors: 贊助者
     contributors: 貢獻者
     translators: 譯者
@@ -220,7 +221,7 @@ members:
 
 footer:
   description: 讓你的所有米哈遊遊戲，在 Discord 融會貫通。
-  made_by: ""
+  made_by: "由 {author} 製作"
   quick_links:
     title: 連結
     github: GitHub 項目頁面
