@@ -2,8 +2,6 @@ import { SERIA_API_KEY } from "astro:env/server";
 
 // Discord roles in the Hoyo Buddy server, served by seria-api.
 export const ROLES = {
-  team: "1378911459366666260",
-  designers: "1266651937411960882",
   sponsors: "1117992633827082251",
   contributors: "1452445065929560115",
   translators: "1010181916642787503",
