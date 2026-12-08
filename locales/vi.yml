@@ -44,7 +44,7 @@ worlds:
   planet:
     name: Petit Planet
     short: Petit Planet
-    place: "Biển Sao"
+    place: Biển Sao
 
 commands:
   eyebrow: Các Lệnh
@@ -213,7 +213,7 @@ members:
   title: Những người đứng sau Hoyo Buddy
   home: Về trang chủ
   roles:
-    author: "Tác giả"
+    author: Tác giả
     sponsors: Nhà tài trợ
     contributors: Người đóng góp
     translators: Người dịch
