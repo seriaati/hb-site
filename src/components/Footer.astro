@@ -1,9 +1,7 @@
 ---
-import { Image } from "astro:assets";
 import Mark from "./Mark.astro";
 import LanguagePicker from "./LanguagePicker.astro";
 import { LINKS } from "../data/links";
-import { getMembers } from "../data/members";
 import { pathFor, type Locale, type T } from "../i18n";
 
 interface Props {
@@ -19,7 +17,9 @@ const links = [
   [LINKS.discord, t("footer.contact.discord_server")],
   [LINKS.donate, t("footer.sponsor")],
 ];
-const team = await getMembers("team");
+const madeBy = t("footer.made_by", {
+  author: `<a href="${LINKS.author}" target="_blank" rel="noopener">@seria_ati</a>`,
+});
 ---
 
 <footer class="border-t border-line pt-20 pb-10">
@@ -51,21 +51,7 @@ const team = await getMembers("team");
       </ul>
     </nav>
     <div class="flex flex-col items-center gap-3 md:items-end">
-      <p class="eyebrow">{t("team.title")}</p>
-      <ul class="flex flex-wrap justify-center gap-5 md:justify-end">
-        {team.map((m) => (
-          <li class="flex items-center gap-2.5 text-left">
-            <Image
-              src={m.avatar_url}
-              alt=""
-              width={32}
-              height={32}
-              class="size-8 rounded-full object-cover"
-            />
-            <span class="text-xs leading-tight text-fg">{m.display_name}</span>
-          </li>
-        ))}
-      </ul>
+      <p class="prose-links text-sm text-mute" set:html={madeBy} />
       <a
         href={pathFor(locale.code, "members/")}
         class="text-xs text-mute underline decoration-line underline-offset-4 transition-colors hover:text-fg hover:decoration-fg"

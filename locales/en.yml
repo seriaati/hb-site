@@ -213,9 +213,6 @@ faq:
       Check out the setup guides and command references in the <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">Docs</a>,
       or join our <a href="https://dsc.gg/hoyo-buddy" target="_blank" rel="noopener">Discord server</a> to ask questions and chat with the community.
 
-team:
-  title: Team Members
-
 members:
   link: Everyone who helps
   meta_title: Members | Hoyo Buddy
@@ -232,6 +229,7 @@ members:
 
 footer:
   description: All your Hoyoverse games, right inside Discord.
+  made_by: Made by {author}
   quick_links:
     title: Quick Links
     github: Project on GitHub
