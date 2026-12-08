@@ -24,7 +24,13 @@ import zhFonts from "../styles/fonts-zh.css?url";
 import jaFonts from "../styles/fonts-ja.css?url";
 import koFonts from "../styles/fonts-ko.css?url";
 import "../styles/global.css";
-import { LOCALES, pathFor, useTranslations, type Locale } from "../i18n";
+import {
+  DEFAULT_LOCALE,
+  LOCALES,
+  pathFor,
+  useTranslations,
+  type Locale,
+} from "../i18n";
 
 interface Props {
   locale: Locale;
@@ -45,6 +51,17 @@ const cjkFonts = (
     string
   >
 )[locale.code];
+// For the language redirect on English pages: each locale's URL of this page, and the
+// locale for each primary language subtag. Chinese is split by script in the script itself.
+const localeUrls = Object.fromEntries(
+  LOCALES.map((l) => [l.code, pathFor(l.code, path)]),
+);
+const localeByLanguage = Object.fromEntries(
+  LOCALES.filter((l) => !l.lang.startsWith("zh")).map((l) => [
+    l.lang.split("-")[0].toLowerCase(),
+    l.code,
+  ]),
+);
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
@@ -63,6 +80,37 @@ const jsonLd = {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {
+      locale.code === DEFAULT_LOCALE && (
+        <script
+          is:inline
+          define:vars={{ localeUrls, localeByLanguage, defaultCode: DEFAULT_LOCALE }}
+        >
+          // English pages have no language prefix, so they are where first-time visitors land.
+          // Send them to their language: the one they picked before, else the browser's first supported one.
+          (() => {
+            let picked = null;
+            try {
+              picked = localStorage.getItem("hb-lang");
+            } catch {}
+            const fromTag = (tag) => {
+              const t = tag.toLowerCase();
+              if (t.split("-")[0] === "zh")
+                return /-(tw|hk|mo|hant)\b/.test(t) ? "zh-tw" : "zh-cn";
+              return localeByLanguage[t.split("-")[0]];
+            };
+            const code =
+              picked && localeUrls[picked]
+                ? picked
+                : (navigator.languages || [navigator.language])
+                    .map(fromTag)
+                    .find(Boolean);
+            if (code && code !== defaultCode)
+              location.replace(localeUrls[code] + location.search + location.hash);
+          })();
+        </script>
+      )
+    }
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />

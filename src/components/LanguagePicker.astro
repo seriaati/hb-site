@@ -39,6 +39,7 @@ const { locale, t, up = false, path = "" } = Astro.props;
       <li>
         <a
           href={pathFor(l.code, path)}
+          data-locale={l.code}
           hreflang={l.lang}
           lang={l.lang}
           aria-current={l.code === locale.code ? "page" : undefined}
@@ -52,6 +53,16 @@ const { locale, t, up = false, path = "" } = Astro.props;
 </details>
 
 <script>
+  // A picked language overrides the browser's on later visits (see the redirect in Base.astro).
+  document.addEventListener("click", (e) => {
+    const link = (e.target as Element).closest<HTMLElement>(
+      ".lang-picker [data-locale]",
+    );
+    if (!link) return;
+    try {
+      localStorage.setItem("hb-lang", link.dataset.locale!);
+    } catch {}
+  });
   // Close any open picker on an outside click or Escape.
   document.addEventListener("click", (e) => {
     document
