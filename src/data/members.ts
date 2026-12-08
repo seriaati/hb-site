@@ -6,6 +6,7 @@ export const ROLES = {
   contributors: "1452445065929560115",
   translators: "1010181916642787503",
   guide_writers: "1459757805442568263",
+  author: "1579878598590865589",
 } as const;
 
 export type Role = keyof typeof ROLES;

@@ -1,7 +1,9 @@
 ---
+import { Image } from "astro:assets";
 import Mark from "./Mark.astro";
 import LanguagePicker from "./LanguagePicker.astro";
 import { LINKS } from "../data/links";
+import { getMembers } from "../data/members";
 import { pathFor, type Locale, type T } from "../i18n";
 
 interface Props {
@@ -17,6 +19,7 @@ const links = [
   [LINKS.discord, t("footer.contact.discord_server")],
   [LINKS.donate, t("footer.sponsor")],
 ];
+const [author] = await getMembers("author");
 const madeBy = t("footer.made_by", {
   author: `<a href="${LINKS.author}" target="_blank" rel="noopener">@seria_ati</a>`,
 });
@@ -51,7 +54,16 @@ const madeBy = t("footer.made_by", {
       </ul>
     </nav>
     <div class="flex flex-col items-center gap-3 md:items-end">
-      <p class="prose-links text-sm text-mute" set:html={madeBy} />
+      <div class="flex items-center gap-2.5">
+        <Image
+          src={author.avatar_url}
+          alt=""
+          width={28}
+          height={28}
+          class="size-7 rounded-full object-cover"
+        />
+        <p class="prose-links text-sm text-mute" set:html={madeBy} />
+      </div>
       <a
         href={pathFor(locale.code, "members/")}
         class="text-xs text-mute underline decoration-line underline-offset-4 transition-colors hover:text-fg hover:decoration-fg"
