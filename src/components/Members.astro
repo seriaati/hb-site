@@ -15,6 +15,7 @@ const locale = localeOf(Astro.props.code);
 const t = useTranslations(locale.code);
 const path = "members/";
 const roles: Role[] = [
+  "author",
   "sponsors",
   "contributors",
   "translators",
@@ -68,8 +69,18 @@ const groups = await Promise.all(
                   height={40}
                   class="size-10 shrink-0 rounded-full object-cover"
                 />
-                <span class="truncate text-sm leading-tight text-fg">
-                  {m.display_name}
+                <span class="grid min-w-0 text-sm leading-tight">
+                  <span class="truncate text-fg">{m.display_name}</span>
+                  {role === "author" && (
+                    <a
+                      href={`https://discord.com/users/${m.id}`}
+                      target="_blank"
+                      rel="noopener"
+                      class="truncate text-xs text-mute underline decoration-line underline-offset-4 transition-colors hover:text-fg hover:decoration-fg"
+                    >
+                      @{m.username}
+                    </a>
+                  )}
                 </span>
               </li>
             ))}
