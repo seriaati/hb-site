@@ -213,6 +213,15 @@ faq:
       Check out the setup guides and command references in the <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">Docs</a>,
       or join our <a href="https://dsc.gg/hoyo-buddy" target="_blank" rel="noopener">Discord server</a> to ask questions and chat with the community.
 
+install:
+  meta_title: "Install | Hoyo Buddy"
+  title: "Install Hoyo Buddy"
+  description: "A feature-rich Discord bot to elevate your Hoyoverse experience."
+  server: "Add to Server"
+  server_note: "Let everyone use it"
+  apps: "Add to My Apps"
+  apps_note: "Use it anywhere"
+
 members:
   link: Everyone who helps
   meta_title: Members | Hoyo Buddy

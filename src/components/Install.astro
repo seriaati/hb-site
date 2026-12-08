@@ -1,0 +1,87 @@
+---
+import Base from "../layouts/Base.astro";
+import Mark from "./Mark.astro";
+import LanguagePicker from "./LanguagePicker.astro";
+import { LINKS } from "../data/links";
+import { localeOf, pathFor, useTranslations } from "../i18n";
+
+interface Props {
+  code: string;
+}
+
+const locale = localeOf(Astro.props.code);
+const t = useTranslations(locale.code);
+const path = "install/";
+---
+
+<Base locale={locale} path={path} title={t("install.meta_title")}>
+  <div class="flex min-h-svh flex-col">
+    <div class="section-wrap pt-5">
+      <header class="relative z-20 flex items-center justify-between gap-4">
+        <a
+          href={pathFor(locale.code)}
+          class="flex items-center gap-2.5 font-display text-[15px] font-semibold tracking-[-0.01em]"
+          aria-label={t("members.home")}
+        >
+          <Mark />
+          Hoyo Buddy
+        </a>
+        <LanguagePicker locale={locale} t={t} path={path} />
+      </header>
+    </div>
+
+    <main
+      id="main"
+      class="section-wrap flex flex-1 flex-col items-center justify-center gap-6 py-24 text-center"
+    >
+      <Mark class="h-auto w-16" />
+      <h1 class="section-title max-w-[16ch]">{t("install.title")}</h1>
+      <p class="lede max-w-[44ch] text-balance">{t("install.description")}</p>
+
+      <div class="mt-6 flex flex-col items-center gap-6 sm:flex-row sm:items-start">
+        <div class="flex flex-col items-center gap-2">
+          <a class="btn" href={LINKS.addToServer} target="_blank" rel="noopener">
+            <svg
+              class="size-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M8 12h8M12 8v8"></path>
+            </svg>
+            {t("install.server")}
+          </a>
+          <span class="text-sm text-mute">{t("install.server_note")}</span>
+        </div>
+        <div class="flex flex-col items-center gap-2">
+          <a
+            class="btn-ghost px-6 py-3.5 text-fg ring-1 ring-line"
+            href={LINKS.addToApps}
+            target="_blank"
+            rel="noopener"
+          >
+            <svg
+              class="size-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <path d="M10 4v4M2 8h20M6 4v4"></path>
+            </svg>
+            {t("install.apps")}
+          </a>
+          <span class="text-sm text-mute">{t("install.apps_note")}</span>
+        </div>
+      </div>
+    </main>
+  </div>
+</Base>

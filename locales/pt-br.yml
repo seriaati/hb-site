@@ -197,8 +197,14 @@ faq:
     question: "Onde posso conseguir ajuda?"
     answer: |
       Consulte os guias de configuração e lista de comandos na <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">Documentação</a>, ou entre no nosso <a href="https://dsc.gg/hoyo-buddy" target="_blank" rel="noopener">servidor no Discord</a> para tirar dúvidas com os membros da comunidade e o desenvolvedor.
-team:
-  title: Membros da Equipe
+install:
+  meta_title: "Instalar Hoyo Buddy | Hoyo Buddy"
+  title: "Instalar Hoyo Buddy"
+  description: "Um bot do Discord repleto de recursos para elevar sua experiência Hoyoverse."
+  server: "Adicionar ao Servidor"
+  server_note: "Deixe todos usarem"
+  apps: "Adicionar aos Meus Apps"
+  apps_note: "Use em qualquer lugar"
 
 members:
   link: Todos que ajudam
@@ -207,8 +213,6 @@ members:
   title: As pessoas por trás do Hoyo Buddy
   home: Voltar ao início
   roles:
-    team: Equipe principal
-    designers: Designers
     sponsors: Apoiadores
     contributors: Colaboradores
     translators: Tradutores
@@ -216,6 +220,7 @@ members:
 
 footer:
   description: "Todos os seus jogos da HoYoverse, reunidos no Discord."
+  made_by: ""
   quick_links:
     title: Links Rápidos
     github: Projeto no GitHub

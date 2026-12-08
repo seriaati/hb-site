@@ -76,7 +76,7 @@ auto:
 
 open:
   eyebrow: 社区
-  title: "由玩家打造，为玩家而生。"
+  title: 由玩家打造，为玩家而生。
   free:
     value: 免费
     label: 无广告，赞助者另享部分额外功能。
@@ -197,8 +197,14 @@ faq:
     question: 遇到问题去哪里获取帮助？
     answer: |
       请查看<a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">官方文档</a>中的配置教程与指令说明，或加入我们的 <a href="https://dsc.gg/hoyo-buddy" target="_blank" rel="noopener">Discord 服务器</a>向社区玩家与开发者寻求帮助。
-team:
-  title: 团队成员
+install:
+  meta_title: "安装 Hoyo Buddy | Hoyo Buddy"
+  title: "安装 Hoyo Buddy"
+  description: "一款功能丰富的机器人，能让你的 Hoyoverse 体验更上一层楼。"
+  server: "添加到服务器"
+  server_note: "让每个人都用"
+  apps: "添加到我的APP中"
+  apps_note: "随时随地使用"
 
 members:
   link: 所有帮忙的人
@@ -207,8 +213,6 @@ members:
   title: 打造 Hoyo Buddy 的人
   home: 返回首页
   roles:
-    team: 核心团队
-    designers: 设计师
     sponsors: 赞助者
     contributors: 贡献者
     translators: 译者
@@ -216,6 +220,7 @@ members:
 
 footer:
   description: 让你所有的米哈游游戏，在 Discord 融会贯通。
+  made_by: ""
   quick_links:
     title: 链接
     github: Github 项目界面

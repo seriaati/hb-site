@@ -197,8 +197,14 @@ faq:
     question: "Tôi có thể tìm sự trợ giúp ở đâu?"
     answer: |
       Hãy xem hướng dẫn cài đặt và bảng lệnh chi tiết tại trang <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">Tài liệu</a>, hoặc tham gia <a href="https://dsc.gg/hoyo-buddy" target="_blank" rel="noopener">Máy chủ Discord</a> của chúng tôi để đặt câu hỏi và trao đổi cùng cộng đồng.
-team:
-  title: Thành Viên Đội Ngữ
+install:
+  meta_title: "Thêm Hoyo Buddy | Hoyo Buddy"
+  title: "Thêm Hoyo Buddy"
+  description: "Một bot Discord mang theo mình mục tiêu nâng cao trải nghiệm Hoyoverse của bạn."
+  server: "Thêm vào Máy Chủ"
+  server_note: "Cho mọi người cùng dùng"
+  apps: "Thêm vào Ứng Dụng Của Tôi"
+  apps_note: "Để dùng ở mọi nơi"
 
 members:
   link: Những người đã chung tay
@@ -207,8 +213,6 @@ members:
   title: Những người đứng sau Hoyo Buddy
   home: Về trang chủ
   roles:
-    team: Đội ngũ phát triển
-    designers: Nhà thiết kế
     sponsors: Nhà tài trợ
     contributors: Người đóng góp
     translators: Người dịch
@@ -216,6 +220,7 @@ members:
 
 footer:
   description: "Tất cả tựa game HoYoverse của bạn, hội tụ ngay trên Discord."
+  made_by: ""
   quick_links:
     title: Quick Links
     github: Dự án trên GitHub

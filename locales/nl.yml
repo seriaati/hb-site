@@ -197,8 +197,14 @@ faq:
     question: "Waar kan ik terecht voor hulp?"
     answer: |
       Bekijk de handleidingen en commandolijsten op de <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">documentatiesite</a>, of kom gezellig langs in onze <a href="https://dsc.gg/hoyo-buddy" target="_blank" rel="noopener">Discord-server</a> om vragen te stellen aan de community en het team.
-team:
-  title: Teamleden
+install:
+  meta_title: "Installeer Hoyo Buddy | Hoyo Buddy"
+  title: "Installeer Hoyo Buddy"
+  description: "Een feature-rijke Discord bot om je Hoyoverse ervaring naar een hoger niveau te tillen."
+  server: "Toevoegen aan server"
+  server_note: "Laat iedereen er gebruik van maken"
+  apps: "Voeg toe aan Mijn Apps"
+  apps_note: "Gebruik het overal"
 
 members:
   link: Iedereen die meehelpt
@@ -207,8 +213,6 @@ members:
   title: De mensen achter Hoyo Buddy
   home: Terug naar de startpagina
   roles:
-    team: Kernteam
-    designers: Ontwerpers
     sponsors: Sponsors
     contributors: Bijdragers
     translators: Vertalers
@@ -216,6 +220,7 @@ members:
 
 footer:
   description: "Al je HoYoverse-games, overzichtelijk verenigd in Discord."
+  made_by: ""
   quick_links:
     title: Snelle links
     github: Project op GitHub

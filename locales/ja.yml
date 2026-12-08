@@ -76,7 +76,7 @@ auto:
 
 open:
   eyebrow: コミュニティ
-  title: "プレイヤーが、プレイヤーのために作りました。"
+  title: プレイヤーが、プレイヤーのために作りました。
   free:
     value: 無料
     label: 広告なし。スポンサー向けの追加機能もいくつかあります。
@@ -197,8 +197,14 @@ faq:
     question: 使い方がわからない時はどうすればいいですか？
     answer: |
       <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">公式ドキュメント</a>に詳しい導入手順とコマンド一覧を掲載しています。解決しない場合は、公式<a href="https://dsc.gg/hoyo-buddy" target="_blank" rel="noopener">Discordサーバー</a>にてお気軽にご質問ください。
-team:
-  title: チームメンバー
+install:
+  meta_title: "Hoyo Buddyをインストール | Hoyo Buddy"
+  title: "Hoyo Buddyをインストール"
+  description: "Hoyoverseエクスペリエンスを向上させる多機能Discordボット。"
+  server: "サーバーに追加"
+  server_note: "みんなで使用"
+  apps: "マイアプリに追加"
+  apps_note: "どこでも使用"
 
 members:
   link: 協力者の皆さん
@@ -207,8 +213,6 @@ members:
   title: Hoyo Buddyを支える人たち
   home: ホームに戻る
   roles:
-    team: コアチーム
-    designers: デザイナー
     sponsors: スポンサー
     contributors: コントリビューター
     translators: 翻訳者
@@ -216,6 +220,7 @@ members:
 
 footer:
   description: すべてのHoYoverseゲームを、Discord上でひとつに。
+  made_by: ""
   quick_links:
     title: クイックリンク
     github: GitHubプロジェクト
