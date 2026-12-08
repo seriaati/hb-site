@@ -44,7 +44,7 @@ worlds:
   planet:
     name: Petit Planet
     short: Petit Planet
-    place: "o Mar Estelar"
+    place: o Mar Estelar
 
 commands:
   eyebrow: Comandos
@@ -213,7 +213,7 @@ members:
   title: As pessoas por trás do Hoyo Buddy
   home: Voltar ao início
   roles:
-    author: "Desenvolvimento"
+    author: Desenvolvimento
     sponsors: Apoiadores
     contributors: Colaboradores
     translators: Tradutores
