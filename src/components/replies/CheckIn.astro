@@ -2,7 +2,8 @@
 // /check-in, recreated from hoyo_buddy/ui/hoyo/checkin.py and draw/funcs/hoyo/checkin.py (dark).
 import Message from "../discord/Message.astro";
 import Embed from "../discord/Embed.astro";
-import Glyph, { type GlyphName } from "../discord/Glyph.astro";
+import { Image } from "astro:assets";
+import { CALENDAR } from "../../data/checkin";
 import type { GameKey } from "../../data/worlds";
 import type { T } from "../../i18n";
 
@@ -21,17 +22,7 @@ const authors: Record<GameKey, string> = {
   planet: "Planet Tender (90xxxxx58)",
 };
 // The three latest claims, a chevron, then the next reward.
-const tiles: {
-  icon: GlyphName;
-  amount: string;
-  day: number;
-  claimed: boolean;
-}[] = [
-  { icon: "gem", amount: "x20", day: 5, claimed: true },
-  { icon: "coin", amount: "x5000", day: 6, claimed: true },
-  { icon: "ore", amount: "x3", day: 7, claimed: true },
-  { icon: "book", amount: "x3", day: 8, claimed: false },
-];
+const tiles = CALENDAR[game].map((r, i) => ({ ...r, day: 5 + i, claimed: i < 3 }));
 ---
 
 <Message t={t} game={game} command="/check-in">
@@ -63,8 +54,15 @@ const tiles: {
               i < 2 && "opacity-60",
             ]}
           >
-            <div class="relative grid aspect-square place-items-center bg-[#282b3b] text-[#e8d9a8]">
-              <Glyph name={x.icon} class="size-[46%]" />
+            <div class="relative grid aspect-square place-items-center bg-[#282b3b]">
+              <Image
+                src={x.icon}
+                alt={x.name}
+                width={96}
+                height={96}
+                class="size-[72%] object-contain"
+                loading="lazy"
+              />
               {x.claimed && (
                 <span class="absolute inset-0 grid place-items-center bg-black/40">
                   <svg
@@ -84,7 +82,7 @@ const tiles: {
             </div>
             <div class="grid bg-[#1e1717] py-1.5 text-center leading-tight text-white">
               <span class="text-[13px] font-medium tabular-nums">
-                {x.amount}
+                x{x.amount}
               </span>
               <span class="text-[10px] opacity-70">#{x.day}</span>
             </div>

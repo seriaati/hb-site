@@ -2,12 +2,12 @@
 import GamePicker from "./GamePicker.astro";
 import Message from "./discord/Message.astro";
 import Embed from "./discord/Embed.astro";
-import Glyph from "./discord/Glyph.astro";
 import Redeem from "./replies/Redeem.astro";
 import { Image } from "astro:assets";
-import primogem from "../assets/items/primogem.png";
-import jade from "../assets/items/jade.png";
-import polychrome from "../assets/items/polychrome.png";
+import mimoGenshin from "../assets/mimo/genshin.png";
+import mimoHsr from "../assets/mimo/hsr.png";
+import mimoZzz from "../assets/mimo/zzz.png";
+import { CURRENCY_DAY } from "../data/checkin";
 import { WORLDS, WORLD, worldVars, type GameKey } from "../data/worlds";
 import type { T } from "../i18n";
 
@@ -29,14 +29,6 @@ const TASKS = [
 const supports = (task: (typeof TASKS)[number], g: GameKey) =>
   (task.games as readonly string[]).includes(g);
 
-const reward: Record<GameKey, string> = {
-  genshin: "Primogem x20",
-  hsr: "Stellar Jade x20",
-  zzz: "Polychrome x20",
-  honkai: "Crystal x20",
-  tot: "S-Chip x30",
-  planet: "Lucasprout x10",
-};
 const author: Record<GameKey, string> = {
   genshin: "Traveler (812345678)",
   hsr: "Trailblazer (802345612)",
@@ -50,11 +42,11 @@ const mimoTasks = [
   [t("bot.mimo.tasks.check_in"), 20],
   [t("bot.mimo.tasks.community"), 20],
 ] as const;
-// The check-in reward's own icon, as the bot shows it. No icon source for HI3, ToT and Petit Planet.
-const rewardIcon: Partial<Record<GameKey, ImageMetadata>> = {
-  genshin: primogem,
-  hsr: jade,
-  zzz: polychrome,
+// The bot's MIMO_POINT emojis.
+const mimoPoint: Partial<Record<GameKey, ImageMetadata>> = {
+  genshin: mimoGenshin,
+  hsr: mimoHsr,
+  zzz: mimoZzz,
 };
 const style = Object.entries(worldVars(WORLD.genshin))
   .map(([k, v]) => `${k}:${v}`)
@@ -99,26 +91,17 @@ const style = Object.entries(worldVars(WORLD.genshin))
                             author={author[w.game]}
                             game={w.game}
                             title={t("bot.check_in.claimed")}
-                            description={reward[w.game]}
+                            description={`${CURRENCY_DAY[w.game].name} x${CURRENCY_DAY[w.game].amount}`}
                             footer={t("bot.check_in.claimed_footer")}
                           >
-                            {rewardIcon[w.game] ? (
-                              <Image
-                                slot="thumbnail"
-                                src={rewardIcon[w.game]!}
-                                alt=""
-                                width={64}
-                                height={64}
-                                class="size-16 shrink-0 object-contain"
-                              />
-                            ) : (
-                              <span
-                                slot="thumbnail"
-                                class="grid size-16 shrink-0 place-items-center rounded-lg bg-white/5 text-[#e8d9a8]"
-                              >
-                                <Glyph name="gem" class="size-8" />
-                              </span>
-                            )}
+                            <Image
+                              slot="thumbnail"
+                              src={CURRENCY_DAY[w.game].icon}
+                              alt=""
+                              width={64}
+                              height={64}
+                              class="size-16 shrink-0 object-contain"
+                            />
                           </Embed>
                         </Message>
                       )}
@@ -148,9 +131,12 @@ const style = Object.entries(worldVars(WORLD.genshin))
                                   <li>
                                     <span class="text-[#00a8fc]">{name}</span> -{" "}
                                     {pts}
-                                    <Glyph
-                                      name="coin"
-                                      class="inline size-3.5 align-[-2px] text-[#e8d9a8]"
+                                    <Image
+                                      src={mimoPoint[w.game]!}
+                                      alt=""
+                                      width={22}
+                                      height={22}
+                                      class="inline size-[1.375em] align-[-0.3em]"
                                     />
                                   </li>
                                 ))}
