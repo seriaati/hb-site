@@ -279,10 +279,10 @@ const placeStyle = (w: (typeof WORLDS)[number]) => {
     return `M ${Math.cos(s) * r} ${Math.sin(s) * r} A ${r} ${r} 0 0 1 ${Math.cos(e) * r} ${Math.sin(e) * r}`;
   }
 
-  function point(game: GameKey | null, opacity: string) {
+  function point(game: GameKey | null) {
     if (game) {
       arc.setAttribute("d", arcPath(angles[games.indexOf(game)]));
-      arc.setAttribute("opacity", opacity);
+      arc.setAttribute("opacity", "1");
     } else arc.setAttribute("opacity", "0");
   }
 
@@ -297,21 +297,21 @@ const placeStyle = (w: (typeof WORLDS)[number]) => {
     embs.forEach((b, i) =>
       b.setAttribute("aria-pressed", String(games[i] === game)),
     );
-    point(game, "1");
+    point(game);
   }
 
+  // Hover enters a world, and so does a tap on touch screens. Clicking doesn't toggle back
+  // to the overview, since the click lands right after the hover has already picked the game.
+  function pick(i: number) {
+    if (intro) return;
+    touched = true;
+    setGame(games[i], "hero");
+  }
   embs.forEach((b, i) => {
-    b.addEventListener("click", () => {
-      if (intro) return;
-      touched = true;
-      setGame(current === games[i] ? null : games[i], "hero");
-    });
-    // Hover only previews: the arc swings toward the emblem, faintly.
+    b.addEventListener("click", () => pick(i));
     b.addEventListener("pointerenter", (e) => {
-      if (!intro && e.pointerType === "mouse" && games[i] !== current)
-        point(games[i], "0.4");
+      if (e.pointerType === "mouse") pick(i);
     });
-    b.addEventListener("pointerleave", () => !intro && point(current, "1"));
   });
   core.addEventListener("click", () => !intro && setGame(null, "hero"));
   onGame((game) => show(game));
