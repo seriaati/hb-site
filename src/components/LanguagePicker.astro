@@ -9,11 +9,17 @@ interface Props {
 }
 
 const { locale, t, up = false, path = "" } = Astro.props;
+// A page has at most one picker of each direction (header and footer).
+const id = `lang-${up ? "up" : "down"}`;
 ---
 
-<details class="lang-picker relative">
-  <summary
-    class="flex cursor-pointer list-none items-center gap-2 rounded-full px-3 py-2 text-sm text-mute transition-colors hover:text-fg [&::-webkit-details-marker]:hidden"
+<div class="lang-picker">
+  <button
+    type="button"
+    popovertarget={id}
+    aria-controls={id}
+    class="flex cursor-pointer items-center gap-2 rounded-full px-3 py-2 text-sm text-mute transition-colors hover:text-fg"
+    style={`anchor-name:--${id}`}
     aria-label={`${t("nav.language")}: ${locale.label}`}
   >
     <svg
@@ -28,12 +34,15 @@ const { locale, t, up = false, path = "" } = Astro.props;
       <path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"></path>
     </svg>
     {locale.label}
-  </summary>
+  </button>
   <ul
+    id={id}
+    popover="auto"
     class:list={[
-      "absolute right-0 z-30 grid min-w-48 gap-0.5 rounded-2xl bg-surface p-1.5 text-sm text-[#ecedf3] shadow-[0_20px_50px_-20px_rgba(0,0,0,.35)] ring-1 ring-black/5",
-      up ? "bottom-full mb-2" : "top-full mt-2",
+      "lang-list min-w-48 gap-0.5 rounded-2xl bg-surface p-1.5 text-sm text-[#ecedf3] shadow-[0_20px_50px_-20px_rgba(0,0,0,.35)] ring-1 ring-black/5 open:grid",
+      up ? "up mb-2" : "mt-2",
     ]}
+    style={`position-anchor:--${id}`}
   >
     {LOCALES.map((l) => (
       <li>
@@ -50,7 +59,21 @@ const { locale, t, up = false, path = "" } = Astro.props;
       </li>
     ))}
   </ul>
-</details>
+</div>
+
+<style>
+  @supports (top: anchor(bottom)) {
+    .lang-list {
+      inset: auto;
+      top: anchor(bottom);
+      right: anchor(right);
+    }
+    .lang-list.up {
+      top: auto;
+      bottom: anchor(top);
+    }
+  }
+</style>
 
 <script>
   // A picked language overrides the browser's on later visits (see the redirect in Base.astro).
@@ -63,18 +86,34 @@ const { locale, t, up = false, path = "" } = Astro.props;
       localStorage.setItem("hb-lang", link.dataset.locale!);
     } catch {}
   });
-  // Close any open picker on an outside click or Escape.
-  document.addEventListener("click", (e) => {
-    document
-      .querySelectorAll<HTMLDetailsElement>(".lang-picker[open]")
-      .forEach((d) => {
-        if (!d.contains(e.target as Node)) d.open = false;
+
+  // Without CSS anchor positioning (Firefox, Safari), tether the list to its trigger here.
+  // An absolute element in the top layer is placed against the initial containing block,
+  // so it scrolls with the page and only needs placing again on resize.
+  if (!CSS.supports("top: anchor(bottom)")) {
+    const place = (list: HTMLElement) => {
+      const trigger = document
+        .querySelector(`[popovertarget="${list.id}"]`)!
+        .getBoundingClientRect();
+      const { clientWidth: w, clientHeight: h } = document.documentElement;
+      Object.assign(list.style, {
+        position: "absolute",
+        inset: "auto",
+        right: `${w - trigger.right - scrollX}px`,
+        ...(list.classList.contains("up")
+          ? { bottom: `${h - trigger.top - scrollY}px` }
+          : { top: `${trigger.bottom + scrollY}px` }),
       });
-  });
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape")
+    };
+    document.querySelectorAll<HTMLElement>(".lang-list").forEach((list) =>
+      list.addEventListener("beforetoggle", (e) => {
+        if ((e as ToggleEvent).newState === "open") place(list);
+      }),
+    );
+    addEventListener("resize", () =>
       document
-        .querySelectorAll<HTMLDetailsElement>(".lang-picker[open]")
-        .forEach((d) => (d.open = false));
-  });
+        .querySelectorAll<HTMLElement>(".lang-list:popover-open")
+        .forEach(place),
+    );
+  }
 </script>
