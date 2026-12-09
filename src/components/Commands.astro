@@ -67,17 +67,16 @@ const style = Object.entries(worldVars(WORLD.genshin))
 
         <div
           class="flex flex-wrap justify-center gap-x-6 gap-y-2 font-mono text-sm"
-          role="tablist"
+          role="group"
           aria-label={t("commands.eyebrow")}
         >
           {COMMANDS.map((c, i) => (
             <button
               type="button"
-              role="tab"
               data-cmd={c.key}
               data-slash={c.slash}
-              aria-selected={i === 0 ? "true" : "false"}
-              class="border-b border-transparent py-1 text-mute transition-[color,border-color,opacity] duration-300 hover:text-fg disabled:cursor-not-allowed disabled:opacity-30 aria-selected:border-fg aria-selected:text-fg"
+              aria-pressed={i === 0 ? "true" : "false"}
+              class="border-b border-transparent py-1 text-mute transition-[color,border-color,opacity] duration-300 hover:text-fg disabled:cursor-not-allowed disabled:opacity-30 aria-pressed:border-fg aria-pressed:text-fg"
             >
               /{c.slash}
             </button>
@@ -190,7 +189,7 @@ const style = Object.entries(worldVars(WORLD.genshin))
     if (!supported(cmd)) cmd = "check_in";
     tabs.forEach((b) => {
       b.disabled = !supported(b.dataset.cmd!);
-      b.setAttribute("aria-selected", String(b.dataset.cmd === cmd));
+      b.setAttribute("aria-pressed", String(b.dataset.cmd === cmd));
     });
     applyVars(root, worldVars(WORLD[game]));
     painter.set(game);
