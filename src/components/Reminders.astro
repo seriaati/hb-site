@@ -784,9 +784,11 @@ const icons = [
     }, 1000);
   }).observe(root);
 
-  // Pin grouping depends on the track width (e.g. a phone rotating).
+  // Pin grouping depends on the track width (e.g. a phone rotating). A hidden track is 0px
+  // wide and would merge every pin into one, so wait until it has a width again.
   new ResizeObserver(() => {
-    if (pinW && $("[data-pins]").clientWidth !== pinW) {
+    const w = $("[data-pins]").clientWidth;
+    if (w && w !== pinW) {
       build();
       set(f);
     }
