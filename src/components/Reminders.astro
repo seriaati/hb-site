@@ -124,7 +124,8 @@ const icons = [
         <div
           class="tl relative mt-6 cursor-ew-resize touch-none pt-[150px] select-none"
           tabindex="0"
-          aria-label={t("reminders.timeline")}
+          role="group"
+          aria-activedescendant="tl-cursor"
           data-tl
         >
           <div class="dm" role="status" data-dm>
@@ -158,7 +159,20 @@ const icons = [
             <div data-nights></div>
             <div data-ticks></div>
             <div data-pins></div>
-            <div class="cursor" data-cursor>
+            {/* A slider's children are hidden from assistive tech, so making the whole timeline the
+                slider would hide its pin buttons. The cursor is the slider instead, and focus stays
+                on the timeline through aria-activedescendant. */}
+            <div
+              class="cursor"
+              id="tl-cursor"
+              role="slider"
+              aria-label={t("reminders.timeline")}
+              aria-valuemin="0"
+              aria-valuemax="96"
+              aria-valuenow="0"
+              aria-valuetext={t("reminders.now")}
+              data-cursor
+            >
               <span class="when" data-when></span>
               <span class="knob"></span>
             </div>
@@ -593,6 +607,8 @@ const icons = [
           ? ` ${S["reminders.tomorrow"]}`
           : "");
     $("[data-when]").textContent = at;
+    cursor.setAttribute("aria-valuenow", String(Math.round(f * 96)));
+    cursor.setAttribute("aria-valuetext", at);
     const [top, rgb] = skyAt(key, d.getHours() + d.getMinutes() / 60);
     const lum = (c: number[]) =>
       (0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]) / 255;
