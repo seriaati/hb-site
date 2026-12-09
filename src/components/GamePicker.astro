@@ -34,7 +34,7 @@ const {
       type="button"
       data-game={w.game}
       aria-pressed={w.game === selected ? "true" : "false"}
-      class="flex items-center gap-2 rounded-full border border-line py-1.5 pr-3.5 pl-1.5 text-[13px] text-mute transition-[color,border-color,background-color] duration-300 hover:border-[color-mix(in_srgb,var(--fg)_40%,transparent)] hover:text-fg aria-pressed:border-accent aria-pressed:bg-[color-mix(in_srgb,var(--accent)_14%,transparent)] aria-pressed:text-fg"
+      class="flex items-center gap-2 rounded-full border border-line py-1.5 pr-3.5 pl-1.5 text-[0.8125rem] text-mute transition-[color,border-color,background-color] duration-300 hover:border-[color-mix(in_srgb,var(--fg)_40%,transparent)] hover:text-fg aria-pressed:border-accent aria-pressed:bg-[color-mix(in_srgb,var(--accent)_14%,transparent)] aria-pressed:text-fg"
     >
       <GameIcon game={w.game} size={20} />
       {t(`worlds.${w.game}.name`)}

@@ -81,10 +81,10 @@ const tiles = CALENDAR[game].map((r, i) => ({ ...r, day: 5 + i, claimed: i < 3 }
               )}
             </div>
             <div class="grid bg-[#1e1717] py-1.5 text-center leading-tight text-white">
-              <span class="text-[13px] font-medium tabular-nums">
+              <span class="text-[0.8125rem] font-medium tabular-nums">
                 x{x.amount}
               </span>
-              <span class="text-[10px] opacity-70">#{x.day}</span>
+              <span class="text-[0.625rem] opacity-70">#{x.day}</span>
             </div>
           </div>
         </>
@@ -92,10 +92,10 @@ const tiles = CALENDAR[game].map((r, i) => ({ ...r, day: 5 + i, claimed: i < 3 }
     </div>
   </Embed>
   <div class="flex flex-wrap gap-2">
-    <span class="rounded-[4px] bg-[#5865f2] px-4 py-1.5 text-[13px] font-medium text-white">
+    <span class="rounded-[4px] bg-[#5865f2] px-4 py-1.5 text-[0.8125rem] font-medium text-white">
       {t("bot.check_in.button")}
     </span>
-    <span class="flex items-center gap-1.5 rounded-[4px] bg-[#4e5058] px-4 py-1.5 text-[13px] font-medium text-white">
+    <span class="flex items-center gap-1.5 rounded-[4px] bg-[#4e5058] px-4 py-1.5 text-[0.8125rem] font-medium text-white">
       {t("bot.check_in.make_up")}
       <svg
         class="size-3"

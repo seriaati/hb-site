@@ -153,16 +153,16 @@
     @apply text-mute font-mono text-xs tracking-[0.08em] uppercase;
   }
   .section-title {
-    @apply font-display text-[clamp(32px,4.6vw,60px)] leading-[1.04] font-semibold tracking-[-0.035em];
+    @apply font-display text-[clamp(2rem,4.6vw,3.75rem)] leading-[1.04] font-semibold tracking-[-0.035em];
   }
   .lede {
-    @apply text-mute text-[clamp(16px,1.4vw,18px)] leading-relaxed;
+    @apply text-mute text-[clamp(1rem,1.4vw,1.125rem)] leading-relaxed;
   }
   .btn {
-    @apply bg-fg text-bg inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-[15px] font-medium transition-[background-color,color,transform] duration-200 hover:-translate-y-px;
+    @apply bg-fg text-bg inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-[0.9375rem] font-medium transition-[background-color,color,transform] duration-200 hover:-translate-y-px;
   }
   .btn-ghost {
-    @apply text-mute hover:text-fg inline-flex items-center gap-2 rounded-full px-4 py-3 text-[15px] transition-colors;
+    @apply text-mute hover:text-fg inline-flex items-center gap-2 rounded-full px-4 py-3 text-[0.9375rem] transition-colors;
   }
   .prose-links a {
     @apply text-fg decoration-line hover:decoration-fg underline underline-offset-4 transition-colors;

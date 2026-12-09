@@ -85,7 +85,7 @@ const placeStyle = (w: (typeof WORLDS)[number]) => {
       </div>
 
       <h1 class="w-full">
-        <span class="block font-display text-[clamp(20px,2.2vw,28px)] font-normal tracking-[-0.01em] text-mute transition-colors duration-700">
+        <span class="block font-display text-[clamp(1.25rem,2.2vw,1.75rem)] font-normal tracking-[-0.01em] text-mute transition-colors duration-700">
           {t("hero.pre")}
         </span>
         <span class="stack place mt-1 justify-items-center" data-variants>
@@ -125,7 +125,7 @@ const placeStyle = (w: (typeof WORLDS)[number]) => {
     height: var(--S);
   }
   .place {
-    --pmax: min(7vw, 100px);
+    --pmax: min(7vw, 6.25rem);
     line-height: 1.05;
   }
   .place > span:not([data-v=""]) {
@@ -203,7 +203,7 @@ const placeStyle = (w: (typeof WORLDS)[number]) => {
     border-radius: 999px;
     background: var(--bg);
     color: var(--fg);
-    font-size: 12px;
+    font-size: 0.75rem;
     line-height: 1.5;
     white-space: nowrap;
     pointer-events: none;

@@ -37,7 +37,7 @@ const lines = (s: string) => s.split("\n");
 >
   <div class="grid gap-2 px-4 pt-2 pb-4">
     {author && (
-      <p class="mt-1 flex items-center gap-2 text-[13px] font-medium text-[#f2f3f5]">
+      <p class="mt-1 flex items-center gap-2 text-[0.8125rem] font-medium text-[#f2f3f5]">
         {game && <GameIcon game={game} size={24} />}
         {author}
       </p>
@@ -46,13 +46,13 @@ const lines = (s: string) => s.split("\n");
       <div class="grid min-w-0 flex-1 gap-2">
         {title && <p class="mt-1 font-semibold text-[#f2f3f5]">{title}</p>}
         {description && (
-          <p class="text-[14px]">
+          <p class="text-[0.875rem]">
             {lines(description).map((l, i) => (i ? [<br />, l] : l))}
           </p>
         )}
         <slot name="description" />
         {fields.length > 0 && (
-          <dl class="grid grid-cols-2 gap-x-4 gap-y-2 text-[14px]">
+          <dl class="grid grid-cols-2 gap-x-4 gap-y-2 text-[0.875rem]">
             {fields.map((f) => (
               <div class:list={[!f.inline && "col-span-2"]}>
                 <dt class="font-semibold text-[#f2f3f5]">{f.name}</dt>
