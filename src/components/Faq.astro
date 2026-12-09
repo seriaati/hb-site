@@ -51,6 +51,33 @@ const items = [
 </section>
 
 <style>
+  /* Answers slide open and shut. Where interpolate-size is missing (Firefox, Safari),
+     the script below runs the same animation instead. */
+  @supports (interpolate-size: allow-keywords) {
+    @media (prefers-reduced-motion: no-preference) {
+      [data-faq] details::details-content {
+        interpolate-size: allow-keywords;
+        overflow: clip;
+        contain: layout;
+        block-size: 0;
+        opacity: 0;
+        transition:
+          block-size 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+          opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+          content-visibility 0.3s allow-discrete;
+      }
+      [data-faq] details[open]::details-content {
+        block-size: auto;
+        opacity: 1;
+        transition-duration: 0.42s;
+        transition-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+      /* As in the scripted version, the icon turns back once the answer has closed. */
+      [data-faq] details:not([open]) .bar {
+        transition-delay: 0.3s;
+      }
+    }
+  }
   .body :global(code) {
     font-family: var(--font-mono);
     font-size: 0.9em;
@@ -61,42 +88,44 @@ const items = [
 <script>
   import { reducedMotion } from "../scripts/scenes";
 
-  // Answers slide open and shut instead of snapping.
-  for (const d of document.querySelectorAll<HTMLDetailsElement>(
-    "[data-faq] details",
-  )) {
-    const body = d.querySelector<HTMLElement>(".body")!;
-    let anim: Animation | null = null;
-    d.querySelector("summary")!.addEventListener("click", (e) => {
-      if (reducedMotion()) return;
-      e.preventDefault();
-      const opening = !d.open || d.classList.contains("closing");
-      const from = d.open ? body.getBoundingClientRect().height : 0;
-      anim?.cancel();
-      if (opening) {
-        d.classList.remove("closing");
-        d.open = true;
-        anim = body.animate(
-          [
-            { height: `${from}px`, opacity: from ? 1 : 0 },
-            { height: `${body.scrollHeight}px`, opacity: 1 },
-          ],
-          { duration: 420, easing: "cubic-bezier(.2,.8,.2,1)" },
-        );
-      } else {
-        d.classList.add("closing");
-        anim = body.animate(
-          [
-            { height: `${from}px`, opacity: 1 },
-            { height: "0px", opacity: 0 },
-          ],
-          { duration: 300, easing: "cubic-bezier(.4,0,.2,1)" },
-        );
-        anim.onfinish = () => {
-          d.open = false;
+  // Answers slide open and shut instead of snapping (CSS does this where interpolate-size exists).
+  if (!CSS.supports("interpolate-size", "allow-keywords")) {
+    for (const d of document.querySelectorAll<HTMLDetailsElement>(
+      "[data-faq] details",
+    )) {
+      const body = d.querySelector<HTMLElement>(".body")!;
+      let anim: Animation | null = null;
+      d.querySelector("summary")!.addEventListener("click", (e) => {
+        if (reducedMotion()) return;
+        e.preventDefault();
+        const opening = !d.open || d.classList.contains("closing");
+        const from = d.open ? body.getBoundingClientRect().height : 0;
+        anim?.cancel();
+        if (opening) {
           d.classList.remove("closing");
-        };
-      }
-    });
+          d.open = true;
+          anim = body.animate(
+            [
+              { height: `${from}px`, opacity: from ? 1 : 0 },
+              { height: `${body.scrollHeight}px`, opacity: 1 },
+            ],
+            { duration: 420, easing: "cubic-bezier(.2,.8,.2,1)" },
+          );
+        } else {
+          d.classList.add("closing");
+          anim = body.animate(
+            [
+              { height: `${from}px`, opacity: 1 },
+              { height: "0px", opacity: 0 },
+            ],
+            { duration: 300, easing: "cubic-bezier(.4,0,.2,1)" },
+          );
+          anim.onfinish = () => {
+            d.open = false;
+            d.classList.remove("closing");
+          };
+        }
+      });
+    }
   }
 </script>
