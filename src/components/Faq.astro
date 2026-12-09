@@ -17,10 +17,16 @@ const items = [
 ];
 ---
 
-<section id="faq" class="scroll-mt-6 py-24 sm:py-32">
+<section
+  id="faq"
+  class="scroll-mt-6 py-24 sm:py-32"
+  aria-labelledby="faq-heading"
+>
   <div class="section-wrap flex flex-col items-center gap-4 text-center">
     <p class="eyebrow">{t("faq.title")}</p>
-    <h2 class="section-title">{t("faq.heading")}</h2>
+    <h2 id="faq-heading" class="section-title">
+      {t("faq.heading")}
+    </h2>
     <p class="lede">{t("faq.description")}</p>
   </div>
   <div class="section-wrap mt-12 max-w-3xl" data-faq>
