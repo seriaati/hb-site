@@ -24,6 +24,9 @@ import zhFonts from "../styles/fonts-zh.css?url";
 import jaFonts from "../styles/fonts-ja.css?url";
 import koFonts from "../styles/fonts-ko.css?url";
 import "../styles/global.css";
+// The hero's heading and body text; Vietnamese pages use Be Vietnam Pro instead.
+import funnelDisplay600 from "@fontsource/funnel-display/files/funnel-display-latin-600-normal.woff2?url";
+import funnelSans400 from "@fontsource/funnel-sans/files/funnel-sans-latin-400-normal.woff2?url";
 import {
   DEFAULT_LOCALE,
   LOCALES,
@@ -126,6 +129,10 @@ const jsonLd = {
       hreflang="x-default"
       href={new URL(pathFor("en", path), site).href}
     />
+    {locale.lang !== "vi" &&
+      [funnelDisplay600, funnelSans400].map((href) => (
+        <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />
+      ))}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
