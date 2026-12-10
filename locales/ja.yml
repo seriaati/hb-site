@@ -44,7 +44,7 @@ worlds:
   planet:
     name: プチプラネット
     short: プチプラネット
-    place: "星の海"
+    place: 星の海
 
 commands:
   eyebrow: コマンド
@@ -213,7 +213,7 @@ members:
   title: Hoyo Buddyを支える人たち
   home: ホームに戻る
   roles:
-    author: "制作者"
+    author: 制作者
     sponsors: スポンサー
     contributors: コントリビューター
     translators: 翻訳者

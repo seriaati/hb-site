@@ -44,7 +44,7 @@ worlds:
   planet:
     name: Petit Planet
     short: Petit Planet
-    place: "the Starsea"
+    place: the Starsea
 
 commands:
   eyebrow: Commando's
@@ -213,7 +213,7 @@ members:
   title: De mensen achter Hoyo Buddy
   home: Terug naar de startpagina
   roles:
-    author: "Maker"
+    author: Maker
     sponsors: Sponsors
     contributors: Bijdragers
     translators: Vertalers

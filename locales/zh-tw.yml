@@ -44,7 +44,7 @@ worlds:
   planet:
     name: 星布谷地
     short: 星布谷地
-    place: "星海"
+    place: 星海
 
 commands:
   eyebrow: 指令
@@ -213,7 +213,7 @@ members:
   title: 打造 Hoyo Buddy 的人
   home: 回到首頁
   roles:
-    author: "作者"
+    author: 作者
     sponsors: 贊助者
     contributors: 貢獻者
     translators: 譯者

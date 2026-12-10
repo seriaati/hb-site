@@ -44,7 +44,7 @@ worlds:
   planet:
     name: 쁘띠플래닛
     short: 쁘띠플래닛
-    place: "별바다"
+    place: 별바다
 
 commands:
   eyebrow: 명령어
@@ -213,7 +213,7 @@ members:
   title: Hoyo Buddy를 만드는 사람들
   home: 홈으로 돌아가기
   roles:
-    author: "제작자"
+    author: 제작자
     sponsors: 후원자
     contributors: 기여자
     translators: 번역가
