@@ -34,13 +34,22 @@ const path = "install/";
       id="main"
       class="section-wrap flex flex-1 flex-col items-center justify-center gap-6 py-24 text-center"
     >
-      <Mark class="h-auto w-16" />
-      <h1 class="section-title max-w-[16ch]">{t("install.title")}</h1>
-      <p class="lede max-w-[44ch] text-balance">{t("install.description")}</p>
+      <span class="mark">
+        <Mark class="h-auto w-16" />
+      </span>
+      <h1 class="section-title fade max-w-[16ch]">{t("install.title")}</h1>
+      <p class="lede fade max-w-[44ch] text-balance">
+        {t("install.description")}
+      </p>
 
-      <div class="mt-6 flex flex-col items-center gap-6 sm:flex-row sm:items-start">
+      <div class="fade mt-6 flex flex-col items-center gap-6 sm:flex-row sm:items-start">
         <div class="flex flex-col items-center gap-2">
-          <a class="btn" href={LINKS.addToServer} target="_blank" rel="noopener">
+          <a
+            class="btn"
+            href={LINKS.addToServer}
+            target="_blank"
+            rel="noopener"
+          >
             <svg
               class="size-4"
               viewBox="0 0 24 24"
@@ -85,3 +94,39 @@ const path = "install/";
     </main>
   </div>
 </Base>
+
+<style>
+  /* The same pop as the homepage's mark at the end of its intro. */
+  .mark {
+    display: grid;
+    animation: pop 0.65s cubic-bezier(0.2, 0.8, 0.2, 1) 0.15s both;
+  }
+  @keyframes pop {
+    0% {
+      opacity: 0;
+      scale: 0.5;
+    }
+    15% {
+      opacity: 1;
+    }
+    50% {
+      scale: 1.14;
+    }
+  }
+  .fade {
+    animation: fade 0.6s ease 0.45s both;
+  }
+  @keyframes fade {
+    from {
+      opacity: 0;
+    }
+  }
+
+  /* The global reduced-motion rule shortens durations but not delays, which would leave items hidden. */
+  @media (prefers-reduced-motion: reduce) {
+    .mark,
+    .fade {
+      animation: none;
+    }
+  }
+</style>
