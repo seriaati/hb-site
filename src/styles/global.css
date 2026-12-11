@@ -158,11 +158,37 @@
   .lede {
     @apply text-mute text-[clamp(1rem,1.4vw,1.125rem)] leading-relaxed;
   }
+  .btn,
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-[0.9375rem] font-medium;
+    transition:
+      background-color 0.35s,
+      box-shadow 0.35s;
+  }
+  .btn svg,
+  .btn-ghost svg {
+    transition: scale 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
   .btn {
-    @apply bg-fg text-bg inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-[0.9375rem] font-medium transition-[background-color,color,transform] duration-200 hover:-translate-y-px;
+    @apply bg-fg text-bg;
   }
   .btn-ghost {
-    @apply text-mute hover:text-fg inline-flex items-center gap-2 rounded-full px-4 py-3 text-[0.9375rem] transition-colors;
+    @apply text-fg;
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+  /* Buttons stay put on hover and their icon grows, like the hero's emblems. */
+  @media (hover: hover) {
+    .btn:hover {
+      background-color: color-mix(in srgb, var(--fg) 84%, var(--bg));
+    }
+    .btn-ghost:hover {
+      background-color: color-mix(in srgb, var(--fg) 6%, transparent);
+      box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--fg) 30%, transparent);
+    }
+    .btn:hover svg,
+    .btn-ghost:hover svg {
+      scale: 1.12;
+    }
   }
   .prose-links a {
     @apply text-fg decoration-line hover:decoration-fg underline underline-offset-4 transition-colors;
