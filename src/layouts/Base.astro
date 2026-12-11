@@ -65,17 +65,27 @@ const localeByLanguage = Object.fromEntries(
     l.code,
   ]),
 );
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  name: "Hoyo Buddy",
-  applicationCategory: "GameApplication",
-  operatingSystem: "Discord",
-  description,
-  url: new URL(pathFor(locale.code), site).href,
-  image,
-  offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-};
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    name: "Hoyo Buddy",
+    applicationCategory: "GameApplication",
+    operatingSystem: "Discord",
+    description,
+    url: new URL(pathFor(locale.code), site).href,
+    image,
+    offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+  },
+  // Google takes the site name shown in results from this, read on the root homepage.
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Hoyo Buddy",
+    alternateName: ["HoyoBuddy", "Hoyo Buddy Discord Bot"],
+    url: site.href,
+  },
+];
 ---
 
 <!doctype html>
