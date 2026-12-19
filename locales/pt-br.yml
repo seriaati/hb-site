@@ -44,7 +44,7 @@ worlds:
   planet:
     name: Petit Planet
     short: Petit Planet
-    place: o Mar Estelar
+    place: "o Mar Estelar"
 
 commands:
   eyebrow: Comandos
@@ -196,7 +196,7 @@ faq:
   help:
     question: "Onde posso conseguir ajuda?"
     answer: |
-      Consulte os guias de configuração e lista de comandos na <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">Documentação</a>, ou entre no nosso <a href="https://dsc.gg/hoyo-buddy" target="_blank" rel="noopener">servidor no Discord</a> para tirar dúvidas com os membros da comunidade e o desenvolvedor.
+      Consulte os guias de configuração e lista de comandos na <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">Documentação</a>, ou entre no nosso <a href="https://link.seria.moe/dc" target="_blank" rel="noopener">servidor no Discord</a> para tirar dúvidas com os membros da comunidade e o desenvolvedor.
 install:
   meta_title: "Instalar Hoyo Buddy | Hoyo Buddy"
   title: "Instalar Hoyo Buddy"
@@ -206,6 +206,23 @@ install:
   apps: "Adicionar aos Meus Apps"
   apps_note: "Use em qualquer lugar"
 
+thank_you:
+  meta_title: "Obrigado | Hoyo Buddy"
+  title: "Obrigado"
+  description: "Obrigado por adicionar o Hoyo Buddy e bem-vindo a uma experiência Hoyoverse elevada."
+  getting_started: "Primeiros Passos"
+  accounts:
+    title: "Adicione suas contas"
+    description: "Conecte suas contas da Hoyoverse para desbloquear o check-in diário automático e resgate automático de códigos."
+  cards:
+    title: "Gere cards de personagens"
+    description: "Crie lindos cards de personagens e equipes para mostrar suas builds."
+  settings:
+    title: "Personalize suas configurações"
+    description: "Altere as preferências de idioma, notificação e tema."
+  support: "Servidor de Suporte"
+  features: "Lista de Recursos"
+
 members:
   link: Todos que ajudam
   meta_title: Membros | Hoyo Buddy
@@ -213,7 +230,7 @@ members:
   title: As pessoas por trás do Hoyo Buddy
   home: Voltar ao início
   roles:
-    author: Desenvolvimento
+    author: "Desenvolvimento"
     sponsors: Apoiadores
     contributors: Colaboradores
     translators: Tradutores
