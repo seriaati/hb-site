@@ -165,10 +165,6 @@
       background-color 0.35s,
       box-shadow 0.35s;
   }
-  .btn svg,
-  .btn-ghost svg {
-    transition: scale 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
-  }
   .btn {
     @apply bg-fg text-bg;
   }
@@ -176,7 +172,7 @@
     @apply text-fg;
     box-shadow: inset 0 0 0 1px var(--line);
   }
-  /* Buttons stay put on hover and their icon grows, like the hero's emblems. */
+  /* Buttons stay put on hover. */
   @media (hover: hover) {
     .btn:hover {
       background-color: color-mix(in srgb, var(--fg) 84%, var(--bg));
@@ -184,10 +180,6 @@
     .btn-ghost:hover {
       background-color: color-mix(in srgb, var(--fg) 6%, transparent);
       box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--fg) 30%, transparent);
-    }
-    .btn:hover svg,
-    .btn-ghost:hover svg {
-      scale: 1.12;
     }
   }
   .prose-links a {
