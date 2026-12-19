@@ -44,7 +44,7 @@ worlds:
   planet:
     name: Petit Planet
     short: Petit Planet
-    place: el Mar Estelar
+    place: "el Mar Estelar"
 
 commands:
   eyebrow: Comandos
@@ -196,7 +196,7 @@ faq:
   help:
     question: "¿Dónde puedo conseguir ayuda?"
     answer: |
-      Consulta las guías de configuración y listas de comandos en la <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">documentación oficial</a>, o únete a nuestro <a href="https://dsc.gg/hoyo-buddy" target="_blank" rel="noopener">servidor de Discord</a> para resolver dudas con la comunidad y el desarrollador.
+      Consulta las guías de configuración y listas de comandos en la <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">documentación oficial</a>, o únete a nuestro <a href="https://link.seria.moe/dc" target="_blank" rel="noopener">servidor de Discord</a> para resolver dudas con la comunidad y el desarrollador.
 install:
   meta_title: "Instalar Hoyo Buddy | Hoyo Buddy"
   title: "Instalar Hoyo Buddy"
@@ -206,6 +206,23 @@ install:
   apps: "Agregar a Mis aplicaciones"
   apps_note: "Úsalo donde sea"
 
+thank_you:
+  meta_title: "Gracias | Hoyo Buddy"
+  title: "Gracias"
+  description: "Gracias por agregar Hoyo Buddy, y bienvenido a una gran experiencia de Hoyoverse."
+  getting_started: "Empecemos"
+  accounts:
+    title: "Agrega tus cuentas"
+    description: "Conecta tus cuentas de Hoyoverse para desbloquear el login diario automático y el canje de código automático."
+  cards:
+    title: "Genera tarjetas de personajes"
+    description: "Crea hermosas tarjetas de personajes y equipos para compartir tus builds."
+  settings:
+    title: "Personaliza tu configuración"
+    description: "Cambia las preferencias de idioma, notificaciones y apariencia."
+  support: "Servidor de soporte"
+  features: "Lista de características"
+
 members:
   link: Todos los que ayudan
   meta_title: Miembros | Hoyo Buddy
@@ -213,7 +230,7 @@ members:
   title: Quienes están detrás de Hoyo Buddy
   home: Volver al inicio
   roles:
-    author: Desarrollo
+    author: "Desarrollo"
     sponsors: Patrocinadores
     contributors: Colaboradores
     translators: Traductores
