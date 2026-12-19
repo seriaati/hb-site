@@ -196,7 +196,7 @@ faq:
   help:
     question: "Onde posso conseguir ajuda?"
     answer: |
-      Consulte os guias de configuração e lista de comandos na <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">Documentação</a>, ou entre no nosso <a href="https://dsc.gg/hoyo-buddy" target="_blank" rel="noopener">servidor no Discord</a> para tirar dúvidas com os membros da comunidade e o desenvolvedor.
+      Consulte os guias de configuração e lista de comandos na <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">Documentação</a>, ou entre no nosso <a href="https://link.seria.moe/dc" target="_blank" rel="noopener">servidor no Discord</a> para tirar dúvidas com os membros da comunidade e o desenvolvedor.
 install:
   meta_title: "Instalar Hoyo Buddy | Hoyo Buddy"
   title: "Instalar Hoyo Buddy"

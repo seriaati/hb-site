@@ -196,7 +196,7 @@ faq:
   help:
     question: 遇到問題時該去哪裡尋求協助？
     answer: |
-      請查閱<a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">官方說明文件</a>中的設定教學，或加入我們的 <a href="https://dsc.gg/hoyo-buddy" target="_blank" rel="noopener">Discord 伺服器</a>向社群成員與開發者尋求協助。
+      請查閱<a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">官方說明文件</a>中的設定教學，或加入我們的 <a href="https://link.seria.moe/dc" target="_blank" rel="noopener">Discord 伺服器</a>向社群成員與開發者尋求協助。
 install:
   meta_title: "安裝 Hoyo Buddy | Hoyo Buddy"
   title: "安裝 Hoyo Buddy"
