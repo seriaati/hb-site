@@ -44,7 +44,7 @@ worlds:
   planet:
     name: Petit Planet
     short: Petit Planet
-    place: Biển Sao
+    place: "Biển Sao"
 
 commands:
   eyebrow: Các Lệnh
@@ -196,7 +196,7 @@ faq:
   help:
     question: "Tôi có thể tìm sự trợ giúp ở đâu?"
     answer: |
-      Hãy xem hướng dẫn cài đặt và bảng lệnh chi tiết tại trang <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">Tài liệu</a>, hoặc tham gia <a href="https://dsc.gg/hoyo-buddy" target="_blank" rel="noopener">Máy chủ Discord</a> của chúng tôi để đặt câu hỏi và trao đổi cùng cộng đồng.
+      Hãy xem hướng dẫn cài đặt và bảng lệnh chi tiết tại trang <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">Tài liệu</a>, hoặc tham gia <a href="https://link.seria.moe/dc" target="_blank" rel="noopener">Máy chủ Discord</a> của chúng tôi để đặt câu hỏi và trao đổi cùng cộng đồng.
 install:
   meta_title: "Thêm Hoyo Buddy | Hoyo Buddy"
   title: "Thêm Hoyo Buddy"
@@ -206,6 +206,23 @@ install:
   apps: "Thêm vào Ứng Dụng Của Tôi"
   apps_note: "Để dùng ở mọi nơi"
 
+thank_you:
+  meta_title: "Cảm ơn bạn | Hoyo Buddy"
+  title: "Cảm ơn bạn"
+  description: "Cảm ơn bạn vì đã tin dùng Hoyo Buddy, Giờ thì hãy sẵn sàng cho một trải nghiệm Hoyoverse đỉnh cao nào!"
+  getting_started: "Bắt đầu sử dụng"
+  accounts:
+    title: "Thêm tài khoản của bạn"
+    description: "Kết nối tài khoản Hoyoverse của bạn để sử dụng tính năng tự động điểm danh hằng ngày và tự động đổi mã quà."
+  cards:
+    title: "Tạo ảnh build nhân vật"
+    description: "Đưa build nhân vật và đội hình của bạn vào những mẫu ảnh tuyệt đẹp."
+  settings:
+    title: "Tùy chỉnh thiết lập của bạn"
+    description: "Tùy chỉnh ngôn ngữ, thông báo và chủ đề theo ý thích của bản thân."
+  support: "Server hỗ trợ"
+  features: "Danh sách tính năng"
+
 members:
   link: Những người đã chung tay
   meta_title: Thành viên | Hoyo Buddy
@@ -213,7 +230,7 @@ members:
   title: Những người đứng sau Hoyo Buddy
   home: Về trang chủ
   roles:
-    author: Tác giả
+    author: "Tác giả"
     sponsors: Nhà tài trợ
     contributors: Người đóng góp
     translators: Người dịch
