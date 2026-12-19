@@ -206,6 +206,23 @@ install:
   apps: "내 앱에 추가하기"
   apps_note: "어디서든 자유롭게 사용하기"
 
+thank_you:
+  meta_title: "감사합니다 | Hoyo Buddy"
+  title: "감사합니다."
+  description: "Hoyo Buddy를 이용해주셔서 감사합니다! 더욱 편리해진 호요버스 라이프를 즐겨보세요."
+  getting_started: "시작하기"
+  accounts:
+    title: "계정 연동하기"
+    description: "계정을 연동하면 매일 자동으로 출석체크를 하고 리딤 코드를 대신 입력해 드려요."
+  cards:
+    title: "캐릭터 카드 만들기"
+    description: "나만의 캐릭터와 팀 조합을 멋진 카드로 제작해 보세요. 공들여 맞춘 세팅을 친구들에게 자랑할 수 있습니다."
+  settings:
+    title: "개인 맞춤 설정"
+    description: "사용 언어와 알림 설정, 다크 모드 등 테마를 내 마음대로 변경할 수 있습니다."
+  support: "서포트 서버"
+  features: "주요 기능 안내"
+
 members:
   link: 도움을 주신 분들
   meta_title: 멤버 | Hoyo Buddy

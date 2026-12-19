@@ -206,6 +206,23 @@ install:
   apps: "新增到我的應用程式中"
   apps_note: "隨時隨地使用"
 
+thank_you:
+  meta_title: "謝謝 | Hoyo Buddy"
+  title: "謝謝"
+  description: "感謝新增 Hoyo Buddy，歡迎來到更上一層樓的 Hoyoverse 體驗。"
+  getting_started: "開始使用"
+  accounts:
+    title: "新增帳戶"
+    description: "連結你的 Hoyoverse 帳戶並解鎖自動每日簽到和自動兌換兌換碼功能。"
+  cards:
+    title: "生成角色卡片"
+    description: "創建優美的角色和隊伍卡片來展示你的面板配置。"
+  settings:
+    title: "自定義設置"
+    description: "變更語言、通知及主題外觀。"
+  support: "支援伺服器"
+  features: "功能列表"
+
 members:
   link: 所有幫忙的人
   meta_title: 成員 | Hoyo Buddy

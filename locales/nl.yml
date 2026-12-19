@@ -206,6 +206,23 @@ install:
   apps: "Voeg toe aan Mijn Apps"
   apps_note: "Gebruik het overal"
 
+thank_you:
+  meta_title: "Bedankt | Hoyo Buddy"
+  title: "Bedankt"
+  description: "Bedankt voor het toevoegen van Hoyo Buddy, en welkom bij een verbeterde Hoyoverse ervaring."
+  getting_started: "Om te beginnen"
+  accounts:
+    title: "Voeg je accounts toe"
+    description: "Verbind je Hoyoverse accounts om automatische dagelijkse check-ins en inwisselen van codes te activeren."
+  cards:
+    title: "Genereer karakter kaarten"
+    description: "Maak prachtige karakter en team kaarten om je builds te laten zien."
+  settings:
+    title: "Pas je instellingen aan"
+    description: "Wijzig taal, meldingen en themavoorkeuren."
+  support: "Ondersteunings Server"
+  features: "Functielijst"
+
 members:
   link: Iedereen die meehelpt
   meta_title: Leden | Hoyo Buddy

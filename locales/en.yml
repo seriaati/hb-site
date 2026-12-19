@@ -222,6 +222,23 @@ install:
   apps: "Add to My Apps"
   apps_note: "Use it anywhere"
 
+thank_you:
+  meta_title: "Thank You | Hoyo Buddy"
+  title: "Thank You"
+  description: "Thanks for adding Hoyo Buddy, and welcome to an elevated Hoyoverse experience."
+  getting_started: "Getting Started"
+  accounts:
+    title: "Add your accounts"
+    description: "Connect your Hoyoverse accounts to unlock auto daily check-in and auto code redeem."
+  cards:
+    title: "Generate character cards"
+    description: "Create beautiful character and team cards to show off your builds."
+  settings:
+    title: "Customize your settings"
+    description: "Change language, notification, and theme preferences."
+  support: "Support Server"
+  features: "Feature List"
+
 members:
   link: Everyone who helps
   meta_title: Members | Hoyo Buddy

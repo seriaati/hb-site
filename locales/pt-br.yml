@@ -206,6 +206,23 @@ install:
   apps: "Adicionar aos Meus Apps"
   apps_note: "Use em qualquer lugar"
 
+thank_you:
+  meta_title: "Obrigado | Hoyo Buddy"
+  title: "Obrigado"
+  description: "Obrigado por adicionar o Hoyo Buddy e bem-vindo a uma experiência Hoyoverse elevada."
+  getting_started: "Primeiros Passos"
+  accounts:
+    title: "Adicione suas contas"
+    description: "Conecte suas contas da Hoyoverse para desbloquear o check-in diário automático e resgate automático de códigos."
+  cards:
+    title: "Gere cards de personagens"
+    description: "Crie lindos cards de personagens e equipes para mostrar suas builds."
+  settings:
+    title: "Personalize suas configurações"
+    description: "Altere as preferências de idioma, notificação e tema."
+  support: "Servidor de Suporte"
+  features: "Lista de Recursos"
+
 members:
   link: Todos que ajudam
   meta_title: Membros | Hoyo Buddy

@@ -206,6 +206,23 @@ install:
   apps: "マイアプリに追加"
   apps_note: "どこでも使用"
 
+thank_you:
+  meta_title: "ありがとうございます | Hoyo Buddy"
+  title: "ありがとうございます"
+  description: "Hoyo Buddyを追加していただき、ありがとうございます。より良いHoyoverseエクスペリエンスへようこそ。"
+  getting_started: "はじめに"
+  accounts:
+    title: "アカウントを追加"
+    description: "Hoyoverseアカウントを連携して、自動デイリーチェックインと自動コード交換を利用しましょう。"
+  cards:
+    title: "キャラクターカードを生成"
+    description: "美しいキャラクターカードやチームカードを作成して、あなたのビルドを披露しましょう。"
+  settings:
+    title: "設定をカスタマイズ"
+    description: "言語、通知、テーマの設定を変更できます。"
+  support: "サポートサーバー"
+  features: "機能一覧"
+
 members:
   link: 協力者の皆さん
   meta_title: メンバー | Hoyo Buddy

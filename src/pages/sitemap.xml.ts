@@ -1,7 +1,7 @@
 import type { APIRoute } from "astro";
 import { LOCALES, pathFor } from "../i18n";
 
-const PAGES = ["", "members/", "install/"];
+const PAGES = ["", "members/", "install/", "thank-you/"];
 
 // One URL per page and language, each listing every alternate.
 export const GET: APIRoute = ({ site }) => {
