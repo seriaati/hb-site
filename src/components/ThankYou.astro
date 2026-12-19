@@ -51,52 +51,50 @@ const steps = [
 
     <main
       id="main"
-      class="section-wrap flex flex-1 flex-col items-center justify-center gap-6 py-24 text-center"
+      class="section-wrap flex flex-1 flex-col items-center justify-center gap-6 py-24 text-center lg:gap-4 lg:py-6"
     >
       <span class="mark">
         <Mark class="h-auto w-16" />
       </span>
-      <h1 class="section-title fade max-w-[16ch]">{t("thank_you.title")}</h1>
-      <p class="lede fade max-w-[44ch] text-balance">
+      <h1 class="section-title fade">{t("thank_you.title")}</h1>
+      <p class="lede fade max-w-[44ch] text-balance lg:max-w-[52ch]">
         {t("thank_you.description")}
       </p>
 
       <section
         aria-labelledby="getting-started"
-        class="fade mt-10 w-full max-w-2xl text-left"
+        class="fade mt-10 w-full max-w-2xl text-left lg:mt-2 lg:max-w-5xl"
       >
         <h2 id="getting-started" class="eyebrow">
           {t("thank_you.getting_started")}
         </h2>
-        <ol class="mt-4 border-t border-line">
+        <ol class="mt-4 grid divide-y divide-line border-y border-line lg:grid-cols-3 lg:divide-x lg:divide-y-0">
           {steps.map(({ key, command, icon }) => (
-            <li class="flex items-start gap-4 border-b border-line py-5">
-              <svg
-                class="mt-0.5 size-5 shrink-0 text-mute"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-                set:html={icon}
-              />
-              <div class="grid flex-1 gap-1">
-                <h3 class="font-display text-lg font-semibold tracking-[-0.02em]">
-                  {t(`thank_you.${key}.title`)}
-                </h3>
-                <p class="text-mute">{t(`thank_you.${key}.description`)}</p>
+            <li class="grid content-start gap-2 py-5 lg:px-6 lg:first:pl-0 lg:last:pr-0">
+              <div class="flex items-center justify-between gap-4">
+                <svg
+                  class="size-5 shrink-0 text-mute"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  set:html={icon}
+                />
+                <code class="font-mono text-sm text-mute">{command}</code>
               </div>
-              <code class="mt-1 shrink-0 font-mono text-sm text-mute">
-                {command}
-              </code>
+              <h3 class="font-display text-lg font-semibold tracking-[-0.02em]">
+                {t(`thank_you.${key}.title`)}
+              </h3>
+              <p class="text-mute">{t(`thank_you.${key}.description`)}</p>
             </li>
           ))}
         </ol>
       </section>
 
-      <div class="fade mt-6 flex flex-col items-center gap-4 sm:flex-row">
+      <div class="fade mt-6 flex flex-col items-center gap-4 sm:flex-row lg:mt-2">
         <a class="btn" href={LINKS.discord} target="_blank" rel="noopener">
           <svg
             class="size-4"
