@@ -44,7 +44,7 @@ worlds:
   planet:
     name: 星布谷地
     short: 星布谷地
-    place: 星海
+    place: "星海"
 
 commands:
   eyebrow: 指令
@@ -196,7 +196,7 @@ faq:
   help:
     question: 遇到問題時該去哪裡尋求協助？
     answer: |
-      請查閱<a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">官方說明文件</a>中的設定教學，或加入我們的 <a href="https://dsc.gg/hoyo-buddy" target="_blank" rel="noopener">Discord 伺服器</a>向社群成員與開發者尋求協助。
+      請查閱<a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">官方說明文件</a>中的設定教學，或加入我們的 <a href="https://link.seria.moe/dc" target="_blank" rel="noopener">Discord 伺服器</a>向社群成員與開發者尋求協助。
 install:
   meta_title: "安裝 Hoyo Buddy | Hoyo Buddy"
   title: "安裝 Hoyo Buddy"
@@ -206,6 +206,23 @@ install:
   apps: "新增到我的應用程式中"
   apps_note: "隨時隨地使用"
 
+thank_you:
+  meta_title: "謝謝 | Hoyo Buddy"
+  title: "謝謝"
+  description: "感謝新增 Hoyo Buddy，歡迎來到更上一層樓的 Hoyoverse 體驗。"
+  getting_started: "開始使用"
+  accounts:
+    title: "新增帳戶"
+    description: "連結你的 Hoyoverse 帳戶並解鎖自動每日簽到和自動兌換兌換碼功能。"
+  cards:
+    title: "生成角色卡片"
+    description: "創建優美的角色和隊伍卡片來展示你的面板配置。"
+  settings:
+    title: "自定義設置"
+    description: "變更語言、通知及主題外觀。"
+  support: "支援伺服器"
+  features: "功能列表"
+
 members:
   link: 所有幫忙的人
   meta_title: 成員 | Hoyo Buddy
@@ -213,7 +230,7 @@ members:
   title: 打造 Hoyo Buddy 的人
   home: 回到首頁
   roles:
-    author: 作者
+    author: "作者"
     sponsors: 贊助者
     contributors: 貢獻者
     translators: 譯者
