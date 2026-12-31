@@ -14,7 +14,12 @@ const t = useTranslations(locale.code);
 const path = "install/";
 ---
 
-<Base locale={locale} path={path} title={t("install.meta_title")}>
+<Base
+  locale={locale}
+  path={path}
+  title={t("install.meta_title")}
+  description={t("install.description")}
+>
   <div class="flex min-h-svh flex-col">
     <div class="section-wrap pt-5">
       <header class="relative z-20 flex items-center justify-between gap-4">

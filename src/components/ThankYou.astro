@@ -33,7 +33,13 @@ const steps = [
 ];
 ---
 
-<Base locale={locale} path={path} title={t("thank_you.meta_title")}>
+<Base
+  locale={locale}
+  path={path}
+  title={t("thank_you.meta_title")}
+  description={t("thank_you.description")}
+  noindex
+>
   <div class="flex min-h-svh flex-col">
     <div class="section-wrap pt-5">
       <header class="relative z-20 flex items-center justify-between gap-4">

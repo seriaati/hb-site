@@ -213,6 +213,11 @@ faq:
       Check out the setup guides and command references in the <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">Docs</a>,
       or join our <a href="https://link.seria.moe/dc" target="_blank" rel="noopener">Discord server</a> to ask questions and chat with the community.
 
+not_found:
+  meta_title: "Page Not Found | Hoyo Buddy"
+  title: "Page not found"
+  description: "This page doesn't exist or has moved."
+
 install:
   meta_title: "Install | Hoyo Buddy"
   title: "Install Hoyo Buddy"

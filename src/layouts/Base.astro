@@ -39,14 +39,16 @@ interface Props {
   locale: Locale;
   path?: string;
   title?: string;
+  description?: string;
+  noindex?: boolean;
 }
 
-const { locale, path = "" } = Astro.props;
+const { locale, path = "", noindex = false } = Astro.props;
 const t = useTranslations(locale.code);
 const site = Astro.site!;
 const canonical = new URL(pathFor(locale.code, path), site).href;
 const title = Astro.props.title ?? t("meta.title");
-const description = t("meta.description");
+const description = Astro.props.description ?? t("meta.description");
 const image = new URL("/og.png", site).href;
 const cjkFonts = (
   { "zh-tw": zhFonts, "zh-cn": zhFonts, ja: jaFonts, ko: koFonts } as Record<
@@ -72,7 +74,7 @@ const jsonLd = [
     name: "Hoyo Buddy",
     applicationCategory: "GameApplication",
     operatingSystem: "Discord",
-    description,
+    description: t("meta.description"),
     url: new URL(pathFor(locale.code), site).href,
     image,
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
@@ -94,7 +96,8 @@ const jsonLd = [
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     {
-      locale.code === DEFAULT_LOCALE && (
+      // Every language gets the one 404 page, so redirecting it would loop.
+      locale.code === DEFAULT_LOCALE && path !== "404/" && (
         <script
           is:inline
           define:vars={{ localeUrls, localeByLanguage, defaultCode: DEFAULT_LOCALE }}
@@ -126,19 +129,25 @@ const jsonLd = [
     }
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonical} />
-    {LOCALES.map((l) => (
-      <link
-        rel="alternate"
-        hreflang={l.lang}
-        href={new URL(pathFor(l.code, path), site).href}
-      />
-    ))}
-    <link
-      rel="alternate"
-      hreflang="x-default"
-      href={new URL(pathFor("en", path), site).href}
-    />
+    {noindex ? (
+      <meta name="robots" content="noindex" />
+    ) : (
+      <>
+        <link rel="canonical" href={canonical} />
+        {LOCALES.map((l) => (
+          <link
+            rel="alternate"
+            hreflang={l.lang}
+            href={new URL(pathFor(l.code, path), site).href}
+          />
+        ))}
+        <link
+          rel="alternate"
+          hreflang="x-default"
+          href={new URL(pathFor("en", path), site).href}
+        />
+      </>
+    )}
     {locale.lang !== "vi" &&
       [funnelDisplay600, funnelSans400].map((href) => (
         <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />
