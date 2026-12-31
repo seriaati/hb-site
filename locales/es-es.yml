@@ -1,6 +1,6 @@
 meta:
-  title: Hoyo Buddy | El bot de Discord para jugadores de HoYoverse
-  description: "Recordatorios de resina y energía, registro diario automático, canje instantáneo de códigos y elegantes tarjetas de personajes. Gestiona todos tus juegos y cuentas de HoYoverse desde Discord."
+  title: Hoyo Buddy | Bot de Discord para Genshin, Star Rail, ZZZ y más
+  description: "Avisos de energía, registro automático, canje de códigos y tarjetas de builds para Genshin Impact, Honkai: Star Rail, Zenless Zone Zero y más, en Discord."
 
 nav:
   label: Principal
@@ -197,6 +197,194 @@ faq:
     question: "¿Dónde puedo conseguir ayuda?"
     answer: |
       Consulta las guías de configuración y listas de comandos en la <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">documentación oficial</a>, o únete a nuestro <a href="https://link.seria.moe/dc" target="_blank" rel="noopener">servidor de Discord</a> para resolver dudas con la comunidad y el desarrollador.
+
+game_pages:
+  faq:
+    servers:
+      question: "¿Funciona con cuentas de {game} tanto globales como chinas?"
+      answer: "Sí. Hoyo Buddy es compatible con cuentas globales mediante HoYoLAB y con cuentas chinas mediante Miyoushe."
+    accounts:
+      question: "¿Puedo añadir más de una cuenta de {game}?"
+      answer: "Sí. Añade todas las que quieras con <code>/accounts</code>, junto a tus cuentas de otros juegos de HoYoverse."
+    official:
+      question: "¿Es un bot oficial de {game}?"
+      answer: |
+        No. Hoyo Buddy es un proyecto de fans gratuito y de código abierto, sin afiliación con HoYoverse. Los servidores de Discord oficiales
+        de los juegos no lo permiten, así que úsalo en tus propios servidores o por DM. Descubre cómo protege tu cuenta en la
+        <a href="https://docs.hb.seria.moe/docs/Account-Security" target="_blank" rel="noopener">guía de seguridad de cuentas</a>.
+  genshin:
+    meta_title: "Bot de Discord de Genshin Impact: resina y más | Hoyo Buddy"
+    meta_description: "Bot de Discord gratis para Genshin Impact: avisos de resina y expediciones, canje de códigos y registro en HoYoLAB automáticos y tarjetas de builds."
+    title: "El bot de Discord para Genshin Impact"
+    summary: "Recibe un DM antes de que se llene tu resina, reclama el registro diario, canjea códigos nuevos y comparte tarjetas de builds, todo gratis."
+    notes:
+      title: "Entérate cuando tu resina esté a punto de llenarse."
+      description: "Usa <code>/notes</code> para ver tu resina, los encargos diarios, las expediciones y la Intramora en una sola imagen. Activa los recordatorios que quieras y Hoyo Buddy te enviará un DM por cada uno."
+      reminders:
+        resin: "Resina original, en la cantidad que elijas"
+        realm: "Intramora de tu Relajatetera"
+        expedition: "Expediciones terminadas"
+        transformer: "Transmutador paramétrico listo para usar"
+        daily: "Encargos diarios sin completar"
+        discount: "Descuentos de resina de jefes semanales sin usar"
+    check_in:
+      title: "No te pierdas ni un registro diario."
+      description: "Activa el registro automático una sola vez y Hoyo Buddy reclamará cada día tu recompensa de Genshin Impact en HoYoLAB o Miyoushe. Usa <code>/check-in</code> para ver lo que has reclamado este mes."
+    redeem:
+      title: "Canjea códigos nuevos sin tener que buscarlos."
+      description: "Los códigos de Genshin Impact pueden caducar en un día. Con el canje automático activado, Hoyo Buddy encuentra los códigos nuevos y los canjea en tu cuenta, y las Protogemas te llegan al correo del juego. Para ello, tienes que añadir tu cuenta con tu correo y contraseña de HoYoverse."
+    profile:
+      title: "Convierte tu expositor en tarjetas de builds."
+      description: "Pon personajes en tu expositor del juego y usa <code>/profile</code> para obtener una tarjeta con sus estadísticas, arma, talentos y artefactos. También puedes crear tarjetas de equipo y cambiar el aspecto de tus tarjetas con <code>/card-settings</code>."
+    commands:
+      title: "Más para jugadores de Genshin."
+      challenge: "Tarjetas de tus partidas en el Espiral del Abismo, el Teatro Fantasía y la Conflagración estigia."
+      farm: "Consulta los materiales de los dominios de hoy y recibe un recordatorio cuando se puedan farmear los de tus personajes y armas."
+      build: "Builds y guías de personajes de Genshin."
+      gacha_log: "Importa tu historial de gachapón y consulta tus estadísticas."
+      exploration: "Tu progreso de exploración en cada zona."
+      akasha: "Clasificaciones de daño de personajes de Akasha System."
+    faq:
+      threshold:
+        question: "¿Puedo elegir cuándo se envía el recordatorio de resina?"
+        answer: "Sí. Usa <code>/notes</code>, abre los ajustes de recordatorios e introduce la cantidad de resina a la que quieres que te avise."
+  hsr:
+    meta_title: "Bot de Discord de Honkai: Star Rail con códigos | Hoyo Buddy"
+    meta_description: "Bot de Discord gratis para Honkai: Star Rail: avisos de Poder trazacaminos, tarjetas de builds y artefactos, canje de códigos y registro automáticos."
+    title: "El bot de Discord para Honkai: Star Rail"
+    summary: "Gasta tu Poder trazacaminos a tiempo, presume de artefactos y consigue Jade estelar con los códigos nuevos y el registro diario, todo gratis."
+    notes:
+      title: "No desperdicies tu Poder trazacaminos."
+      description: "Usa <code>/notes</code> para consultar tu Poder trazacaminos, el Entrenamiento diario y los Ecos de la guerra sin abrir el juego. Elige de qué quieres enterarte y el recordatorio te llegará por DM."
+      reminders:
+        power: "Poder trazacaminos, en la cantidad que elijas"
+        reserved: "Poder trazacaminos de reserva"
+        daily: "Entrenamiento diario sin completar"
+        echo: "Intentos de Ecos de la guerra que te quedan esta semana"
+        planar: "Recompensas dobles de Fisura del plano"
+    profile:
+      title: "Tarjetas de builds para todo tu equipo."
+      description: "Usa <code>/profile</code> para convertir a los personajes de tu expositor del juego en tarjetas con sus estadísticas, cono de luz, rastros y artefactos. Reúne a cuatro en una tarjeta de equipo o cambia la plantilla y los colores con <code>/card-settings</code>."
+    redeem:
+      title: "Los códigos del directo, ya canjeados."
+      description: "El directo de cada versión trae códigos con Jade estelar que caducan poco después. Activa el canje automático y Hoyo Buddy los usará por ti. Funciona con cuentas globales añadidas con correo y contraseña de HoYoverse."
+    check_in:
+      title: "Tu registro diario mientras viajas en el Expreso."
+      description: "Hoyo Buddy puede reclamar cada día tu recompensa de registro de Star Rail, para que no tengas que abrir HoYoLAB ni Miyoushe. Usa <code>/check-in</code> para activarlo y ver las recompensas de este mes."
+    commands:
+      title: "Más para Trazacaminos."
+      challenge: "Tarjetas de Evocación caótica, Pura ficción, Espejismo apocalíptico y Arbitraje atípico."
+      gacha_log: "Importa tu historial de saltos y consulta tus estadísticas."
+      characters: "Consulta y filtra todos los personajes que tienes."
+      mimo: "Completa las tareas de Traveling Mimo automáticamente y compra recompensas con los puntos."
+    faq:
+      reserved:
+        question: "¿Puede avisarme del Poder trazacaminos de reserva?"
+        answer: "Sí. Tiene su propio recordatorio, aparte del Poder trazacaminos normal, y eliges la cantidad para cada uno."
+  zzz:
+    meta_title: "Bot de Discord de Zenless Zone Zero con builds | Hoyo Buddy"
+    meta_description: "Bot de Discord gratis para Zenless Zone Zero (ZZZ): tarjetas de builds de agentes, avisos de batería, canje de códigos y registro en HoYoLAB automáticos."
+    title: "El bot de Discord para Zenless Zone Zero"
+    summary: "Tarjetas de builds de agentes, recordatorios de batería, códigos automáticos y registro diario para todos los proxies de Nueva Eridu, todo gratis."
+    profile:
+      title: "Tarjetas de agentes que dan ganas de publicar."
+      description: "Usa <code>/profile</code> para crear una tarjeta con las estadísticas, el amplificador, las habilidades y las pistas de disco de un agente. Elige una plantilla y resalta los atributos secundarios que te interesan con <code>/card-settings</code>, o reúne a tu equipo en una sola tarjeta."
+    notes:
+      title: "Mantén en marcha el videoclub y tu batería."
+      description: "<code>/notes</code> muestra tu carga de batería, las actividades, el Rasca y gana y el videoclub en una sola imagen. Activa un recordatorio para lo que quieras y Hoyo Buddy te enviará un DM cuando requiera tu atención."
+      reminders:
+        battery: "Carga de batería, en la cantidad que elijas"
+        engagement: "Actividades diarias sin completar"
+        scratch: "Rasca y gana sin rascar"
+        video_store: "Ingresos del videoclub por recoger"
+        bounty: "Encargos recompensados que te quedan esta semana"
+        ridu: "Puntos del Semanario de Ridu por conseguir"
+        suibian: "Trabajo parado en el Templo Suibian"
+    redeem:
+      title: "Películas con cada código nuevo."
+      description: "Hoyo Buddy busca códigos nuevos de Zenless Zone Zero, los canjea en tu cuenta y te envía el resultado. Funciona con cuentas globales añadidas con correo y contraseña de HoYoverse."
+    check_in:
+      title: "Regístrate cada día sin abrir HoYoLAB."
+      description: "Activa el registro automático y tu recompensa diaria de Zenless Zone Zero se reclamará por ti, en HoYoLAB o Miyoushe. <code>/check-in</code> muestra lo que has conseguido este mes."
+    commands:
+      title: "Más para proxies."
+      challenge: "Tarjetas de Defensa shiyu, Incursión arriesgada, Simulacro de aniquilación y Enigma del laberinto."
+      build: "Builds y guías de cualquier agente."
+      gacha_log: "Importa tu historial de sintonizaciones y consulta tus estadísticas."
+      characters: "Consulta y filtra tus agentes, con su amplificador y niveles de habilidad."
+      diary: "Descubre cuánto has ganado cada mes."
+      mimo: "Completa las tareas de Traveling Mimo automáticamente y compra recompensas con los puntos."
+    faq:
+      import:
+        question: "¿Cómo importo mi historial de sintonizaciones?"
+        answer: "Usa <code>/gacha-log import</code>. Con una cuenta de HoYoLAB basta un clic y no necesitas buscar ninguna URL."
+  honkai:
+    meta_title: "Bot de Discord de Honkai Impact 3rd con login diario | Hoyo Buddy"
+    meta_description: "Bot de Discord gratis para Honkai Impact 3rd (HI3): registro diario automático, avisos de stamina y tu progreso en Memorial Arena y Elysian Realm."
+    title: "El bot de Discord para Honkai Impact 3rd"
+    summary: "Registro automático, recordatorios de stamina y tu progreso semanal de un vistazo, para todos los capitanes de la Hyperion. Todo gratis."
+    check_in:
+      title: "Tu recompensa diaria, reclamada cada día."
+      description: "Honkai Impact 3rd tiene su propio calendario de registro en HoYoLAB, y es fácil olvidarse de él. Activa el registro automático y Hoyo Buddy reclamará los cristales y materiales por ti, en HoYoLAB o Miyoushe."
+    notes:
+      title: "La stamina y los modos semanales en un solo mensaje."
+      description: "<code>/notes</code> muestra tu stamina y tus Daily BP junto a tu puntuación de Superstring Dimension, las recompensas de Memorial Arena y tu puntuación de Elysian Realm. Fija una cantidad de stamina y recibirás un DM cuando la alcances."
+    commands:
+      title: "Más para capitanes."
+      characters: "Consulta y filtra todos los battlesuits que tienes."
+      stats: "Las estadísticas de tu cuenta en un solo lugar."
+      web_events: "Consulta los eventos web en curso y recibe un DM cuando empiece uno nuevo."
+      reminders: "Configura tus recordatorios de stamina y de eventos web."
+    faq:
+      codes:
+        question: "¿Puede canjear códigos de Honkai Impact 3rd?"
+        answer: "No. El canje de códigos no está disponible para Honkai Impact 3rd, así que tienes que introducir los códigos en el juego."
+  tot:
+    meta_title: "Bot de Discord de Tears of Themis con login diario | Hoyo Buddy"
+    meta_description: "Bot de Discord gratis para Tears of Themis que reclama tu registro diario de HoYoLAB, canjea códigos de regalo y te avisa de nuevos eventos web."
+    title: "El bot de Discord para Tears of Themis"
+    summary: "Reclama tu registro diario, canjea códigos y entérate de los nuevos eventos web, para tener más tiempo para tus casos. Todo gratis."
+    check_in:
+      title: "Tus recompensas diarias, resueltas."
+      description: "Hoyo Buddy puede reclamar cada día tu recompensa de Tears of Themis, incluidos S-Chips y Stellin. Activa el registro automático una sola vez y usa <code>/check-in</code> para ver lo que has conseguido este mes."
+    redeem:
+      title: "Canjea códigos desde Discord."
+      description: "¿Tienes un código de Tears of Themis? Introdúcelo con <code>/redeem</code> y Hoyo Buddy lo canjeará en tu cuenta global. No necesitas abrir la página de canje ni buscar tu UID."
+    commands:
+      title: "Más para abogados."
+      web_events: "Consulta los eventos web de Tears of Themis en curso y recibe un DM cuando empiece uno nuevo."
+      accounts: "Añade todas tus cuentas y elige las tareas automáticas de cada una."
+    faq:
+      auto_redeem:
+        question: "¿Puede canjear códigos de Tears of Themis automáticamente?"
+        answer: "En este juego no. Los códigos de Tears of Themis los introduces tú con <code>/redeem</code>. El registro diario sí puede ser totalmente automático."
+  planet:
+    meta_title: "Bot de Discord de Petit Planet: precios de cultivos | Hoyo Buddy"
+    meta_description: "Bot de Discord para Petit Planet: precios de cultivos del mercado, avisos de tu lista de deseos, canje automático de códigos y registro diario automático."
+    title: "El bot de Discord para Petit Planet"
+    summary: "Encuentra el mejor sitio para vender tus cultivos, entérate cuando haya existencias de algo de tu lista de deseos y recoge tus recompensas diarias automáticamente."
+    check_in:
+      title: "Recompensas diarias para tu planeta."
+      description: "Activa el registro automático y Hoyo Buddy reclamará cada día tu recompensa de Petit Planet. <code>/check-in</code> muestra lo que has conseguido este mes y lo que viene después."
+    redeem:
+      title: "Códigos de regalo, directos a tu planeta."
+      description: "Cuando sale un código nuevo de Petit Planet, Hoyo Buddy puede canjearlo por ti y enviarte el resultado. También puedes introducir códigos tú mismo con <code>/redeem</code>."
+    commands:
+      title: "Vende tus cultivos en el momento justo."
+      market: "Consulta los precios de tus cultivos y las existencias de la tienda, mira las publicaciones de otros jugadores y compara precios con la gente de tu servidor de Discord."
+      reminders: "Recibe un DM cuando haya existencias de algo de tu lista de deseos, un cultivo alcance tu precio objetivo, los cultivos estén a punto de cambiar o no hayas iniciado sesión."
+      stats: "Las estadísticas de tu cuenta en un solo lugar."
+      web_events: "Consulta los eventos web en curso y recibe un DM cuando empiece uno nuevo."
+    faq:
+      market_data:
+        question: "¿Hoyo Buddy comparte los precios de mis cultivos?"
+        answer: "Los precios de tus cultivos ayudan a otros jugadores a comparar, pero tu nombre y tu UID nunca se muestran. Puedes desactivarlo en <code>/settings</code>."
+
+not_found:
+  meta_title: "Página no encontrada | Hoyo Buddy"
+  title: "Página no encontrada"
+  description: "Esta página no existe o se ha movido."
+
 install:
   meta_title: "Instalar Hoyo Buddy | Hoyo Buddy"
   title: "Instalar Hoyo Buddy"
