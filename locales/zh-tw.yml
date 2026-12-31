@@ -125,7 +125,7 @@ bot:
     title: 兌換結果
     success: 兌換成功
     claimed: 禮物碼已被兌換過
-    auto_footer: 使用/settings 關閉自動兌換兌換碼功能
+    auto_footer: 使用 /settings 關閉自動兌換兌換碼功能
   mimo:
     title: "旅行 Mimo: 自動完成任務並領取點數"
     summary: "Hoyo Buddy 已為你完成 {finish} 個任務並領取 {points} 點數"

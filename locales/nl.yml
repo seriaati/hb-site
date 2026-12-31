@@ -125,7 +125,7 @@ bot:
     title: Resultaten Code-inwisseling
     success: Succesvol ingewisseld
     claimed: Cadeaucode al geclaimd
-    auto_footer: Schakel automatische code-inwisseling uit met/settings
+    auto_footer: Schakel automatische code-inwisseling uit met /settings
   mimo:
     title: "Traveling Mimo: Automatisch taken afronden & punten claimen"
     summary: "Hoyo Buddy heeft {finish} taken voltooid en {points} punten voor je geclaimd"

@@ -125,7 +125,7 @@ bot:
     title: Resultados del canje de códigos
     success: Canjeado con éxito
     claimed: El código de regalo ya ha sido reclamado
-    auto_footer: Desactiva el canje automático de códigos con/settings
+    auto_footer: Desactiva el canje automático de códigos con /settings
   mimo:
     title: "Traveling Mimo: Tareas automáticas y reclamo de puntos"
     summary: "Hoyo Buddy ha completado {finish} tareas y ha reclamado {points} puntos para ti"

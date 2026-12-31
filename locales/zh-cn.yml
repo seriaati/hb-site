@@ -125,7 +125,7 @@ bot:
     title: 兑换结果
     success: 兑换成功
     claimed: 兑换码已被使用
-    auto_footer: 使用/settings 关闭自动兑换功能。
+    auto_footer: 使用 /settings 关闭自动兑换功能。
   mimo:
     title: "旅行 Mimo: 自动完成任务并领取积分"
     summary: "Hoyo Buddy 已为你完成 {finish} 个任务并领取 {points} 积分"

@@ -125,7 +125,7 @@ bot:
     title: コード交換結果
     success: 交換成功
     claimed: ギフトコードは既に使用済みです
-    auto_footer: 自動コード交換をオフにするには/settings を使用してください
+    auto_footer: 自動コード交換をオフにするには /settings を使用してください
   mimo:
     title: "Traveling Mimo: タスク自動完了＆ポイント受取"
     summary: "Hoyo Buddy が {finish} 個のタスクを完了し、{points} ポイントを獲得しました"

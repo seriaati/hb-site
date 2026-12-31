@@ -125,7 +125,7 @@ bot:
     title: Kết quả đổi mã quà
     success: Đã đổi thành công
     claimed: Mã quà này đã được sử dụng rồi
-    auto_footer: Tắt tự động đỏi mã quà bằng/settings
+    auto_footer: Tắt tự động đổi mã quà bằng /settings
   mimo:
     title: "Traveling Mimo: Tự động làm nhiệm vụ & nhận điểm"
     summary: "Hoyo Buddy đã hoàn thành {finish} nhiệm vụ và tích lũy {points} điểm cho bạn"
@@ -135,10 +135,10 @@ bot:
       check_in: Hoàn thành điểm danh hàng ngày
       community: Dạo xem cộng đồng
   reminder:
-    footer: Sử dụng lệnh /notes đê điều chỉnh nhắc nhở
+    footer: Sử dụng lệnh /notes để điều chỉnh nhắc nhở
     threshold: "Đã đạt ngưỡng ({value})"
     resin: Nhắc nhở Nhựa
-    realm: Nhắc nhở Tiền Đồng Tiên
+    realm: Nhắc nhở Tiền Động Tiên
     expedition: Nhắc nhở Phái Đi Thám Hiểm
     expedition_body: Một (hoặc nhiều) thám hiểm đã hoàn thành
     transformer: Nhắc nhở Máy Biến Đổi Tham Số

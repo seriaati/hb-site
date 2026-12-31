@@ -125,7 +125,7 @@ bot:
     title: Resultados do Resgate de Código
     success: Resgatado com sucesso
     claimed: Código de presente já foi resgatado
-    auto_footer: Desative o resgate automático de códigos com/settings
+    auto_footer: Desative o resgate automático de códigos com /settings
   mimo:
     title: "Traveling Mimo: Conclusão automática de tarefas e resgate de pontos"
     summary: "O Hoyo Buddy completou {finish} tarefas e coletou {points} pontos para você"
