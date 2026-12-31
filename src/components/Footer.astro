@@ -68,13 +68,15 @@ const madeBy = t("footer.made_by", {
     </nav>
     <div class="flex flex-col items-center gap-3 md:items-end">
       <div class="flex items-center gap-2.5">
-        <Image
-          src={author.avatar_url}
-          alt=""
-          width={28}
-          height={28}
-          class="size-7 rounded-full object-cover"
-        />
+        {author && (
+          <Image
+            src={author.avatar_url}
+            alt=""
+            width={28}
+            height={28}
+            class="size-7 rounded-full object-cover"
+          />
+        )}
         <p class="prose-links text-sm text-mute" set:html={madeBy} />
       </div>
       <a

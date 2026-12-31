@@ -7,7 +7,11 @@ export default defineConfig({
   prefetch: { prefetchAll: true },
   env: {
     schema: {
-      SERIA_API_KEY: envField.string({ context: "server", access: "secret" }),
+      SERIA_API_KEY: envField.string({
+        context: "server",
+        access: "secret",
+        optional: true,
+      }),
     },
   },
   image: {
