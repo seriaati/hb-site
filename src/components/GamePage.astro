@@ -1,0 +1,247 @@
+---
+import Base from "../layouts/Base.astro";
+import Faq from "./Faq.astro";
+import Footer from "./Footer.astro";
+import GameIcon from "./GameIcon.astro";
+import LanguagePicker from "./LanguagePicker.astro";
+import Mark from "./Mark.astro";
+import CheckIn from "./replies/CheckIn.astro";
+import Notes from "./replies/Notes.astro";
+import Profile from "./replies/Profile.astro";
+import Redeem from "./replies/Redeem.astro";
+import { WORLD, worldVars, type GameKey } from "../data/worlds";
+import { localeOf, pathFor, useTranslations } from "../i18n";
+
+interface Props {
+  code: string;
+  game: GameKey;
+}
+
+const { code, game } = Astro.props;
+const locale = localeOf(code);
+const t = useTranslations(locale.code);
+const path = `${game}/`;
+const base = `game_pages.${game}`;
+
+const REPLIES = {
+  notes: Notes,
+  check_in: CheckIn,
+  redeem: Redeem,
+  profile: Profile,
+};
+// Keys under game_pages.<game>, in display order. What each game supports follows
+// hoyo_buddy/commands/configs.py and ui/reminders/notes.py.
+const CONTENT: Record<
+  GameKey,
+  {
+    sections: (keyof typeof REPLIES)[];
+    reminders?: string[];
+    commands: [string, string][];
+    faq: string;
+  }
+> = {
+  genshin: {
+    sections: ["notes", "check_in", "redeem", "profile"],
+    reminders: [
+      "resin",
+      "realm",
+      "expedition",
+      "transformer",
+      "daily",
+      "discount",
+    ],
+    commands: [
+      ["/challenge", "challenge"],
+      ["/farm", "farm"],
+      ["/build", "build"],
+      ["/gacha-log", "gacha_log"],
+      ["/exploration", "exploration"],
+      ["/lb akasha", "akasha"],
+    ],
+    faq: "threshold",
+  },
+  hsr: {
+    sections: ["notes", "profile", "redeem", "check_in"],
+    reminders: ["power", "reserved", "daily", "echo", "planar"],
+    commands: [
+      ["/challenge", "challenge"],
+      ["/gacha-log", "gacha_log"],
+      ["/characters", "characters"],
+      ["/mimo", "mimo"],
+    ],
+    faq: "reserved",
+  },
+  zzz: {
+    sections: ["profile", "notes", "redeem", "check_in"],
+    reminders: [
+      "battery",
+      "engagement",
+      "scratch",
+      "video_store",
+      "bounty",
+      "ridu",
+      "suibian",
+    ],
+    commands: [
+      ["/challenge", "challenge"],
+      ["/build", "build"],
+      ["/gacha-log", "gacha_log"],
+      ["/characters", "characters"],
+      ["/diary", "diary"],
+      ["/mimo", "mimo"],
+    ],
+    faq: "import",
+  },
+  honkai: {
+    sections: ["check_in", "notes"],
+    commands: [
+      ["/characters", "characters"],
+      ["/stats", "stats"],
+      ["/web-events", "web_events"],
+      ["/reminders", "reminders"],
+    ],
+    faq: "codes",
+  },
+  tot: {
+    sections: ["check_in", "redeem"],
+    commands: [
+      ["/web-events", "web_events"],
+      ["/accounts", "accounts"],
+    ],
+    faq: "auto_redeem",
+  },
+  planet: {
+    sections: ["check_in", "redeem"],
+    commands: [
+      ["/starmigo-market", "market"],
+      ["/reminders", "reminders"],
+      ["/stats", "stats"],
+      ["/web-events", "web_events"],
+    ],
+    faq: "market_data",
+  },
+};
+const { sections, reminders = [], commands, faq } = CONTENT[game];
+const name = t(`worlds.${game}.name`);
+const faqItems = [
+  `${base}.faq.${faq}`,
+  "game_pages.faq.servers",
+  "game_pages.faq.accounts",
+  "game_pages.faq.official",
+].map((k) => ({
+  question: t(`${k}.question`, { game: name }),
+  answer: t(`${k}.answer`, { game: name }),
+}));
+const style = Object.entries(worldVars(WORLD[game]))
+  .map(([k, v]) => `${k}:${v}`)
+  .join(";");
+---
+
+<Base
+  locale={locale}
+  path={path}
+  title={t(`${base}.meta_title`)}
+  description={t(`${base}.meta_description`)}
+>
+  <div class="world" style={style}>
+    <div class="relative isolate overflow-hidden" data-game-hero={game}>
+      <canvas
+        class="pointer-events-none absolute inset-0 -z-10 size-full"
+        aria-hidden="true"
+      ></canvas>
+      <div class="section-wrap flex min-h-[80svh] flex-col pt-5 pb-16">
+        <header class="relative z-20 flex items-center justify-between gap-4">
+          <a
+            href={pathFor(locale.code)}
+            class="flex items-center gap-2.5 font-display text-[0.9375rem] font-semibold tracking-[-0.01em]"
+            aria-label={t("members.home")}
+          >
+            <Mark />
+            Hoyo Buddy
+          </a>
+          <LanguagePicker locale={locale} t={t} path={path} />
+        </header>
+        <div class="flex flex-1 flex-col items-center justify-center gap-6 pt-16 text-center">
+          <GameIcon game={game} size={72} eager />
+          <h1 class="section-title max-w-[16ch]">{t(`${base}.title`)}</h1>
+          <p class="lede max-w-[48ch] text-balance">{t(`${base}.summary`)}</p>
+          <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-3">
+            <a class="btn" href={pathFor(locale.code, "install/")}>
+              {t("hero.cta")}
+            </a>
+            <span class="text-sm text-mute">{t("hero.cta_note")}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <main id="main">
+      {sections.map((key) => {
+        const Reply = REPLIES[key];
+        return (
+          <section class="section-wrap grid items-center gap-10 py-16 sm:py-24 lg:grid-cols-2 lg:gap-16">
+            <div class="copy grid gap-4">
+              <h2 class="font-display text-[clamp(1.75rem,3.2vw,2.625rem)] leading-[1.08] font-semibold tracking-[-0.03em]">
+                {t(`${base}.${key}.title`)}
+              </h2>
+              <p class="lede" set:html={t(`${base}.${key}.description`)} />
+              {key === "notes" && reminders.length > 0 && (
+                <ul class="mt-2 divide-y divide-line border-y border-line">
+                  {reminders.map((r) => (
+                    <li class="py-2.5">{t(`${base}.notes.reminders.${r}`)}</li>
+                  ))}
+                </ul>
+              )}
+            </div>
+            <div class="min-w-0">
+              <Reply t={t} game={game} />
+            </div>
+          </section>
+        );
+      })}
+
+      <section class="section-wrap py-16 sm:py-24">
+        <h2 class="section-title text-center">{t(`${base}.commands.title`)}</h2>
+        <dl class="mt-12 grid gap-x-12 border-t border-line sm:grid-cols-2">
+          {commands.map(([command, key]) => (
+            <div class="grid content-start gap-1.5 border-b border-line py-5">
+              <dt class="font-mono text-sm text-accent">{command}</dt>
+              <dd class="text-mute">{t(`${base}.commands.${key}`)}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+
+      <Faq t={t} items={faqItems} />
+    </main>
+
+    <Footer locale={locale} t={t} path={path} />
+  </div>
+</Base>
+
+<style>
+  /* By default, Korean and Japanese headings wrap in the middle of words. */
+  h1:lang(ko),
+  h2:lang(ko) {
+    word-break: keep-all;
+  }
+  h1:lang(ja),
+  h2:lang(ja) {
+    word-break: auto-phrase;
+  }
+  .copy :global(code) {
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+    color: var(--fg);
+  }
+</style>
+
+<script>
+  import type { GameKey } from "../data/worlds";
+  import { Painter } from "../scripts/scenes";
+
+  const hero = document.querySelector<HTMLElement>("[data-game-hero]")!;
+  new Painter(hero.querySelector("canvas")!, hero).set(
+    hero.dataset.gameHero as GameKey,
+  );
+</script>

@@ -1,6 +1,6 @@
 meta:
-  title: Hoyo Buddy | Bot Discord dành cho game thủ HoYoverse
-  description: "Nhắc nhở hồi thể lực, tự động điểm danh hàng ngày, đổi giftcode tức thì và tạo thẻ thông tin nhân vật tuyệt đẹp. Quản lý toàn bộ game và tài khoản HoYoverse ngay trong Discord."
+  title: Hoyo Buddy | Bot Discord Genshin, Star Rail, ZZZ và hơn nữa
+  description: "Nhắc thể lực, tự động điểm danh, nhập code và thẻ build cho Genshin Impact, Honkai: Star Rail, Zenless Zone Zero và nhiều game khác, ngay trong Discord."
 
 nav:
   label: Điều hướng chính
@@ -125,7 +125,7 @@ bot:
     title: Kết quả đổi mã quà
     success: Đã đổi thành công
     claimed: Mã quà này đã được sử dụng rồi
-    auto_footer: Tắt tự động đỏi mã quà bằng/settings
+    auto_footer: Tắt tự động đổi mã quà bằng /settings
   mimo:
     title: "Traveling Mimo: Tự động làm nhiệm vụ & nhận điểm"
     summary: "Hoyo Buddy đã hoàn thành {finish} nhiệm vụ và tích lũy {points} điểm cho bạn"
@@ -135,10 +135,10 @@ bot:
       check_in: Hoàn thành điểm danh hàng ngày
       community: Dạo xem cộng đồng
   reminder:
-    footer: Sử dụng lệnh /notes đê điều chỉnh nhắc nhở
+    footer: Sử dụng lệnh /notes để điều chỉnh nhắc nhở
     threshold: "Đã đạt ngưỡng ({value})"
     resin: Nhắc nhở Nhựa
-    realm: Nhắc nhở Tiền Đồng Tiên
+    realm: Nhắc nhở Tiền Động Tiên
     expedition: Nhắc nhở Phái Đi Thám Hiểm
     expedition_body: Một (hoặc nhiều) thám hiểm đã hoàn thành
     transformer: Nhắc nhở Máy Biến Đổi Tham Số
@@ -171,7 +171,7 @@ faq:
   games:
     question: "Bot hỗ trợ những tựa game và tài khoản nào?"
     answer: |
-      Hoyo Buddy hỗ trợ Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd và Tears of Themis trên cả máy chủ quốc tế (HoYoLAB) và máy chủ Trung Quốc (Miyoushe). Bạn có thể thêm bao nhiêu tài khoản tùy thích.
+      Hoyo Buddy hỗ trợ Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd, Tears of Themis và Petit Planet trên cả máy chủ quốc tế (HoYoLAB) và máy chủ Trung Quốc (Miyoushe). Bạn có thể thêm bao nhiêu tài khoản tùy thích.
       Một số tính năng có thể khác nhau tùy theo API của từng game; vui lòng xem danh sách chi tiết tại <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">Tài liệu hướng dẫn</a>.
   where:
     question: "Tôi có bắt buộc phải mời bot vào máy chủ không?"
@@ -197,6 +197,194 @@ faq:
     question: "Tôi có thể tìm sự trợ giúp ở đâu?"
     answer: |
       Hãy xem hướng dẫn cài đặt và bảng lệnh chi tiết tại trang <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">Tài liệu</a>, hoặc tham gia <a href="https://link.seria.moe/dc" target="_blank" rel="noopener">Máy chủ Discord</a> của chúng tôi để đặt câu hỏi và trao đổi cùng cộng đồng.
+
+game_pages:
+  faq:
+    servers:
+      question: "Bot có hỗ trợ tài khoản {game} ở cả máy chủ quốc tế và Trung Quốc không?"
+      answer: Có. Hoyo Buddy hỗ trợ tài khoản quốc tế qua HoYoLAB và tài khoản Trung Quốc qua Miyoushe.
+    accounts:
+      question: "Tôi có thể thêm nhiều tài khoản {game} không?"
+      answer: Có. Bạn có thể thêm bao nhiêu tài khoản tùy thích bằng <code>/accounts</code>, bên cạnh tài khoản của các game Hoyoverse khác.
+    official:
+      question: "Đây có phải là bot {game} chính thức không?"
+      answer: |
+        Không. Hoyo Buddy là dự án mã nguồn mở, miễn phí do fan thực hiện và không liên kết với HoYoverse. Các máy chủ Discord
+        chính thức của game không cho phép dùng bot, vì vậy hãy dùng bot trong máy chủ của riêng bạn hoặc trong DM. Xem cách bot giữ an toàn cho tài khoản của bạn trong
+        <a href="https://docs.hb.seria.moe/docs/Account-Security" target="_blank" rel="noopener">hướng dẫn Bảo Mật Tài Khoản</a>.
+  genshin:
+    meta_title: Bot Discord Genshin Impact nhắc đầy Nhựa | Hoyo Buddy
+    meta_description: "Bot Discord Genshin Impact miễn phí: nhắc Nhựa và thám hiểm, tự động điểm danh HoYoLAB, tự động nhập code và tạo thẻ build nhân vật."
+    title: Bot Discord dành cho Genshin Impact
+    summary: Nhận DM trước khi Nhựa bị tràn, điểm danh hàng ngày, nhập code mới và chia sẻ thẻ build, tất cả đều miễn phí.
+    notes:
+      title: Biết ngay khi Nhựa sắp đầy.
+      description: Chạy <code>/notes</code> để xem Nhựa, Ủy Thác Mỗi Ngày, thám hiểm và Tiền Động Tiên trong cùng một ảnh. Bật những lời nhắc bạn muốn, Hoyo Buddy sẽ gửi DM cho từng mục.
+      reminders:
+        resin: Nhựa Nguyên Chất, theo mức bạn chọn
+        realm: Tiền Động Tiên trong Ấm Trần Ca
+        expedition: Thám hiểm đã hoàn thành
+        transformer: Máy Biến Đổi Tham Số đã sẵn sàng
+        daily: Ủy Thác Mỗi Ngày chưa hoàn thành
+        discount: Lượt giảm Nhựa boss tuần chưa dùng
+    check_in:
+      title: Không bao giờ quên điểm danh hàng ngày.
+      description: Chỉ cần bật tự động điểm danh một lần, Hoyo Buddy sẽ nhận quà Genshin Impact trên HoYoLAB hoặc Miyoushe mỗi ngày. Chạy <code>/check-in</code> để xem những gì bạn đã nhận trong tháng này.
+    redeem:
+      title: Nhập code mới mà không cần đi tìm.
+      description: Code Genshin Impact có thể hết hạn chỉ trong một ngày. Khi bật tự động đổi mã, Hoyo Buddy sẽ tìm code mới và nhập vào tài khoản của bạn, còn Nguyên Thạch sẽ được gửi vào thư trong game. Để dùng tính năng này, bạn cần thêm tài khoản bằng email và mật khẩu HoYoverse.
+    profile:
+      title: Biến tủ trưng bày thành thẻ build.
+      description: Đặt nhân vật vào tủ trưng bày trong game rồi chạy <code>/profile</code> để nhận thẻ gồm chỉ số, vũ khí, thiên phú và Thánh Di Vật. Bạn cũng có thể tạo thẻ đội hình và đổi giao diện thẻ bằng <code>/card-settings</code>.
+    commands:
+      title: Thêm nhiều tiện ích cho người chơi Genshin.
+      challenge: Thẻ thành tích La Hoàn Thâm Cảnh, Nhà Hát Giả Tưởng và Ảo Cảnh Hiểm Ác của bạn.
+      farm: Xem nguyên liệu Bí Cảnh hôm nay và nhận lời nhắc khi có thể cày nguyên liệu cho nhân vật và vũ khí của bạn.
+      build: Build và hướng dẫn cho các nhân vật Genshin.
+      gacha_log: Nhập lịch sử Cầu Nguyện và xem thống kê của bạn.
+      exploration: Tiến độ khám phá của bạn ở từng khu vực.
+      akasha: Bảng xếp hạng sát thương nhân vật từ Akasha System.
+    faq:
+      threshold:
+        question: Tôi có thể chọn thời điểm nhận lời nhắc Nhựa không?
+        answer: Có. Chạy <code>/notes</code>, mở phần cài đặt nhắc nhở và nhập mức Nhựa mà bạn muốn được nhắc.
+  hsr:
+    meta_title: "Bot Discord Honkai: Star Rail nhắc thể lực, code | Hoyo Buddy"
+    meta_description: "Bot Discord Honkai: Star Rail miễn phí: nhắc Sức Mạnh Khai Phá, tạo thẻ Di Vật và build, tự động nhập code, tự động điểm danh HoYoLAB."
+    title: "Bot Discord dành cho Honkai: Star Rail"
+    summary: Dùng Sức Mạnh Khai Phá đúng lúc, khoe Di Vật và nhận Ngọc Ánh Sao từ code mới và điểm danh hàng ngày, tất cả đều miễn phí.
+    notes:
+      title: Đừng để lãng phí Sức Mạnh Khai Phá.
+      description: Chạy <code>/notes</code> để xem Sức Mạnh Khai Phá, Huấn Luyện Hàng Ngày và Dư Âm Chiến Đấu mà không cần mở game. Chọn những gì bạn muốn được nhắc, lời nhắc sẽ được gửi qua DM.
+      reminders:
+        power: Sức Mạnh Khai Phá, theo mức bạn chọn
+        reserved: Sức Mạnh Khai Phá Dự Bị
+        daily: Huấn Luyện Hàng Ngày chưa hoàn thành
+        echo: Lượt Dư Âm Chiến Đấu còn lại trong tuần
+        planar: Vị Diện Nứt Vỡ nhân đôi phần thưởng
+    profile:
+      title: Thẻ build cho cả đội hình.
+      description: Chạy <code>/profile</code> để biến các nhân vật trong tủ trưng bày thành thẻ gồm chỉ số, Nón Ánh Sáng, Vết Tích và Di Vật. Đưa bốn nhân vật vào cùng một thẻ đội hình, hoặc đổi mẫu và màu sắc bằng <code>/card-settings</code>.
+    redeem:
+      title: Code livestream, đã được nhập sẵn cho bạn.
+      description: Mỗi buổi livestream phiên bản mới đều có code tặng Ngọc Ánh Sao và hết hạn không lâu sau đó. Bật tự động đổi mã và Hoyo Buddy sẽ nhập giúp bạn. Tính năng này hoạt động với tài khoản quốc tế được thêm bằng email và mật khẩu HoYoverse.
+    check_in:
+      title: Điểm danh hàng ngày trong lúc bạn đi Tàu Astral Express.
+      description: Hoyo Buddy có thể nhận quà điểm danh Star Rail mỗi ngày, nên bạn không cần mở HoYoLAB hay Miyoushe. Dùng <code>/check-in</code> để bật tính năng này và xem phần thưởng tháng này.
+    commands:
+      title: Thêm nhiều tiện ích cho Nhà Khai Phá.
+      challenge: Thẻ thành tích Hồi Ức Hỗn Độn, Kể Chuyện Hư Cấu, Ảo Ảnh Tận Thế và Trọng Tài Dị Tướng.
+      gacha_log: Nhập lịch sử Bước Nhảy và xem thống kê của bạn.
+      characters: Xem và lọc mọi nhân vật bạn sở hữu.
+      mimo: Tự động làm nhiệm vụ Traveling Mimo và dùng điểm để đổi thưởng.
+    faq:
+      reserved:
+        question: Bot có nhắc về Sức Mạnh Khai Phá Dự Bị không?
+        answer: Có. Mục này có lời nhắc riêng, tách biệt với Sức Mạnh Khai Phá thông thường, và bạn có thể chọn mức cho từng loại.
+  zzz:
+    meta_title: "Bot Discord Zenless Zone Zero tạo thẻ build | Hoyo Buddy"
+    meta_description: "Bot Discord Zenless Zone Zero (ZZZ) miễn phí: thẻ build Người Đại Diện, nhắc Điện Lượng, tự động nhập code, tự động điểm danh HoYoLAB."
+    title: Bot Discord dành cho Zenless Zone Zero
+    summary: Thẻ build Người Đại Diện, nhắc nhở Điện Lượng, tự động nhập code và điểm danh hàng ngày cho mọi Người Kết Nối ở New Eridu, tất cả đều miễn phí.
+    profile:
+      title: Thẻ Người Đại Diện đáng để khoe.
+      description: Chạy <code>/profile</code> để tạo thẻ gồm chỉ số, W-Engine, kỹ năng và Đĩa của Người Đại Diện. Chọn mẫu thẻ và làm nổi bật những chỉ số phụ bạn quan tâm bằng <code>/card-settings</code>, hoặc đưa cả đội vào một thẻ đội hình.
+    notes:
+      title: Không bỏ quên Tiệm Băng Hình và Điện Lượng.
+      description: <code>/notes</code> hiển thị Điện Lượng, Năng Động, thẻ cào và Tiệm Băng Hình trong cùng một ảnh. Bật lời nhắc cho bất kỳ mục nào, Hoyo Buddy sẽ gửi DM khi cần đến bạn.
+      reminders:
+        battery: Điện Lượng, theo mức bạn chọn
+        engagement: Năng Động hàng ngày chưa hoàn thành
+        scratch: Thẻ cào may mắn chưa cào
+        video_store: Doanh thu Tiệm Băng Hình chờ nhận
+        bounty: Ủy Thác Treo Thưởng còn lại trong tuần
+        ridu: Điểm Ridu Hàng Tuần chưa nhận đủ
+        suibian: Công việc đang bỏ trống ở Tùy Tiện Quán
+    redeem:
+      title: Nhận Film Màu từ mọi code mới.
+      description: Hoyo Buddy kiểm tra code Zenless Zone Zero mới, nhập vào tài khoản của bạn rồi gửi kết quả cho bạn. Tính năng này hoạt động với tài khoản quốc tế được thêm bằng email và mật khẩu HoYoverse.
+    check_in:
+      title: Điểm danh mà không cần mở HoYoLAB.
+      description: Bật tự động điểm danh và quà Zenless Zone Zero mỗi ngày sẽ được nhận thay bạn, trên HoYoLAB hoặc Miyoushe. <code>/check-in</code> cho biết những gì bạn đã nhận trong tháng này.
+    commands:
+      title: Thêm nhiều tiện ích cho Người Kết Nối.
+      challenge: Thẻ thành tích Bảo Vệ Trụ Shiyu, Tập Kích Nguy Cấp, Chiến Hủy Diệt Giả Lập và Mê Cung Quỷ Vực.
+      build: Build và hướng dẫn cho mọi Người Đại Diện.
+      gacha_log: Nhập lịch sử Chỉnh Kênh và xem thống kê của bạn.
+      characters: Xem và lọc Người Đại Diện của bạn, kèm W-Engine và cấp kỹ năng.
+      diary: Xem bạn kiếm được bao nhiêu mỗi tháng.
+      mimo: Tự động làm nhiệm vụ Traveling Mimo và dùng điểm để đổi thưởng.
+    faq:
+      import:
+        question: Làm sao để nhập lịch sử Chỉnh Kênh?
+        answer: Chạy <code>/gacha-log import</code>. Với tài khoản HoYoLAB, bạn chỉ cần một cú nhấp và không phải đi tìm URL.
+  honkai:
+    meta_title: "Bot Discord Honkai Impact 3rd tự điểm danh | Hoyo Buddy"
+    meta_description: "Bot Discord Honkai Impact 3rd (HI3) miễn phí: tự động điểm danh hàng ngày, nhắc thể lực, xem tiến độ Chiến Trường Ký Ức và Vùng Đất Xưa Cũ."
+    title: Bot Discord dành cho Honkai Impact 3rd
+    summary: Tự động điểm danh, nhắc nhở thể lực và xem nhanh tiến độ hàng tuần, dành cho mọi Thuyền Trưởng trên tàu Hyperion. Tất cả đều miễn phí.
+    check_in:
+      title: Quà hàng ngày, ngày nào cũng nhận đủ.
+      description: Honkai Impact 3rd có lịch điểm danh riêng trên HoYoLAB và rất dễ bị quên. Bật tự động điểm danh, Hoyo Buddy sẽ nhận Pha Lê và nguyên liệu giúp bạn, trên HoYoLAB hoặc Miyoushe.
+    notes:
+      title: Thể lực và các chế độ hàng tuần trong một tin nhắn.
+      description: <code>/notes</code> hiển thị thể lực và Nhật ký HT hàng ngày cùng với điểm Không Gian Siêu Huyền, phần thưởng Chiến Trường Ký Ức và điểm Vùng Đất Xưa Cũ. Đặt mức thể lực, bạn sẽ nhận được DM khi đạt đến mức đó.
+    commands:
+      title: Thêm nhiều tiện ích cho Thuyền Trưởng.
+      characters: Xem và lọc mọi bộ giáp Valkyrie bạn sở hữu.
+      stats: Thống kê tài khoản của bạn ở cùng một nơi.
+      web_events: Xem các sự kiện web đang diễn ra và nhận DM khi có sự kiện mới bắt đầu.
+      reminders: Thiết lập lời nhắc thể lực và sự kiện web.
+    faq:
+      codes:
+        question: Bot có nhập được code Honkai Impact 3rd không?
+        answer: Không. Tính năng đổi mã không hỗ trợ Honkai Impact 3rd, nên bạn cần tự nhập code trong game.
+  tot:
+    meta_title: "Bot Discord Tears of Themis tự điểm danh | Hoyo Buddy"
+    meta_description: "Bot Discord Tears of Themis miễn phí giúp bạn điểm danh HoYoLAB hàng ngày, đổi giftcode và báo cho bạn khi có sự kiện web mới."
+    title: Bot Discord dành cho Tears of Themis
+    summary: Điểm danh hàng ngày, đổi mã quà và biết ngay khi có sự kiện web mới, để bạn có thêm thời gian cho các vụ án. Tất cả đều miễn phí.
+    check_in:
+      title: Quà hàng ngày, đã có bot lo.
+      description: Hoyo Buddy có thể nhận quà Tears of Themis mỗi ngày, bao gồm S-Chip và Stellin. Chỉ cần bật tự động điểm danh một lần, rồi dùng <code>/check-in</code> để xem những gì bạn đã nhận trong tháng này.
+    redeem:
+      title: Đổi code ngay trên Discord.
+      description: Bạn có code Tears of Themis? Nhập bằng <code>/redeem</code> và Hoyo Buddy sẽ đổi cho tài khoản quốc tế của bạn. Bạn không cần mở trang đổi mã hay tra UID.
+    commands:
+      title: Thêm nhiều tiện ích cho các luật sư.
+      web_events: Xem các sự kiện web của Tears of Themis đang diễn ra và nhận DM khi có sự kiện mới bắt đầu.
+      accounts: Thêm mọi tài khoản của bạn và chọn tác vụ tự động cho từng tài khoản.
+    faq:
+      auto_redeem:
+        question: Bot có tự động nhập code Tears of Themis không?
+        answer: Game này thì chưa. Bạn cần tự nhập code Tears of Themis bằng <code>/redeem</code>. Còn điểm danh hàng ngày có thể hoàn toàn tự động.
+  planet:
+    meta_title: "Bot Discord Petit Planet báo giá cây trồng | Hoyo Buddy"
+    meta_description: "Bot Discord Petit Planet: xem giá cây trồng ở Hội Chợ Bạn Sao, báo khi món đồ mong muốn có hàng, tự động nhập code và điểm danh hàng ngày."
+    title: Bot Discord dành cho Petit Planet
+    summary: Tìm nơi bán cây trồng được giá nhất, nhận thông báo khi món đồ mong muốn có hàng và tự động nhận quà hàng ngày.
+    check_in:
+      title: Quà hàng ngày cho hành tinh của bạn.
+      description: Bật tự động điểm danh, Hoyo Buddy sẽ nhận quà Petit Planet mỗi ngày. <code>/check-in</code> cho biết những gì bạn đã nhận trong tháng này và phần thưởng tiếp theo.
+    redeem:
+      title: Mã quà tặng, gửi đến tận hành tinh của bạn.
+      description: Khi có code Petit Planet mới, Hoyo Buddy có thể nhập giúp bạn và gửi kết quả cho bạn. Bạn cũng có thể tự nhập code bằng <code>/redeem</code>.
+    commands:
+      title: Bán cây trồng đúng thời điểm.
+      market: Xem giá cây trồng và hàng trong tiệm của bạn, lướt bài đăng của người chơi khác và so sánh giá với mọi người trong máy chủ Discord.
+      reminders: Nhận DM khi món đồ mong muốn có hàng, cây trồng đạt giá mục tiêu, sắp đến lúc đổi cây trồng hoặc bạn chưa đăng nhập.
+      stats: Thống kê tài khoản của bạn ở cùng một nơi.
+      web_events: Xem các sự kiện web đang diễn ra và nhận DM khi có sự kiện mới bắt đầu.
+    faq:
+      market_data:
+        question: Hoyo Buddy có chia sẻ giá cây trồng của tôi không?
+        answer: Giá cây trồng của bạn giúp người chơi khác so sánh, nhưng tên và UID của bạn không bao giờ hiển thị. Bạn có thể tắt tính năng này trong <code>/settings</code>.
+
+not_found:
+  meta_title: "Không tìm thấy trang | Hoyo Buddy"
+  title: "Không tìm thấy trang"
+  description: "Trang này không tồn tại hoặc đã được chuyển đi."
+
 install:
   meta_title: "Thêm Hoyo Buddy | Hoyo Buddy"
   title: "Thêm Hoyo Buddy"

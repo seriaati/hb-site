@@ -29,7 +29,9 @@ function staticAvatar(url: string): string {
 // Every locale renders the same lists, so each role is fetched once per build.
 const cache = new Map<Role, Promise<Member[]>>();
 
-export function getMembers(role: Role): Promise<Member[]> {
+export async function getMembers(role: Role): Promise<Member[]> {
+  // Preview builds on Cloudflare Pages don't have the key.
+  if (!SERIA_API_KEY) return [];
   let members = cache.get(role);
   if (!members) {
     members = fetch(`https://api.seria.moe/roles/${ROLES[role]}/members`, {

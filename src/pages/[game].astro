@@ -1,0 +1,10 @@
+---
+import GamePage from "../components/GamePage.astro";
+import { WORLDS } from "../data/worlds";
+
+export function getStaticPaths() {
+  return WORLDS.map((w) => ({ params: { game: w.game } }));
+}
+---
+
+<GamePage code="en" game={Astro.params.game} />

@@ -1,0 +1,28 @@
+---
+import Base from "../layouts/Base.astro";
+import Mark from "../components/Mark.astro";
+import { DEFAULT_LOCALE, localeOf, pathFor, useTranslations } from "../i18n";
+
+const locale = localeOf(DEFAULT_LOCALE);
+const t = useTranslations(locale.code);
+---
+
+<Base
+  locale={locale}
+  path="404/"
+  title={t("not_found.meta_title")}
+  description={t("not_found.description")}
+  noindex
+>
+  <main
+    id="main"
+    class="section-wrap flex min-h-svh flex-col items-center justify-center gap-6 py-24 text-center"
+  >
+    <Mark class="h-auto w-16" />
+    <h1 class="section-title">{t("not_found.title")}</h1>
+    <p class="lede">{t("not_found.description")}</p>
+    <a class="btn mt-4" href={pathFor(locale.code)}>
+      {t("members.home")}
+    </a>
+  </main>
+</Base>

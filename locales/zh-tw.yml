@@ -1,6 +1,6 @@
 meta:
-  title: Hoyo Buddy | 專為米哈遊玩家打造的 Discord 機器人
-  description: 即時體力提醒、自動每日簽到、一鍵兌換碼領取，以及精美角色展示卡片。在 Discord 輕鬆管理你所有的米哈遊遊戲與帳號。
+  title: Hoyo Buddy | 原神、星穹鐵道、絕區零等遊戲的 Discord 機器人
+  description: "體力提醒、自動簽到、兌換碼兌換與角色面板卡片，支援原神、崩壞: 星穹鐵道、絕區零等多款遊戲，在 Discord 就能使用。"
 
 nav:
   label: 主要導航
@@ -38,7 +38,7 @@ worlds:
     short: 崩壞3rd
     place: 休伯利安
   tot:
-    name: 未知事件簿
+    name: 未定事件簿
     short: 未定事件簿
     place: 未名市
   planet:
@@ -125,7 +125,7 @@ bot:
     title: 兌換結果
     success: 兌換成功
     claimed: 禮物碼已被兌換過
-    auto_footer: 使用/settings 關閉自動兌換兌換碼功能
+    auto_footer: 使用 /settings 關閉自動兌換兌換碼功能
   mimo:
     title: "旅行 Mimo: 自動完成任務並領取點數"
     summary: "Hoyo Buddy 已為你完成 {finish} 個任務並領取 {points} 點數"
@@ -171,7 +171,7 @@ faq:
   games:
     question: 支援哪些遊戲與帳號？
     answer: |
-      支援《原神》、《崩壞：星穹鐵道》、《絕區零》、《崩壞3rd》與《未定事件簿》，同時涵蓋國際服 (HoYoLAB) 與陸服 (米游社) 帳號。你可以無限制新增多個帳號並隨時切換。
+      支援《原神》、《崩壞：星穹鐵道》、《絕區零》、《崩壞3rd》、《未定事件簿》與《星布谷地》，同時涵蓋國際服 (HoYoLAB) 與陸服 (米游社) 帳號。你可以無限制新增多個帳號並隨時切換。
       各遊戲支援的功能因官方 API 開放程度略有差異，詳情請參閱<a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">說明文件</a>。
   where:
     question: 我必須把它加入伺服器才能使用嗎？
@@ -197,6 +197,192 @@ faq:
     question: 遇到問題時該去哪裡尋求協助？
     answer: |
       請查閱<a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">官方說明文件</a>中的設定教學，或加入我們的 <a href="https://link.seria.moe/dc" target="_blank" rel="noopener">Discord 伺服器</a>向社群成員與開發者尋求協助。
+
+game_pages:
+  faq:
+    servers:
+      question: "國際服和陸服的《{game}》帳號都能用嗎？"
+      answer: 可以。Hoyo Buddy 透過 HoYoLAB 支援國際服帳號，透過米游社支援陸服帳號。
+    accounts:
+      question: "可以新增多個《{game}》帳號嗎？"
+      answer: 可以。使用 <code>/accounts</code> 想新增幾個都行，也能和其他米哈遊遊戲的帳號放在一起管理。
+    official:
+      question: "這是《{game}》的官方機器人嗎？"
+      answer: |
+        不是。Hoyo Buddy 是由玩家製作的免費開源專案，與 HoYoverse 沒有任何關係。遊戲的官方 Discord 伺服器不允許使用它，請在你自己的伺服器或私訊中使用。想了解它如何保護你的帳號，請參閱<a href="https://docs.hb.seria.moe/docs/Account-Security" target="_blank" rel="noopener">帳號安全說明</a>。
+  genshin:
+    meta_title: 原神 Discord 機器人：樹脂提醒、自動簽到 | Hoyo Buddy
+    meta_description: "免費的原神 Discord 機器人，提供樹脂與探索派遣提醒、HoYoLAB 自動簽到、自動兌換兌換碼，還能生成角色面板卡片。"
+    title: 原神 Discord 機器人
+    summary: 樹脂回滿前私訊提醒你，還能領取每日簽到獎勵、兌換最新兌換碼、分享角色面板卡片，全部免費。
+    notes:
+      title: 樹脂快滿了，馬上就知道。
+      description: 使用 <code>/notes</code>，一張圖看完樹脂、每日委託、探索派遣和洞天寶錢。開啟你需要的提醒，Hoyo Buddy 就會逐一私訊通知你。
+      reminders:
+        resin: 原粹樹脂達到你設定的數量
+        realm: 塵歌壺的洞天寶錢
+        expedition: 探索派遣已完成
+        transformer: 參量質變儀可以使用
+        daily: 每日委託尚未完成
+        discount: 每週首領的樹脂減半次數還沒用完
+    check_in:
+      title: 每日簽到，一天都不漏。
+      description: 只要開啟一次自動簽到，Hoyo Buddy 每天都會替你在 HoYoLAB 或米游社領取原神的簽到獎勵。使用 <code>/check-in</code> 可以查看本月已領取的獎勵。
+    redeem:
+      title: 不用到處找，新兌換碼自動兌換。
+      description: 原神的兌換碼有時不到一天就會過期。開啟自動兌換後，Hoyo Buddy 會找出新的兌換碼並替你的帳號兌換，原石會直接寄到遊戲內信箱。使用此功能需要以 HoYoverse 信箱與密碼新增帳號。
+    profile:
+      title: 把角色展櫃變成面板卡片。
+      description: 將角色放進遊戲內的角色展櫃，再使用 <code>/profile</code>，就能取得包含屬性、武器、天賦和聖遺物的卡片。你也可以製作隊伍卡片，並用 <code>/card-settings</code> 調整卡片外觀。
+    commands:
+      title: 更多原神功能。
+      challenge: 生成深境螺旋、幻想真境劇詩和幽境危戰的戰績卡片。
+      farm: 查看今天的祕境素材，並在你的角色和武器素材可以刷取時收到通知。
+      build: 原神角色的配裝與攻略。
+      gacha_log: 匯入祈願紀錄並查看統計數據。
+      exploration: 查看各地區的探索度。
+      akasha: 來自 Akasha System 的角色傷害排行榜。
+    faq:
+      threshold:
+        question: 可以自訂樹脂提醒的時機嗎？
+        answer: 可以。使用 <code>/notes</code> 開啟通知設定，輸入你想在樹脂達到多少時收到提醒即可。
+  hsr:
+    meta_title: "崩壞: 星穹鐵道 Discord 機器人：體力提醒、兌換碼 | Hoyo Buddy"
+    meta_description: "免費的崩壞: 星穹鐵道 Discord 機器人，提供開拓力提醒、遺器與角色面板卡片、自動兌換兌換碼，以及 HoYoLAB 自動簽到。"
+    title: "崩壞: 星穹鐵道 Discord 機器人"
+    summary: 及時用掉開拓力、曬出你的遺器，再從新兌換碼和每日簽到拿到星瓊，全部免費。
+    notes:
+      title: 別讓開拓力白白溢出。
+      description: 不用開遊戲，使用 <code>/notes</code> 就能查看開拓力、每日實訓和歷戰餘響。選擇你想收到的提醒，時候到了就會私訊通知你。
+      reminders:
+        power: 開拓力達到你設定的數量
+        reserved: 後備開拓力
+        daily: 每日實訓尚未完成
+        echo: 本週歷戰餘響還有剩餘次數
+        planar: 次元分裂雙倍掉落
+    profile:
+      title: 為整支隊伍製作面板卡片。
+      description: 使用 <code>/profile</code>，將遊戲內展示櫃的角色製成包含屬性、光錐、行跡和遺器的卡片。你可以把四名角色放進同一張隊伍卡片，或用 <code>/card-settings</code> 更換樣式和顏色。
+    redeem:
+      title: 前瞻直播兌換碼，已經幫你換好了。
+      description: 每次版本前瞻直播都會公布星瓊兌換碼，而且很快就會過期。開啟自動兌換，Hoyo Buddy 就會替你兌換。此功能適用於以 HoYoverse 信箱與密碼新增的國際服帳號。
+    check_in:
+      title: 你搭你的列車，簽到交給我們。
+      description: Hoyo Buddy 每天都能替你領取星穹鐵道的簽到獎勵，不必再打開 HoYoLAB 或米游社。使用 <code>/check-in</code> 即可開啟，並查看本月的獎勵。
+    commands:
+      title: 更多開拓者專屬功能。
+      challenge: 生成混沌回憶、虛構敘事、末日幻影和異相仲裁的戰績卡片。
+      gacha_log: 匯入躍遷紀錄並查看統計數據。
+      characters: 查看並篩選你擁有的所有角色。
+      mimo: 自動完成旅行 Mimo 任務，並用點數購買獎勵。
+    faq:
+      reserved:
+        question: 可以提醒我後備開拓力嗎？
+        answer: 可以。後備開拓力有自己的提醒，與一般開拓力分開，兩者的提醒數量都能自行設定。
+  zzz:
+    meta_title: "絕區零 Discord 機器人：代理人面板卡片 | Hoyo Buddy"
+    meta_description: "免費的絕區零 (ZZZ) Discord 機器人，提供代理人面板卡片、電量提醒、自動兌換兌換碼，以及 HoYoLAB 自動簽到。"
+    title: 絕區零 Discord 機器人
+    summary: 代理人面板卡片、電量提醒、自動兌換碼和每日簽到，獻給新艾利都的每一位繩匠，全部免費。
+    profile:
+      title: 值得曬出來的代理人卡片。
+      description: 使用 <code>/profile</code>，製作包含代理人屬性、音擎、技能和驅動盤的卡片。用 <code>/card-settings</code> 挑選樣式並標示你在意的副詞條，或把整支小隊放進同一張隊伍卡片。
+    notes:
+      title: 錄影帶店照常營業，電量也不浪費。
+      description: <code>/notes</code> 用一張圖顯示電量、活躍度、刮刮樂和錄影帶店的狀態。每一項都能開啟提醒，需要你處理時，Hoyo Buddy 就會私訊通知你。
+      reminders:
+        battery: 電量達到你設定的數量
+        engagement: 今日活躍度尚未完成
+        scratch: 刮刮樂大作戰還沒刮
+        video_store: 錄影帶店的收益可以領取
+        bounty: 本週懸賞委託還有剩餘次數
+        ridu: 麗都週記還有積分沒拿
+        suibian: 隨便觀有工作閒置中
+    redeem:
+      title: 每組新兌換碼的菲林，都不錯過。
+      description: Hoyo Buddy 會檢查絕區零的新兌換碼，替你的帳號兌換後再把結果傳給你。此功能適用於以 HoYoverse 信箱與密碼新增的國際服帳號。
+    check_in:
+      title: 不開 HoYoLAB 也能簽到。
+      description: 開啟自動簽到後，Hoyo Buddy 每天都會替你在 HoYoLAB 或米游社領取絕區零的簽到獎勵。使用 <code>/check-in</code> 可以查看本月已領取的獎勵。
+    commands:
+      title: 更多繩匠專屬功能。
+      challenge: 生成式輿防衛戰、危局強襲戰、擬境湮滅戰和迷宮詭域的戰績卡片。
+      build: 任何代理人的配裝與攻略。
+      gacha_log: 匯入調頻紀錄並查看統計數據。
+      characters: 查看並篩選你的代理人，以及他們的音擎和技能等級。
+      diary: 查看你每個月的收入。
+      mimo: 自動完成旅行 Mimo 任務，並用點數購買獎勵。
+    faq:
+      import:
+        question: 如何匯入調頻紀錄？
+        answer: 使用 <code>/gacha-log import</code>。如果是 HoYoLAB 帳號，只要按一下就能匯入，不必自己找網址。
+  honkai:
+    meta_title: "崩壞 3rd Discord 機器人：自動簽到 | Hoyo Buddy"
+    meta_description: "免費的崩壞 3rd (HI3) Discord 機器人，提供每日自動簽到、體力提醒，並可查看記憶戰場與往世樂土的進度。"
+    title: 崩壞 3rd Discord 機器人
+    summary: 自動簽到、體力提醒，每週進度一目了然，獻給休伯利安號上的每一位艦長。全部免費。
+    check_in:
+      title: 每日獎勵，天天準時領。
+      description: 崩壞 3rd 在 HoYoLAB 有自己的簽到頁面，很容易忘記。開啟自動簽到，Hoyo Buddy 就會替你在 HoYoLAB 或米游社領取水晶和素材。
+    notes:
+      title: 體力和每週玩法，一則訊息看完。
+      description: <code>/notes</code> 會顯示體力和每日歷練值，以及超弦空間積分、記憶戰場獎勵和往世樂土積分。設定體力數量，達到時就會收到私訊。
+    commands:
+      title: 更多艦長專屬功能。
+      characters: 查看並篩選你擁有的所有女武神裝甲。
+      stats: 集中查看你的帳號統計數據。
+      web_events: 查看進行中的網頁活動，並在新活動開始時收到私訊。
+      reminders: 設定體力和網頁活動提醒。
+    faq:
+      codes:
+        question: 可以兌換崩壞 3rd 的兌換碼嗎？
+        answer: 不行。Hoyo Buddy 不支援兌換崩壞 3rd 的兌換碼，你需要自行在遊戲內輸入。
+  tot:
+    meta_title: "未定事件簿 Discord 機器人：自動簽到 | Hoyo Buddy"
+    meta_description: "免費的未定事件簿 Discord 機器人，替你領取 HoYoLAB 每日簽到獎勵、兌換兌換碼，並在有新的網頁活動時通知你。"
+    title: 未定事件簿 Discord 機器人
+    summary: 領取每日簽到獎勵、兌換兌換碼、掌握最新網頁活動，讓你有更多時間專心辦案。全部免費。
+    check_in:
+      title: 每日獎勵，交給我們就好。
+      description: Hoyo Buddy 每天都能替你領取未定事件簿的簽到獎勵，包括未名晶片和未名幣。只要開啟一次自動簽到，之後使用 <code>/check-in</code> 就能查看本月已領取的獎勵。
+    redeem:
+      title: 在 Discord 就能兌換兌換碼。
+      description: 拿到未定事件簿的兌換碼了嗎？用 <code>/redeem</code> 輸入，Hoyo Buddy 就會替你的國際服帳號兌換。不必打開兌換頁面，也不用查 UID。
+    commands:
+      title: 更多律師專屬功能。
+      web_events: 查看未定事件簿進行中的網頁活動，並在新活動開始時收到私訊。
+      accounts: 新增你的所有帳號，並為每個帳號選擇要執行的自動任務。
+    faq:
+      auto_redeem:
+        question: 可以自動兌換未定事件簿的兌換碼嗎？
+        answer: 這款遊戲不支援。未定事件簿的兌換碼需要你自己用 <code>/redeem</code> 輸入，每日簽到則可以全自動完成。
+  planet:
+    meta_title: "星布谷地 Discord 機器人：作物價格通知 | Hoyo Buddy"
+    meta_description: "星布谷地 Discord 機器人，提供好星友市集的作物價格、商店願望清單通知、自動兌換兌換碼，以及每日自動簽到。"
+    title: 星布谷地 Discord 機器人
+    summary: 找到作物賣價最好的地方，願望清單的物品有貨時收到通知，每日獎勵也會自動領取。
+    check_in:
+      title: 為你的星球領取每日獎勵。
+      description: 開啟自動簽到，Hoyo Buddy 每天都會替你領取星布谷地的簽到獎勵。使用 <code>/check-in</code> 可以查看本月已領取的獎勵，以及接下來會拿到什麼。
+    redeem:
+      title: 兌換碼獎勵，直送你的星球。
+      description: 星布谷地釋出新兌換碼時，Hoyo Buddy 可以替你兌換並把結果傳給你。你也可以用 <code>/redeem</code> 自行輸入兌換碼。
+    commands:
+      title: 在對的時機賣出作物。
+      market: 查看你的作物價格和商店庫存、瀏覽其他玩家的分享，並和同一個 Discord 伺服器的人比較價格。
+      reminders: 願望清單的物品有貨、作物達到目標價格、收購的作物即將更換，或是你還沒登入時，都會私訊通知你。
+      stats: 集中查看你的帳號統計數據。
+      web_events: 查看進行中的網頁活動，並在新活動開始時收到私訊。
+    faq:
+      market_data:
+        question: Hoyo Buddy 會分享我的作物價格嗎？
+        answer: 你的作物價格會用來幫助其他玩家比價，但絕不會顯示你的名稱和 UID。你可以在 <code>/settings</code> 中關閉此功能。
+
+not_found:
+  meta_title: "找不到頁面 | Hoyo Buddy"
+  title: "找不到頁面"
+  description: "這個頁面不存在，或是已經移到別處。"
+
 install:
   meta_title: "安裝 Hoyo Buddy | Hoyo Buddy"
   title: "安裝 Hoyo Buddy"

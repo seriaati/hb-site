@@ -4,6 +4,7 @@ import Mark from "./Mark.astro";
 import LanguagePicker from "./LanguagePicker.astro";
 import { LINKS } from "../data/links";
 import { getMembers } from "../data/members";
+import { WORLDS } from "../data/worlds";
 import { pathFor, type Locale, type T } from "../i18n";
 
 interface Props {
@@ -37,7 +38,19 @@ const madeBy = t("footer.made_by", {
   </div>
 
   <div class="section-wrap mt-20 grid gap-12 md:grid-cols-[1fr_auto] md:items-end">
-    <nav aria-label={t("footer.quick_links.title")}>
+    <nav class="grid gap-4" aria-label={t("footer.quick_links.title")}>
+      <ul class="flex flex-wrap justify-center gap-x-6 gap-y-3 text-sm md:justify-start">
+        {WORLDS.map((w) => (
+          <li>
+            <a
+              href={pathFor(locale.code, `${w.game}/`)}
+              class="text-mute transition-colors hover:text-fg"
+            >
+              {t(`worlds.${w.game}.name`)}
+            </a>
+          </li>
+        ))}
+      </ul>
       <ul class="flex flex-wrap justify-center gap-x-6 gap-y-3 text-sm md:justify-start">
         {links.map(([href, label]) => (
           <li>
@@ -55,13 +68,15 @@ const madeBy = t("footer.made_by", {
     </nav>
     <div class="flex flex-col items-center gap-3 md:items-end">
       <div class="flex items-center gap-2.5">
-        <Image
-          src={author.avatar_url}
-          alt=""
-          width={28}
-          height={28}
-          class="size-7 rounded-full object-cover"
-        />
+        {author && (
+          <Image
+            src={author.avatar_url}
+            alt=""
+            width={28}
+            height={28}
+            class="size-7 rounded-full object-cover"
+          />
+        )}
         <p class="prose-links text-sm text-mute" set:html={madeBy} />
       </div>
       <a

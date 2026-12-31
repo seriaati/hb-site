@@ -1,6 +1,6 @@
 meta:
-  title: Hoyo Buddy | HoYoverseプレイヤーのためのDiscordボット
-  description: スタミナ溢れ防止リマインダー、毎日の自動チェックイン、コード一括交換、美麗なビルドカード生成。Discord上でHoYoverseの全ゲームとアカウントをスマートに管理。
+  title: Hoyo Buddy | 原神・スタレ・ゼンゼロ対応のDiscordボット
+  description: "原神、崩壊：スターレイル、ゼンレスゾーンゼロなどに対応。スタミナリマインダー、自動チェックイン、コード交換、ビルドカード生成をDiscordで。"
 
 nav:
   label: メインナビゲーション
@@ -125,7 +125,7 @@ bot:
     title: コード交換結果
     success: 交換成功
     claimed: ギフトコードは既に使用済みです
-    auto_footer: 自動コード交換をオフにするには/settings を使用してください
+    auto_footer: 自動コード交換をオフにするには /settings を使用してください
   mimo:
     title: "Traveling Mimo: タスク自動完了＆ポイント受取"
     summary: "Hoyo Buddy が {finish} 個のタスクを完了し、{points} ポイントを獲得しました"
@@ -171,7 +171,7 @@ faq:
   games:
     question: どのゲームやアカウントに対応していますか？
     answer: |
-      『原神』『崩壊：スターレイル』『ゼンレスゾーンゼロ』『崩壊3rd』『未定事件簿』に対応しており、グローバルサーバー（HoYoLAB）と中国本土サーバー（米游社）のどちらのアカウントも登録可能です。アカウント数に上限はなく、自由に追加・切り替えができます。
+      『原神』『崩壊：スターレイル』『ゼンレスゾーンゼロ』『崩壊3rd』『未定事件簿』『プチプラネット』に対応しており、グローバルサーバー（HoYoLAB）と中国本土サーバー（米游社）のどちらのアカウントも登録可能です。アカウント数に上限はなく、自由に追加・切り替えができます。
       ゲームごとに利用できる機能の詳細は、<a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">公式ドキュメント</a>をご確認ください。
   where:
     question: サーバーにボットを追加する必要がありますか？
@@ -197,6 +197,193 @@ faq:
     question: 使い方がわからない時はどうすればいいですか？
     answer: |
       <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">公式ドキュメント</a>に詳しい導入手順とコマンド一覧を掲載しています。解決しない場合は、公式<a href="https://link.seria.moe/dc" target="_blank" rel="noopener">Discordサーバー</a>にてお気軽にご質問ください。
+
+game_pages:
+  faq:
+    servers:
+      question: "{game}のグローバル版と中国版、どちらのアカウントでも使えますか？"
+      answer: はい。グローバル版のアカウントはHoYoLAB、中国版のアカウントは米游社を通じて利用できます。
+    accounts:
+      question: "{game}のアカウントを複数登録できますか？"
+      answer: はい。<code>/accounts</code> から、ほかのHoYoverseゲームのアカウントと並べていくつでも追加できます。
+    official:
+      question: "{game}の公式ボットですか？"
+      answer: |
+        いいえ。Hoyo Buddyは無料かつオープンソースのファンプロジェクトで、HoYoverseとは提携していません。ゲームの公式Discordサーバーでは使用が許可されていないため、ご自身のサーバーかDMでお使いください。
+        アカウントを安全に保つ仕組みは<a href="https://docs.hb.seria.moe/docs/Account-Security" target="_blank" rel="noopener">セキュリティガイド</a>をご覧ください。
+  genshin:
+    meta_title: "原神Discordボット：樹脂リマインダー付き | Hoyo Buddy"
+    meta_description: "原神の無料Discordボット。樹脂と探索派遣のリマインダー、HoYoLABの自動チェックイン、コードの自動交換、キャラクターのビルドカード生成に対応。"
+    title: 原神のためのDiscordボット
+    summary: 樹脂が溢れる前にDMでお知らせ。デイリーチェックイン、新しいコードの交換、ビルドカードの共有まで、すべて無料で使えます。
+    notes:
+      title: 樹脂が溢れる前に気づける。
+      description: <code>/notes</code> を実行すると、樹脂、デイリー依頼、探索派遣、洞天宝銭を1枚の画像で確認できます。必要なリマインダーをオンにすれば、Hoyo BuddyがそれぞれDMでお知らせします。
+      reminders:
+        resin: 天然樹脂（通知する量を指定可能）
+        realm: 塵歌壺の洞天宝銭
+        expedition: 探索派遣の完了
+        transformer: 参量物質変化器が使用可能
+        daily: デイリー依頼の未完了
+        discount: 週ボスの樹脂消費半減の使い忘れ
+    check_in:
+      title: デイリーチェックインをもう忘れない。
+      description: 自動チェックインを一度オンにすれば、HoYoLABや米游社の原神の報酬をHoyo Buddyが毎日受け取ります。今月受け取った報酬は <code>/check-in</code> で確認できます。
+    redeem:
+      title: 新しいコードを探さずに交換。
+      description: 原神のコードは1日足らずで期限が切れることもあります。自動コード交換をオンにすると、Hoyo Buddyが新しいコードを見つけてあなたのアカウントで交換し、原石がゲーム内メールに届きます。利用するには、HoYoverseのメールアドレスとパスワードでアカウントを追加する必要があります。
+    profile:
+      title: キャラクター展示枠をビルドカードに。
+      description: ゲーム内の展示枠にキャラクターを設定して <code>/profile</code> を実行すると、ステータス、武器、天賦、聖遺物をまとめたカードを生成できます。チームカードも作成でき、カードの見た目は <code>/card-settings</code> で変更できます。
+    commands:
+      title: 原神プレイヤー向けのその他の機能。
+      challenge: 深境螺旋、幻想シアター、幽境の激戦の戦績カードを生成。
+      farm: 今日の秘境で手に入る素材を確認。キャラクターや武器の素材が集められる日にはリマインダーが届きます。
+      build: 原神キャラクターのビルドとガイド。
+      gacha_log: 祈願履歴をインポートして統計を確認。
+      exploration: 各エリアの探索度。
+      akasha: Akasha Systemのキャラクターダメージランキング。
+    faq:
+      threshold:
+        question: 樹脂リマインダーのタイミングは変更できますか？
+        answer: はい。<code>/notes</code> を実行してリマインダー設定を開き、通知を受け取りたい樹脂の量を入力してください。
+  hsr:
+    meta_title: "崩壊：スターレイルDiscordボット・開拓力通知 | Hoyo Buddy"
+    meta_description: "崩壊：スターレイルの無料Discordボット。開拓力リマインダー、遺物とビルドのカード生成、コードの自動交換、HoYoLABの自動チェックインに対応。"
+    title: "崩壊：スターレイルのためのDiscordボット"
+    summary: 開拓力を無駄なく消費し、自慢の遺物を披露。新しいコードやデイリーチェックインの星玉も受け取れます。すべて無料です。
+    notes:
+      title: 開拓力を無駄にしない。
+      description: <code>/notes</code> を実行すれば、ゲームを開かずに開拓力、デイリー訓練、歴戦余韻を確認できます。知りたい項目を選ぶと、リマインダーがDMで届きます。
+      reminders:
+        power: 開拓力（通知する量を指定可能）
+        reserved: 予備開拓力
+        daily: デイリー訓練の未完了
+        echo: 今週の歴戦余韻の残り回数
+        planar: 次元界分裂のドロップ2倍
+    profile:
+      title: チーム全員のビルドカードを。
+      description: <code>/profile</code> を実行すると、ゲーム内の展示枠のキャラクターから、ステータス、光円錐、軌跡、遺物をまとめたカードを生成できます。4人を1枚のチームカードにまとめたり、<code>/card-settings</code> でテンプレートや色を変えたりすることもできます。
+    redeem:
+      title: 予告番組のコードも、もう交換済み。
+      description: バージョンの予告番組では毎回、すぐに期限が切れる星玉のコードが配布されます。自動コード交換をオンにすれば、Hoyo Buddyが代わりに交換します。HoYoverseのメールアドレスとパスワードで追加したグローバルアカウントで利用できます。
+    check_in:
+      title: 列車の旅をしながら、毎日チェックイン。
+      description: スターレイルのチェックイン報酬はHoyo Buddyが毎日受け取れるので、HoYoLABや米游社を開く必要はありません。<code>/check-in</code> でオンにして、今月の報酬を確認できます。
+    commands:
+      title: 開拓者向けのその他の機能。
+      challenge: 混沌の記憶、虚構叙事、末日の幻影、異相の仲裁の戦績カードを生成。
+      gacha_log: 跳躍履歴をインポートして統計を確認。
+      characters: 所持キャラクターを一覧表示して絞り込み。
+      mimo: Traveling Mimoのタスクを自動で完了し、ポイントで報酬を購入。
+    faq:
+      reserved:
+        question: 予備開拓力のリマインダーもありますか？
+        answer: はい。通常の開拓力とは別のリマインダーがあり、通知する量をそれぞれ指定できます。
+  zzz:
+    meta_title: "ゼンレスゾーンゼロDiscordボット：ビルドカード生成 | Hoyo Buddy"
+    meta_description: "ゼンレスゾーンゼロ（ゼンゼロ）の無料Discordボット。エージェントのビルドカード、バッテリーのリマインダー、コードの自動交換、HoYoLABの自動チェックインに対応。"
+    title: ゼンレスゾーンゼロのためのDiscordボット
+    summary: エージェントのビルドカード、バッテリーのリマインダー、コードの自動交換、デイリーチェックイン。新エリー都のすべてのプロキシが、すべて無料で使えます。
+    profile:
+      title: 思わず見せたくなるエージェントカード。
+      description: <code>/profile</code> を実行すると、エージェントのステータス、音動機、スキル、ドライバディスクをまとめたカードを生成できます。<code>/card-settings</code> でテンプレートを選んだり、重視するサブステータスを強調したりできるほか、編成メンバーを1枚のチームカードにまとめることもできます。
+    notes:
+      title: ビデオストアもバッテリーも、止めない。
+      description: <code>/notes</code> を使うと、バッテリー、エンゲージメント、スクラッチカード、ビデオストアを1枚の画像で確認できます。必要なリマインダーをオンにすれば、対応が必要なときにHoyo BuddyがDMでお知らせします。
+      reminders:
+        battery: バッテリー（通知する量を指定可能）
+        engagement: 今日のエンゲージメントの未完了
+        scratch: ラッキースクラッチの削り忘れ
+        video_store: ビデオストアの未受け取りの収益
+        bounty: 今週の懸賞依頼の残り
+        ridu: エリー週記の未獲得ポイント
+        suibian: 適当観の手が空いている作業
+    redeem:
+      title: 新しいコードが出るたびにポリクロームを。
+      description: Hoyo Buddyがゼンレスゾーンゼロの新しいコードを確認し、あなたのアカウントで交換して結果をお知らせします。HoYoverseのメールアドレスとパスワードで追加したグローバルアカウントで利用できます。
+    check_in:
+      title: HoYoLABを開かずにチェックイン。
+      description: 自動チェックインをオンにすれば、HoYoLABや米游社のゼンレスゾーンゼロのデイリー報酬を自動で受け取れます。今月受け取った報酬は <code>/check-in</code> で確認できます。
+    commands:
+      title: プロキシ向けのその他の機能。
+      challenge: 式輿防衛戦、危局強襲戦、仮想殲滅作戦、迷い路の謎の戦績カードを生成。
+      build: 各エージェントのビルドとガイド。
+      gacha_log: 変調履歴をインポートして統計を確認。
+      characters: 所持エージェントを音動機やスキルレベルとともに一覧表示して絞り込み。
+      diary: 毎月の獲得量を確認。
+      mimo: Traveling Mimoのタスクを自動で完了し、ポイントで報酬を購入。
+    faq:
+      import:
+        question: 変調履歴はどうやってインポートしますか？
+        answer: <code>/gacha-log import</code> を実行してください。HoYoLABアカウントならワンクリックで完了し、URLを探す必要はありません。
+  honkai:
+    meta_title: "崩壊3rd Discordボット：自動チェックイン対応 | Hoyo Buddy"
+    meta_description: "崩壊3rdの無料Discordボット。毎日の自動チェックイン、スタミナリマインダー、記憶戦場と古の楽園の進捗確認に対応。"
+    title: 崩壊3rdのためのDiscordボット
+    summary: 自動チェックイン、スタミナリマインダー、ひと目でわかる今週の進捗。ハイペリオンのすべての艦長が、すべて無料で使えます。
+    check_in:
+      title: デイリー報酬を、毎日欠かさず。
+      description: 崩壊3rdにはHoYoLABに専用のチェックインカレンダーがあり、つい忘れがちです。自動チェックインをオンにすれば、水晶や素材をHoyo BuddyがHoYoLABや米游社で代わりに受け取ります。
+    notes:
+      title: スタミナと週間コンテンツを1つのメッセージに。
+      description: <code>/notes</code> を使うと、スタミナとデイリー勲功に加えて、超弦空間のスコア、記憶戦場の報酬、古の楽園のスコアを確認できます。スタミナの量を指定しておけば、その値に達したときにDMが届きます。
+    commands:
+      title: 艦長向けのその他の機能。
+      characters: 所持している装甲を一覧表示して絞り込み。
+      stats: アカウントの統計情報をまとめて確認。
+      web_events: 開催中のウェブイベントを確認。新しいイベントが始まるとDMでお知らせします。
+      reminders: スタミナとウェブイベントのリマインダーを設定。
+    faq:
+      codes:
+        question: 崩壊3rdのコードも交換できますか？
+        answer: いいえ。崩壊3rdはコード交換に対応していないため、ゲーム内でご自身で入力する必要があります。
+  tot:
+    meta_title: "未定事件簿Discordボット：自動チェックイン対応 | Hoyo Buddy"
+    meta_description: "未定事件簿の無料Discordボット。HoYoLABのデイリーチェックイン、ギフトコードの交換、新しいウェブイベントのお知らせに対応。"
+    title: 未定事件簿のためのDiscordボット
+    summary: デイリーチェックイン、コード交換、新しいウェブイベントのお知らせはおまかせ。そのぶん事件の捜査に時間を使えます。すべて無料です。
+    check_in:
+      title: 毎日の報酬はおまかせ。
+      description: ステラウェハやステラコインなど、未定事件簿の報酬をHoyo Buddyが毎日受け取れます。自動チェックインを一度オンにするだけで、今月受け取った報酬は <code>/check-in</code> で確認できます。
+    redeem:
+      title: Discordからコードを交換。
+      description: 未定事件簿のコードを手に入れたら、<code>/redeem</code> に入力するだけ。Hoyo Buddyがグローバルアカウントで交換します。交換ページを開いたり、UIDを調べたりする必要はありません。
+    commands:
+      title: 弁護士向けのその他の機能。
+      web_events: 開催中の未定事件簿のウェブイベントを確認。新しいイベントが始まるとDMでお知らせします。
+      accounts: すべてのアカウントを追加し、アカウントごとに自動タスクを選択。
+    faq:
+      auto_redeem:
+        question: 未定事件簿のコードを自動で交換できますか？
+        answer: このゲームでは対応していません。未定事件簿のコードは <code>/redeem</code> でご自身で入力してください。デイリーチェックインは完全に自動化できます。
+  planet:
+    meta_title: "プチプラネットDiscordボット：作物価格アラート | Hoyo Buddy"
+    meta_description: "プチプラネットのDiscordボット。星トモ市場の作物価格、ショップのほしいものリスト通知、コードの自動交換、毎日の自動チェックインに対応。"
+    title: プチプラネットのためのDiscordボット
+    summary: 作物をいちばん高く売れる場所を見つけ、ほしいものリストのアイテムの入荷を知り、デイリー報酬を自動で受け取れます。
+    check_in:
+      title: あなたの星に、毎日の報酬を。
+      description: 自動チェックインをオンにすれば、プチプラネットの報酬をHoyo Buddyが毎日受け取ります。今月受け取った報酬と次の報酬は <code>/check-in</code> で確認できます。
+    redeem:
+      title: ギフトコードを、あなたの星へお届け。
+      description: プチプラネットの新しいコードが公開されると、Hoyo Buddyが代わりに交換して結果をお知らせします。<code>/redeem</code> でご自身でコードを入力することもできます。
+    commands:
+      title: 作物は、いいタイミングで売ろう。
+      market: 作物の価格やショップの在庫を確認し、ほかのプレイヤーの投稿を閲覧。同じDiscordサーバーのメンバーと価格を比べることもできます。
+      reminders: ほしいものリストのアイテムが入荷したとき、作物が目標価格に達したとき、作物がまもなく入れ替わるとき、まだログインしていないときにDMでお知らせします。
+      stats: アカウントの統計情報をまとめて確認。
+      web_events: 開催中のウェブイベントを確認。新しいイベントが始まるとDMでお知らせします。
+    faq:
+      market_data:
+        question: 自分の作物価格はHoyo Buddyで共有されますか？
+        answer: 作物の価格はほかのプレイヤーが比較するために使われますが、名前とUIDが表示されることはありません。<code>/settings</code> でオフにできます。
+
+not_found:
+  meta_title: "ページが見つかりません | Hoyo Buddy"
+  title: "ページが見つかりません"
+  description: "このページは存在しないか、移動しました。"
+
 install:
   meta_title: "Hoyo Buddyをインストール | Hoyo Buddy"
   title: "Hoyo Buddyをインストール"

@@ -24,9 +24,15 @@ const roles: Role[] = [
 const groups = await Promise.all(
   roles.map(async (role) => ({ role, members: await getMembers(role) })),
 );
+const description = `${t("members.title")}: ${roles.map((r) => t(`members.roles.${r}`)).join(", ")}`;
 ---
 
-<Base locale={locale} path={path} title={t("members.meta_title")}>
+<Base
+  locale={locale}
+  path={path}
+  title={t("members.meta_title")}
+  description={description}
+>
   <div class="section-wrap pt-5">
     <header class="relative z-20 flex items-center justify-between gap-4">
       <a
