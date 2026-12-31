@@ -213,6 +213,188 @@ faq:
       Check out the setup guides and command references in the <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">Docs</a>,
       or join our <a href="https://link.seria.moe/dc" target="_blank" rel="noopener">Discord server</a> to ask questions and chat with the community.
 
+game_pages:
+  faq:
+    servers:
+      question: "Does it work with both global and Chinese {game} accounts?"
+      answer: Yes. Hoyo Buddy supports global accounts through HoYoLAB and Chinese accounts through Miyoushe.
+    accounts:
+      question: "Can I add more than one {game} account?"
+      answer: Yes. Add as many as you want with <code>/accounts</code>, next to your accounts for other Hoyoverse games.
+    official:
+      question: "Is this an official {game} bot?"
+      answer: |
+        No. Hoyo Buddy is a free, open-source fan project and isn't affiliated with HoYoverse. Official game Discord
+        servers don't allow it, so use it in your own servers or in DMs. Read how it keeps your account safe in the
+        <a href="https://docs.hb.seria.moe/docs/Account-Security" target="_blank" rel="noopener">Account Security guide</a>.
+  genshin:
+    meta_title: Genshin Impact Discord Bot with Resin Reminders | Hoyo Buddy
+    meta_description: "Free Genshin Impact Discord bot with Resin and expedition reminders, auto HoYoLAB check-in, automatic code redemption, and character build cards."
+    title: The Discord bot for Genshin Impact
+    summary: Get a DM before your Resin caps, claim your daily check-in, redeem new codes, and share build cards, all for free.
+    notes:
+      title: Know when your Resin is about to cap.
+      description: Run <code>/notes</code> to see your Resin, daily commissions, expeditions, and Realm Currency in one image. Turn on the reminders you want, and Hoyo Buddy sends you a DM for each one.
+      reminders:
+        resin: Original Resin, at the amount you choose
+        realm: Realm Currency in your Serenitea Pot
+        expedition: Finished expeditions
+        transformer: Parametric Transformer ready to use
+        daily: Unfinished daily commissions
+        discount: Unused weekly boss Resin discounts
+    check_in:
+      title: Never miss a daily check-in.
+      description: Turn on auto check-in once, and Hoyo Buddy claims your Genshin Impact reward on HoYoLAB or Miyoushe every day. Run <code>/check-in</code> to see what you've claimed this month.
+    redeem:
+      title: Redeem new codes without looking for them.
+      description: Genshin Impact codes can expire within a day. With auto redeem on, Hoyo Buddy finds new codes and redeems them on your account, and the Primogems arrive in your in-game mail. You need to add your account with your HoYoverse email and password for this.
+    profile:
+      title: Turn your showcase into build cards.
+      description: Put characters in your in-game showcase and run <code>/profile</code> to get a card with their stats, weapon, talents, and artifacts. You can make team cards too, and change how your cards look with <code>/card-settings</code>.
+    commands:
+      title: More for Genshin players.
+      challenge: Cards for your Spiral Abyss, Imaginarium Theater, and Stygian Onslaught runs.
+      farm: See today's domain materials, and get a reminder when the ones for your characters and weapons are farmable.
+      build: Builds and guides for Genshin characters.
+      gacha_log: Import your wish history and see your stats.
+      exploration: Your exploration progress in each area.
+      akasha: Character damage leaderboards from Akasha System.
+    faq:
+      threshold:
+        question: Can I choose when the Resin reminder is sent?
+        answer: Yes. Run <code>/notes</code>, open the reminder settings, and enter the amount of Resin you want to be reminded at.
+  hsr:
+    meta_title: "Honkai: Star Rail Discord Bot for Stamina & Codes | Hoyo Buddy"
+    meta_description: "Free Honkai: Star Rail Discord bot with Trailblaze Power reminders, relic and build cards, automatic code redemption, and auto HoYoLAB check-in."
+    title: "The Discord bot for Honkai: Star Rail"
+    summary: Spend your Trailblaze Power on time, show off your relics, and pick up Stellar Jade from new codes and daily check-ins, all for free.
+    notes:
+      title: Don't let your Trailblaze Power go to waste.
+      description: Run <code>/notes</code> to check your Trailblaze Power, Daily Training, and Echo of War without opening the game. Pick what you want to hear about, and the reminder arrives as a DM.
+      reminders:
+        power: Trailblaze Power, at the amount you choose
+        reserved: Reserved Trailblaze Power
+        daily: Unfinished Daily Training
+        echo: Echo of War runs left this week
+        planar: Planar Fissure double drops
+    profile:
+      title: Build cards for your whole team.
+      description: Run <code>/profile</code> to turn the characters in your in-game showcase into cards with their stats, Light Cone, Traces, and relics. Put four of them on one team card, or change the template and colors with <code>/card-settings</code>.
+    redeem:
+      title: Livestream codes, already redeemed.
+      description: Every version livestream comes with Stellar Jade codes that expire soon after. Turn on auto redeem and Hoyo Buddy uses them for you. It works with global accounts added with a HoYoverse email and password.
+    check_in:
+      title: Daily check-in while you ride the Express.
+      description: Hoyo Buddy can claim your Star Rail check-in reward every day, so you don't need to open HoYoLAB or Miyoushe. Use <code>/check-in</code> to turn it on and see this month's rewards.
+    commands:
+      title: More for Trailblazers.
+      challenge: Cards for Memory of Chaos, Pure Fiction, Apocalyptic Shadow, and Anomaly Arbitration.
+      gacha_log: Import your Warp history and see your stats.
+      characters: View and filter every character you own.
+      mimo: Finish Traveling Mimo tasks automatically and buy rewards with the points.
+    faq:
+      reserved:
+        question: Can it remind me about Reserved Trailblaze Power?
+        answer: Yes. It has its own reminder, separate from regular Trailblaze Power, and you choose the amount for each one.
+  zzz:
+    meta_title: "Zenless Zone Zero Discord Bot with Build Cards | Hoyo Buddy"
+    meta_description: "Free Zenless Zone Zero (ZZZ) Discord bot with agent build cards, Battery Charge reminders, automatic code redemption, and auto HoYoLAB check-in."
+    title: The Discord bot for Zenless Zone Zero
+    summary: Agent build cards, Battery Charge reminders, automatic codes, and daily check-ins for every Proxy in New Eridu, all for free.
+    profile:
+      title: Agent cards worth posting.
+      description: Run <code>/profile</code> to make a card with an agent's stats, W-Engine, skills, and Drive Discs. Pick a template and highlight the substats you care about with <code>/card-settings</code>, or put your squad on one team card.
+    notes:
+      title: Keep the video store and your Battery running.
+      description: <code>/notes</code> shows your Battery Charge, Engagement, Scratch Card, and video store in one image. Turn on a reminder for any of them, and Hoyo Buddy sends you a DM when it needs you.
+      reminders:
+        battery: Battery Charge, at the amount you choose
+        engagement: Unfinished daily Engagement
+        scratch: Scratch Card Mania not scratched yet
+        video_store: Video store revenue to collect
+        bounty: Bounty Commissions left this week
+        ridu: Ridu Weekly points left to earn
+        suibian: Idle work at Suibian Temple
+    redeem:
+      title: Polychromes from every new code.
+      description: Hoyo Buddy checks for new Zenless Zone Zero codes and redeems them on your account, then sends you the result. It works with global accounts added with a HoYoverse email and password.
+    check_in:
+      title: Check in without opening HoYoLAB.
+      description: Switch on auto check-in and your daily Zenless Zone Zero reward is claimed for you, on HoYoLAB or Miyoushe. <code>/check-in</code> shows what you've collected this month.
+    commands:
+      title: More for Proxies.
+      challenge: Cards for Shiyu Defense, Deadly Assault, Annihilation Simulacrum, and Enigma of the Labyrinth.
+      build: Builds and guides for any agent.
+      gacha_log: Import your Signal Search history and see your stats.
+      characters: View and filter your agents, with their W-Engine and skill levels.
+      diary: See how much you earned each month.
+      mimo: Finish Traveling Mimo tasks automatically and buy rewards with the points.
+    faq:
+      import:
+        question: How do I import my Signal Search history?
+        answer: Run <code>/gacha-log import</code>. With a HoYoLAB account it takes one click, and you don't need to find a URL.
+  honkai:
+    meta_title: "Honkai Impact 3rd Discord Bot with Auto Check-In | Hoyo Buddy"
+    meta_description: "Free Honkai Impact 3rd (HI3) Discord bot with auto daily check-in, stamina reminders, and your Memorial Arena and Elysian Realm progress."
+    title: The Discord bot for Honkai Impact 3rd
+    summary: Auto check-in, stamina reminders, and your weekly progress at a glance, for every Captain on the Hyperion. All for free.
+    check_in:
+      title: Your daily reward, claimed every day.
+      description: Honkai Impact 3rd has its own HoYoLAB check-in calendar, and it's easy to forget. Turn on auto check-in and Hoyo Buddy claims the Crystals and materials for you, on HoYoLAB or Miyoushe.
+    notes:
+      title: Stamina and weekly modes in one message.
+      description: <code>/notes</code> shows your stamina and Daily BP next to your Superstring Dimension score, Memorial Arena rewards, and Elysian Realm score. Set a stamina amount, and you get a DM when you reach it.
+    commands:
+      title: More for Captains.
+      characters: View and filter every battlesuit you own.
+      stats: Your account statistics in one place.
+      web_events: See web events that are running now, and get a DM when a new one starts.
+      reminders: Set up your stamina and web event reminders.
+    faq:
+      codes:
+        question: Can it redeem Honkai Impact 3rd codes?
+        answer: No. Code redemption isn't available for Honkai Impact 3rd, so you need to enter codes yourself in the game.
+  tot:
+    meta_title: "Tears of Themis Discord Bot with Auto Check-In | Hoyo Buddy"
+    meta_description: "Free Tears of Themis Discord bot that claims your daily HoYoLAB check-in, redeems gift codes, and tells you about new web events."
+    title: The Discord bot for Tears of Themis
+    summary: Claim your daily check-in, redeem codes, and hear about new web events, so you have more time for your cases. All for free.
+    check_in:
+      title: Your daily rewards, taken care of.
+      description: Hoyo Buddy can claim your Tears of Themis reward every day, including S-Chips and Stellin. Turn on auto check-in once, and use <code>/check-in</code> to see what you've collected this month.
+    redeem:
+      title: Redeem codes from Discord.
+      description: Got a Tears of Themis code? Enter it with <code>/redeem</code> and Hoyo Buddy redeems it on your global account. You don't need to open the redemption page or look up your UID.
+    commands:
+      title: More for attorneys.
+      web_events: See Tears of Themis web events that are running now, and get a DM when a new one starts.
+      accounts: Add all your accounts and choose the auto tasks for each one.
+    faq:
+      auto_redeem:
+        question: Can it redeem Tears of Themis codes automatically?
+        answer: Not for this game. You enter Tears of Themis codes yourself with <code>/redeem</code>. Daily check-in can be fully automatic.
+  planet:
+    meta_title: "Petit Planet Discord Bot with Crop Price Alerts | Hoyo Buddy"
+    meta_description: "Petit Planet Discord bot with Starmigo Market crop prices, shop wishlist alerts, automatic code redemption, and auto daily check-in."
+    title: The Discord bot for Petit Planet
+    summary: Find the best place to sell your crops, hear when a wishlist item is in stock, and collect your daily rewards automatically.
+    check_in:
+      title: Daily rewards for your planet.
+      description: Turn on auto check-in, and Hoyo Buddy claims your Petit Planet reward every day. <code>/check-in</code> shows what you've collected this month and what comes next.
+    redeem:
+      title: Gift codes, delivered to your planet.
+      description: When a new Petit Planet code comes out, Hoyo Buddy can redeem it for you and send you the result. You can also enter codes yourself with <code>/redeem</code>.
+    commands:
+      title: Sell crops at the right time.
+      market: Check your crop prices and shop stock, browse other players' posts, and compare prices with people on your Discord server.
+      reminders: Get a DM when a wishlist item is in stock, a crop reaches your target price, crops are about to rotate, or you haven't logged in.
+      stats: Your account statistics in one place.
+      web_events: See web events that are running now, and get a DM when a new one starts.
+    faq:
+      market_data:
+        question: Does Hoyo Buddy share my crop prices?
+        answer: Your crop prices help other players compare, but your name and UID are never shown. You can turn this off in <code>/settings</code>.
+
 not_found:
   meta_title: "Page Not Found | Hoyo Buddy"
   title: "Page not found"

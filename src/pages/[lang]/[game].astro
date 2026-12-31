@@ -1,0 +1,13 @@
+---
+import GamePage from "../../components/GamePage.astro";
+import { WORLDS } from "../../data/worlds";
+import { DEFAULT_LOCALE, LOCALES } from "../../i18n";
+
+export function getStaticPaths() {
+  return LOCALES.filter((l) => l.code !== DEFAULT_LOCALE).flatMap((l) =>
+    WORLDS.map((w) => ({ params: { lang: l.code, game: w.game } })),
+  );
+}
+---
+
+<GamePage code={Astro.params.lang} game={Astro.params.game} />
