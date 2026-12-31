@@ -171,7 +171,7 @@ faq:
   games:
     question: "Com quais jogos e contas ele é compatível?"
     answer: |
-      O Hoyo Buddy é compatível com Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd e Tears of Themis, cobrindo servidores globais (HoYoLAB) e da China continental (Miyoushe). Você pode vincular quantas contas desejar e alternar entre elas facilmente.
+      O Hoyo Buddy é compatível com Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd, Tears of Themis e Petit Planet, cobrindo servidores globais (HoYoLAB) e da China continental (Miyoushe). Você pode vincular quantas contas desejar e alternar entre elas facilmente.
       Alguns recursos variam conforme a API de cada jogo; confira a lista completa na <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">Documentação</a>.
   where:
     question: "Eu preciso adicionar o bot a um servidor para usá-lo?"

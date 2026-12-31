@@ -171,7 +171,7 @@ faq:
   games:
     question: "Bot hỗ trợ những tựa game và tài khoản nào?"
     answer: |
-      Hoyo Buddy hỗ trợ Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd và Tears of Themis trên cả máy chủ quốc tế (HoYoLAB) và máy chủ Trung Quốc (Miyoushe). Bạn có thể thêm bao nhiêu tài khoản tùy thích.
+      Hoyo Buddy hỗ trợ Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd, Tears of Themis và Petit Planet trên cả máy chủ quốc tế (HoYoLAB) và máy chủ Trung Quốc (Miyoushe). Bạn có thể thêm bao nhiêu tài khoản tùy thích.
       Một số tính năng có thể khác nhau tùy theo API của từng game; vui lòng xem danh sách chi tiết tại <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">Tài liệu hướng dẫn</a>.
   where:
     question: "Tôi có bắt buộc phải mời bot vào máy chủ không?"

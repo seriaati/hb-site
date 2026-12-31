@@ -172,9 +172,9 @@ faq:
   games:
     question: Which games and accounts does it work with?
     answer: |
-      Hoyo Buddy supports Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd, and Tears of Themis
-      across both global (HoYoLAB) and Chinese (Miyoushe) servers. You can link as many accounts as you want.
-      Petit Planet is supported too, open to sponsors for now.
+      Hoyo Buddy supports Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd, Tears of Themis,
+      and Petit Planet across both global (HoYoLAB) and Chinese (Miyoushe) servers. You can link as many accounts as you
+      want.
       Feature availability varies slightly by game based on API support; see the
       <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">Docs</a> for the full list.
   where:

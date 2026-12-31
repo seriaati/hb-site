@@ -171,7 +171,7 @@ faq:
   games:
     question: "Welke games en accounts worden ondersteund?"
     answer: |
-      Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd en Tears of Themis, op zowel globale (HoYoLAB) als Chinese (Miyoushe) servers. Je kunt zoveel accounts koppelen als je wilt en eenvoudig wisselen.
+      Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd, Tears of Themis en Petit Planet, op zowel globale (HoYoLAB) als Chinese (Miyoushe) servers. Je kunt zoveel accounts koppelen als je wilt en eenvoudig wisselen.
       Sommige functies verschillen per game afhankelijk van de officiële API-ondersteuning; bekijk het volledige overzicht in de <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">documentatie</a>.
   where:
     question: "Moet ik de bot toevoegen aan een Discord-server?"
