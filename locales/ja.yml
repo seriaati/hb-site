@@ -44,7 +44,7 @@ worlds:
   planet:
     name: プチプラネット
     short: プチプラネット
-    place: "星の海"
+    place: 星の海
 
 commands:
   eyebrow: コマンド
@@ -197,7 +197,6 @@ faq:
     question: 使い方がわからない時はどうすればいいですか？
     answer: |
       <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">公式ドキュメント</a>に詳しい導入手順とコマンド一覧を掲載しています。解決しない場合は、公式<a href="https://link.seria.moe/dc" target="_blank" rel="noopener">Discordサーバー</a>にてお気軽にご質問ください。
-
 game_pages:
   faq:
     servers:
@@ -212,7 +211,7 @@ game_pages:
         いいえ。Hoyo Buddyは無料かつオープンソースのファンプロジェクトで、HoYoverseとは提携していません。ゲームの公式Discordサーバーでは使用が許可されていないため、ご自身のサーバーかDMでお使いください。
         アカウントを安全に保つ仕組みは<a href="https://docs.hb.seria.moe/docs/Account-Security" target="_blank" rel="noopener">セキュリティガイド</a>をご覧ください。
   genshin:
-    meta_title: "原神Discordボット：樹脂リマインダー付き | Hoyo Buddy"
+    meta_title: 原神Discordボット：樹脂リマインダー付き | Hoyo Buddy
     meta_description: "原神の無料Discordボット。樹脂と探索派遣のリマインダー、HoYoLABの自動チェックイン、コードの自動交換、キャラクターのビルドカード生成に対応。"
     title: 原神のためのDiscordボット
     summary: 樹脂が溢れる前にDMでお知らせ。デイリーチェックイン、新しいコードの交換、ビルドカードの共有まで、すべて無料で使えます。
@@ -417,7 +416,7 @@ members:
   title: Hoyo Buddyを支える人たち
   home: ホームに戻る
   roles:
-    author: "制作者"
+    author: 制作者
     sponsors: スポンサー
     contributors: コントリビューター
     translators: 翻訳者

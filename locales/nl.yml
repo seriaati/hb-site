@@ -1,5 +1,5 @@
 meta:
-  title: Hoyo Buddy | Discord-bot voor Genshin, Star Rail, ZZZ & meer
+  title: "Hoyo Buddy | Discord-bot voor Genshin, Star Rail, ZZZ & meer"
   description: "Staminameldingen, automatische check-ins, codes en build-kaarten voor Genshin Impact, Honkai: Star Rail, Zenless Zone Zero en meer, direct in Discord."
 
 nav:
@@ -44,7 +44,7 @@ worlds:
   planet:
     name: Petit Planet
     short: Petit Planet
-    place: "the Starsea"
+    place: the Starsea
 
 commands:
   eyebrow: Commando's
@@ -197,7 +197,6 @@ faq:
     question: "Waar kan ik terecht voor hulp?"
     answer: |
       Bekijk de handleidingen en commandolijsten op de <a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">documentatiesite</a>, of kom gezellig langs in onze <a href="https://link.seria.moe/dc" target="_blank" rel="noopener">Discord-server</a> om vragen te stellen aan de community en het team.
-
 game_pages:
   faq:
     servers:
@@ -205,7 +204,7 @@ game_pages:
       answer: Ja. Hoyo Buddy ondersteunt globale accounts via HoYoLAB en Chinese accounts via Miyoushe.
     accounts:
       question: "Kan ik meer dan één {game}-account toevoegen?"
-      answer: Ja. Voeg er met <code>/accounts</code> zoveel toe als je wilt, naast je accounts voor andere Hoyoverse-games.
+      answer: "Ja. Voeg er met <code>/accounts</code> zoveel toe als je wilt, naast je accounts voor andere Hoyoverse-games."
     official:
       question: "Is dit een officiële {game}-bot?"
       answer: |
@@ -216,12 +215,12 @@ game_pages:
     meta_title: Genshin Impact Discord-bot met resin-meldingen | Hoyo Buddy
     meta_description: "Gratis Discord-bot voor Genshin Impact met herinneringen voor resin en expedities, automatische HoYoLAB-check-in en codes, en build-kaarten."
     title: De Discord-bot voor Genshin Impact
-    summary: Krijg een DM voordat je resin vol zit, claim je dagelijkse check-in, wissel nieuwe codes in en deel build-kaarten, allemaal gratis.
+    summary: "Krijg een DM voordat je resin vol zit, claim je dagelijkse check-in, wissel nieuwe codes in en deel build-kaarten, allemaal gratis."
     notes:
       title: Weet wanneer je resin bijna vol zit.
-      description: Voer <code>/notes</code> uit om je resin, dagelijkse opdrachten, expedities en Realm-valuta in één afbeelding te zien. Zet de herinneringen aan die je wilt, en Hoyo Buddy stuurt je voor elk daarvan een DM.
+      description: "Voer <code>/notes</code> uit om je resin, dagelijkse opdrachten, expedities en Realm-valuta in één afbeelding te zien. Zet de herinneringen aan die je wilt, en Hoyo Buddy stuurt je voor elk daarvan een DM."
       reminders:
-        resin: Original Resin, bij de hoeveelheid die je kiest
+        resin: "Original Resin, bij de hoeveelheid die je kiest"
         realm: Realm-valuta in je Serenitea Pot
         expedition: Voltooide expedities
         transformer: Parametric Transformer klaar voor gebruik
@@ -235,10 +234,10 @@ game_pages:
       description: Codes voor Genshin Impact kunnen binnen een dag verlopen. Met automatisch inwisselen vindt Hoyo Buddy nieuwe codes en wisselt ze in op je account. De Primogems komen binnen via je in-game mail. Hiervoor moet je je account toevoegen met je HoYoverse-e-mailadres en wachtwoord.
     profile:
       title: Maak build-kaarten van je showcase.
-      description: Zet personages in je in-game showcase en voer <code>/profile</code> uit voor een kaart met hun stats, wapen, talents en artifacts. Je kunt ook teamkaarten maken en het uiterlijk van je kaarten aanpassen met <code>/card-settings</code>.
+      description: "Zet personages in je in-game showcase en voer <code>/profile</code> uit voor een kaart met hun stats, wapen, talents en artifacts. Je kunt ook teamkaarten maken en het uiterlijk van je kaarten aanpassen met <code>/card-settings</code>."
     commands:
       title: Meer voor Genshin-spelers.
-      challenge: Kaarten van je runs in Spiral Abyss, Imaginarium Theater en Stygian Onslaught.
+      challenge: "Kaarten van je runs in Spiral Abyss, Imaginarium Theater en Stygian Onslaught."
       farm: Bekijk de domain-materialen van vandaag en krijg een herinnering wanneer je die voor jouw personages en wapens kunt farmen.
       build: Builds en gidsen voor Genshin-personages.
       gacha_log: Importeer je Wish-geschiedenis en bekijk je statistieken.
@@ -246,54 +245,54 @@ game_pages:
       akasha: Ranglijsten voor personageschade van Akasha System.
     faq:
       threshold:
-        question: Kan ik kiezen wanneer ik de resin-herinnering krijg?
-        answer: Ja. Voer <code>/notes</code> uit, open de herinneringsinstellingen en vul in bij hoeveel resin je een herinnering wilt.
+        question: "Kan ik kiezen wanneer ik de resin-herinnering krijg?"
+        answer: "Ja. Voer <code>/notes</code> uit, open de herinneringsinstellingen en vul in bij hoeveel resin je een herinnering wilt."
   hsr:
     meta_title: "Honkai: Star Rail Discord-bot: stamina en codes | Hoyo Buddy"
     meta_description: "Gratis Discord-bot voor Honkai: Star Rail met Trailblaze Kracht-meldingen, relic- en build-kaarten, en automatische codes en HoYoLAB-check-in."
     title: "De Discord-bot voor Honkai: Star Rail"
-    summary: Gebruik je Trailblaze Kracht op tijd, laat je relics zien en verzamel Stellar Jade met nieuwe codes en dagelijkse check-ins, allemaal gratis.
+    summary: "Gebruik je Trailblaze Kracht op tijd, laat je relics zien en verzamel Stellar Jade met nieuwe codes en dagelijkse check-ins, allemaal gratis."
     notes:
       title: Laat je Trailblaze Kracht niet verloren gaan.
-      description: Voer <code>/notes</code> uit om je Trailblaze Kracht, Dagelijkse Training en Echo of War te bekijken zonder de game te openen. Kies waarover je bericht wilt krijgen, en de herinnering komt binnen als DM.
+      description: "Voer <code>/notes</code> uit om je Trailblaze Kracht, Dagelijkse Training en Echo of War te bekijken zonder de game te openen. Kies waarover je bericht wilt krijgen, en de herinnering komt binnen als DM."
       reminders:
-        power: Trailblaze Kracht, bij de hoeveelheid die je kiest
+        power: "Trailblaze Kracht, bij de hoeveelheid die je kiest"
         reserved: Gereserveerde Trailblaze Kracht
         daily: Onvoltooide Dagelijkse Training
         echo: Resterende Echo of War-runs deze week
         planar: Dubbele drops tijdens Planar Fissure
     profile:
       title: Build-kaarten voor je hele team.
-      description: Voer <code>/profile</code> uit om van de personages in je in-game showcase kaarten te maken met hun stats, Light Cone, Traces en relics. Zet er vier op één teamkaart, of pas het sjabloon en de kleuren aan met <code>/card-settings</code>.
+      description: "Voer <code>/profile</code> uit om van de personages in je in-game showcase kaarten te maken met hun stats, Light Cone, Traces en relics. Zet er vier op één teamkaart, of pas het sjabloon en de kleuren aan met <code>/card-settings</code>."
     redeem:
-      title: Livestreamcodes, al voor je ingewisseld.
+      title: "Livestreamcodes, al voor je ingewisseld."
       description: Bij elke versie-livestream horen Stellar Jade-codes die kort daarna verlopen. Zet automatisch inwisselen aan en Hoyo Buddy gebruikt ze voor je. Dit werkt met globale accounts die zijn toegevoegd met een HoYoverse-e-mailadres en wachtwoord.
     check_in:
       title: Dagelijks ingecheckt terwijl jij met de Express reist.
-      description: Hoyo Buddy kan elke dag je Star Rail-check-inbeloning claimen, zodat je HoYoLAB of Miyoushe niet hoeft te openen. Gebruik <code>/check-in</code> om dit aan te zetten en de beloningen van deze maand te bekijken.
+      description: "Hoyo Buddy kan elke dag je Star Rail-check-inbeloning claimen, zodat je HoYoLAB of Miyoushe niet hoeft te openen. Gebruik <code>/check-in</code> om dit aan te zetten en de beloningen van deze maand te bekijken."
     commands:
       title: Meer voor Trailblazers.
-      challenge: Kaarten voor Memory of Chaos, Pure Fiction, Apocalyptic Shadow en Anomaly Arbitration.
+      challenge: "Kaarten voor Memory of Chaos, Pure Fiction, Apocalyptic Shadow en Anomaly Arbitration."
       gacha_log: Importeer je Warp-geschiedenis en bekijk je statistieken.
       characters: Bekijk en filter al je personages.
       mimo: Rond Traveling Mimo-taken automatisch af en koop beloningen met de punten.
     faq:
       reserved:
-        question: Kan de bot me herinneren aan Gereserveerde Trailblaze Kracht?
-        answer: Ja. Daarvoor is er een eigen herinnering, los van de gewone Trailblaze Kracht, en je kiest voor elk de hoeveelheid.
+        question: "Kan de bot me herinneren aan Gereserveerde Trailblaze Kracht?"
+        answer: "Ja. Daarvoor is er een eigen herinnering, los van de gewone Trailblaze Kracht, en je kiest voor elk de hoeveelheid."
   zzz:
     meta_title: "Zenless Zone Zero Discord-bot met build-kaarten | Hoyo Buddy"
     meta_description: "Gratis Discord-bot voor Zenless Zone Zero (ZZZ) met agent-build-kaarten, Battery Charge-meldingen, en automatische codes en HoYoLAB-check-in."
     title: De Discord-bot voor Zenless Zone Zero
-    summary: Build-kaarten voor agents, Battery Charge-herinneringen, automatische codes en dagelijkse check-ins voor elke Proxy in New Eridu, allemaal gratis.
+    summary: "Build-kaarten voor agents, Battery Charge-herinneringen, automatische codes en dagelijkse check-ins voor elke Proxy in New Eridu, allemaal gratis."
     profile:
       title: Agent-kaarten die je wilt delen.
-      description: Voer <code>/profile</code> uit om een kaart te maken met de stats, W-Engine, skills en Drive Discs van een agent. Kies een sjabloon en markeer de substats die jij belangrijk vindt met <code>/card-settings</code>, of zet je squad op één teamkaart.
+      description: "Voer <code>/profile</code> uit om een kaart te maken met de stats, W-Engine, skills en Drive Discs van een agent. Kies een sjabloon en markeer de substats die jij belangrijk vindt met <code>/card-settings</code>, of zet je squad op één teamkaart."
     notes:
       title: Houd je videowinkel en Battery Charge draaiende.
-      description: <code>/notes</code> toont je Battery Charge, Betrokkenheid, kraskaart en videowinkel in één afbeelding. Zet voor elk daarvan een herinnering aan, en Hoyo Buddy stuurt je een DM wanneer je nodig bent.
+      description: "<code>/notes</code> toont je Battery Charge, Betrokkenheid, kraskaart en videowinkel in één afbeelding. Zet voor elk daarvan een herinnering aan, en Hoyo Buddy stuurt je een DM wanneer je nodig bent."
       reminders:
-        battery: Battery Charge, bij de hoeveelheid die je kiest
+        battery: "Battery Charge, bij de hoeveelheid die je kiest"
         engagement: Onvoltooide dagelijkse Betrokkenheid
         scratch: Kraskaart nog niet gekrast
         video_store: Videowinkelinkomsten om op te halen
@@ -302,33 +301,33 @@ game_pages:
         suibian: Stilliggend werk in Suibian Temple
     redeem:
       title: Polychromes uit elke nieuwe code.
-      description: Hoyo Buddy zoekt naar nieuwe codes voor Zenless Zone Zero, wisselt ze in op je account en stuurt je het resultaat. Dit werkt met globale accounts die zijn toegevoegd met een HoYoverse-e-mailadres en wachtwoord.
+      description: "Hoyo Buddy zoekt naar nieuwe codes voor Zenless Zone Zero, wisselt ze in op je account en stuurt je het resultaat. Dit werkt met globale accounts die zijn toegevoegd met een HoYoverse-e-mailadres en wachtwoord."
     check_in:
       title: Check in zonder HoYoLAB te openen.
-      description: Zet automatisch inchecken aan en je dagelijkse Zenless Zone Zero-beloning wordt voor je geclaimd, op HoYoLAB of Miyoushe. <code>/check-in</code> laat zien wat je deze maand hebt verzameld.
+      description: "Zet automatisch inchecken aan en je dagelijkse Zenless Zone Zero-beloning wordt voor je geclaimd, op HoYoLAB of Miyoushe. <code>/check-in</code> laat zien wat je deze maand hebt verzameld."
     commands:
       title: Meer voor Proxies.
-      challenge: Kaarten voor Shiyu Defense, Deadly Assault, Annihilation Simulacrum en Enigma of the Labyrinth.
+      challenge: "Kaarten voor Shiyu Defense, Deadly Assault, Annihilation Simulacrum en Enigma of the Labyrinth."
       build: Builds en gidsen voor elke agent.
       gacha_log: Importeer je Signal Search-geschiedenis en bekijk je statistieken.
-      characters: Bekijk en filter je agents, met hun W-Engine en skillniveaus.
+      characters: "Bekijk en filter je agents, met hun W-Engine en skillniveaus."
       diary: Zie hoeveel je elke maand hebt verdiend.
       mimo: Rond Traveling Mimo-taken automatisch af en koop beloningen met de punten.
     faq:
       import:
-        question: Hoe importeer ik mijn Signal Search-geschiedenis?
+        question: "Hoe importeer ik mijn Signal Search-geschiedenis?"
         answer: Voer <code>/gacha-log import</code> uit. Met een HoYoLAB-account kost het één klik en hoef je geen URL op te zoeken.
   honkai:
     meta_title: "Honkai Impact 3rd Discord-bot met auto-check-in | Hoyo Buddy"
     meta_description: "Gratis Discord-bot voor Honkai Impact 3rd (HI3) met automatische check-in, staminameldingen en je voortgang in Memorial Arena en Elysian Realm."
     title: De Discord-bot voor Honkai Impact 3rd
-    summary: Automatische check-ins, staminaherinneringen en je wekelijkse voortgang in één oogopslag, voor elke Captain op de Hyperion. Allemaal gratis.
+    summary: "Automatische check-ins, staminaherinneringen en je wekelijkse voortgang in één oogopslag, voor elke Captain op de Hyperion. Allemaal gratis."
     check_in:
-      title: Je dagelijkse beloning, elke dag geclaimd.
-      description: Honkai Impact 3rd heeft een eigen HoYoLAB-check-inkalender, en die vergeet je snel. Zet automatisch inchecken aan en Hoyo Buddy claimt de Crystals en materialen voor je, op HoYoLAB of Miyoushe.
+      title: "Je dagelijkse beloning, elke dag geclaimd."
+      description: "Honkai Impact 3rd heeft een eigen HoYoLAB-check-inkalender, en die vergeet je snel. Zet automatisch inchecken aan en Hoyo Buddy claimt de Crystals en materialen voor je, op HoYoLAB of Miyoushe."
     notes:
       title: Stamina en wekelijkse modi in één bericht.
-      description: <code>/notes</code> toont je stamina en Dagelijks BP naast je Superstring Dimension-score, Memorial Arena-beloningen en Elysian Realm-score. Stel een hoeveelheid stamina in, en je krijgt een DM zodra je die bereikt.
+      description: "<code>/notes</code> toont je stamina en Dagelijks BP naast je Superstring Dimension-score, Memorial Arena-beloningen en Elysian Realm-score. Stel een hoeveelheid stamina in, en je krijgt een DM zodra je die bereikt."
     commands:
       title: Meer voor Captains.
       characters: Bekijk en filter al je battlesuits.
@@ -337,48 +336,48 @@ game_pages:
       reminders: Stel je herinneringen voor stamina en web-events in.
     faq:
       codes:
-        question: Kan de bot codes voor Honkai Impact 3rd inwisselen?
-        answer: Nee. Codes inwisselen is niet beschikbaar voor Honkai Impact 3rd, dus je moet ze zelf in de game invoeren.
+        question: "Kan de bot codes voor Honkai Impact 3rd inwisselen?"
+        answer: "Nee. Codes inwisselen is niet beschikbaar voor Honkai Impact 3rd, dus je moet ze zelf in de game invoeren."
   tot:
     meta_title: "Tears of Themis Discord-bot met auto-check-in | Hoyo Buddy"
     meta_description: "Gratis Discord-bot voor Tears of Themis die je dagelijkse HoYoLAB-check-in claimt, cadeaucodes inwisselt en nieuwe web-events meldt."
     title: De Discord-bot voor Tears of Themis
-    summary: Claim je dagelijkse check-in, wissel codes in en hoor over nieuwe web-events, zodat je meer tijd hebt voor je zaken. Allemaal gratis.
+    summary: "Claim je dagelijkse check-in, wissel codes in en hoor over nieuwe web-events, zodat je meer tijd hebt voor je zaken. Allemaal gratis."
     check_in:
-      title: Je dagelijkse beloningen, voor je geregeld.
-      description: Hoyo Buddy kan elke dag je Tears of Themis-beloning claimen, inclusief S-Chips en Stellin. Zet automatisch inchecken één keer aan en gebruik <code>/check-in</code> om te zien wat je deze maand hebt verzameld.
+      title: "Je dagelijkse beloningen, voor je geregeld."
+      description: "Hoyo Buddy kan elke dag je Tears of Themis-beloning claimen, inclusief S-Chips en Stellin. Zet automatisch inchecken één keer aan en gebruik <code>/check-in</code> om te zien wat je deze maand hebt verzameld."
     redeem:
       title: Wissel codes in vanuit Discord.
-      description: Heb je een code voor Tears of Themis? Voer hem in met <code>/redeem</code> en Hoyo Buddy wisselt hem in op je globale account. Je hoeft de inwisselpagina niet te openen en je UID niet op te zoeken.
+      description: "Heb je een code voor Tears of Themis? Voer hem in met <code>/redeem</code> en Hoyo Buddy wisselt hem in op je globale account. Je hoeft de inwisselpagina niet te openen en je UID niet op te zoeken."
     commands:
       title: Meer voor advocaten.
       web_events: Bekijk welke web-events van Tears of Themis nu lopen en krijg een DM wanneer er een nieuw begint.
       accounts: Voeg al je accounts toe en kies voor elk de automatische taken.
     faq:
       auto_redeem:
-        question: Kan de bot codes voor Tears of Themis automatisch inwisselen?
+        question: "Kan de bot codes voor Tears of Themis automatisch inwisselen?"
         answer: Niet voor deze game. Codes voor Tears of Themis voer je zelf in met <code>/redeem</code>. De dagelijkse check-in kan wel volledig automatisch.
   planet:
     meta_title: "Petit Planet Discord-bot met gewasprijsalerts | Hoyo Buddy"
     meta_description: "Discord-bot voor Petit Planet met gewasprijzen van de Starmigo Market, verlanglijstmeldingen, en automatische codes en dagelijkse check-in."
     title: De Discord-bot voor Petit Planet
-    summary: Vind de beste plek om je gewassen te verkopen, hoor wanneer een item van je verlanglijst op voorraad is en ontvang je dagelijkse beloningen automatisch.
+    summary: "Vind de beste plek om je gewassen te verkopen, hoor wanneer een item van je verlanglijst op voorraad is en ontvang je dagelijkse beloningen automatisch."
     check_in:
       title: Dagelijkse beloningen voor je planeet.
       description: Zet automatisch inchecken aan en Hoyo Buddy claimt elke dag je Petit Planet-beloning. <code>/check-in</code> laat zien wat je deze maand hebt verzameld en wat er hierna komt.
     redeem:
-      title: Cadeaucodes, bezorgd op je planeet.
-      description: Wanneer er een nieuwe code voor Petit Planet uitkomt, kan Hoyo Buddy die voor je inwisselen en je het resultaat sturen. Je kunt codes ook zelf invoeren met <code>/redeem</code>.
+      title: "Cadeaucodes, bezorgd op je planeet."
+      description: "Wanneer er een nieuwe code voor Petit Planet uitkomt, kan Hoyo Buddy die voor je inwisselen en je het resultaat sturen. Je kunt codes ook zelf invoeren met <code>/redeem</code>."
     commands:
       title: Verkoop gewassen op het juiste moment.
-      market: Bekijk je gewasprijzen en winkelvoorraad, blader door berichten van andere spelers en vergelijk prijzen met mensen op je Discord-server.
-      reminders: Krijg een DM wanneer een item van je verlanglijst op voorraad is, een gewas je richtprijs bereikt, de gewassen bijna wisselen of je nog niet hebt ingelogd.
+      market: "Bekijk je gewasprijzen en winkelvoorraad, blader door berichten van andere spelers en vergelijk prijzen met mensen op je Discord-server."
+      reminders: "Krijg een DM wanneer een item van je verlanglijst op voorraad is, een gewas je richtprijs bereikt, de gewassen bijna wisselen of je nog niet hebt ingelogd."
       stats: Je accountstatistieken op één plek.
       web_events: Bekijk welke web-events nu lopen en krijg een DM wanneer er een nieuw begint.
     faq:
       market_data:
-        question: Deelt Hoyo Buddy mijn gewasprijzen?
-        answer: Je gewasprijzen helpen andere spelers om te vergelijken, maar je naam en UID worden nooit getoond. Je kunt dit uitzetten in <code>/settings</code>.
+        question: "Deelt Hoyo Buddy mijn gewasprijzen?"
+        answer: "Je gewasprijzen helpen andere spelers om te vergelijken, maar je naam en UID worden nooit getoond. Je kunt dit uitzetten in <code>/settings</code>."
 
 not_found:
   meta_title: "Pagina niet gevonden | Hoyo Buddy"
@@ -418,7 +417,7 @@ members:
   title: De mensen achter Hoyo Buddy
   home: Terug naar de startpagina
   roles:
-    author: "Maker"
+    author: Maker
     sponsors: Sponsors
     contributors: Bijdragers
     translators: Vertalers
