@@ -44,7 +44,7 @@ worlds:
   planet:
     name: 星布谷地
     short: 星布谷地
-    place: "星海"
+    place: 星海
 
 commands:
   eyebrow: 命令
@@ -197,7 +197,6 @@ faq:
     question: 遇到问题去哪里获取帮助？
     answer: |
       请查看<a href="https://docs.hb.seria.moe" target="_blank" rel="noopener">官方文档</a>中的配置教程与指令说明，或加入我们的 <a href="https://link.seria.moe/dc" target="_blank" rel="noopener">Discord 服务器</a>向社区玩家与开发者寻求帮助。
-
 game_pages:
   faq:
     servers:
@@ -416,7 +415,7 @@ members:
   title: 打造 Hoyo Buddy 的人
   home: 返回首页
   roles:
-    author: "作者"
+    author: 作者
     sponsors: 赞助者
     contributors: 贡献者
     translators: 译者
